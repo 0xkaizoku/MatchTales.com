@@ -1,0 +1,108 @@
+{
+  "slug": "abu-dhabi-gp-yas-marina-finale-2026",
+  "headline": "Abu Dhabi GP Season Finale: McLaren and Red Bull deadlocked at 456 points with eight points covering Drivers P3 to P5",
+  "whyCareScore": 9.4,
+  "whyCareReason": "After Qatar left McLaren and Red Bull tied 456-456 for Constructors P3, George Russell (282), Lewis Hamilton (275), and Lando Norris (274) settle P3 overall under Yas Marina lights.",
+  "teaser": "Round 23 closes 2026 from December 3 to 6 at Yas Marina with McLaren and Red Bull tied at 456 points and Russell leading Hamilton and Norris by 7 and 8 points.",
+  "story": "One round remains in the 2026 Formula 1 season, and Yas Marina Circuit prepares for a winner-take-all midfield-of-giants showdown from 3 to 6 December in Abu Dhabi.\n\nWhile Kimi Antonelli (427 pts) and Mercedes (709 pts) own both world crowns, Max Verstappen (316 pts) has locked in Drivers P2, and Ferrari (531 pts) hold second in Constructors, everything else breaks wide open after Sunday Qatar GP. Red Bull and McLaren stand level at 456 Constructors points apiece.\n\nEqually fierce is the three-way sprint for third place in the Drivers Championship: George Russell (282 pts) holds a seven-point edge over Lewis Hamilton (275) and eight over Lando Norris (274).",
+  "stakes": "Millions in prize-fund Constructors money between Red Bull (456) and McLaren (456), plus final Drivers P3 honors.",
+  "rivalryAngle": "Zero-margin showdown under Abu Dhabi twilight between Verstappen and Norris, alongside Russell defending P3 against Hamilton.",
+  "funFacts": [
+    "Red Bull (456) and McLaren (456) enter the season finale deadlocked on identical points.",
+    "George Russell (282), Lewis Hamilton (275), and Lando Norris (274) are separated by just eight points.",
+    "Verstappen has mathematically clinched runner-up behind 10-time winner Antonelli."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Lando Norris",
+      "team": "McLaren",
+      "hook": "Carries McLaren charge to snap a 456-456 tie against Red Bull and chase Drivers P3."
+    },
+    {
+      "name": "George Russell",
+      "team": "Mercedes",
+      "hook": "Holds a seven-point margin in Drivers P3 (282) over Ferrari Lewis Hamilton."
+    }
+  ],
+  "headToHead": "3-6 December 2026. Round 23. Yas Marina Circuit, Abu Dhabi. Finale.",
+  "tags": [
+    "f1",
+    "formula-1",
+    "abu-dhabi-gp",
+    "yas-marina",
+    "mclaren",
+    "red-bull",
+    "norris",
+    "russell"
+  ],
+  "home": "Lando Norris",
+  "away": "George Russell",
+  "homeCode": "ENG",
+  "awayCode": "ENG",
+  "homeFlag": "gb-eng",
+  "awayFlag": "gb-eng",
+  "group": "Formula 1 Finale",
+  "matchday": 23,
+  "date": "2026-12-06",
+  "time": "17:00 GST",
+  "venue": "Yas Marina Circuit",
+  "city": "Abu Dhabi",
+  "status": "UPCOMING",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "f1",
+  "competition": "f1-2026",
+  "format": "race",
+  "season": "2026",
+  "roundLabel": "Round 23 · Abu Dhabi Finale",
+  "resultSummary": "UPCOMING (3-6 Dec): Red Bull 456, McLaren 456. Drivers: Russell 282, Hamilton 275, Norris 274.",
+  "leaderboard": [
+    {
+      "pos": "1",
+      "name": "Kimi Antonelli (Champion)",
+      "score": "427 pts",
+      "note": "Mercedes (709)"
+    },
+    {
+      "pos": "2",
+      "name": "Max Verstappen (Clinched P2)",
+      "score": "316 pts",
+      "note": "Red Bull (456)"
+    },
+    {
+      "pos": "3",
+      "name": "George Russell",
+      "score": "282 pts",
+      "note": "Mercedes"
+    },
+    {
+      "pos": "4",
+      "name": "Lewis Hamilton",
+      "score": "275 pts",
+      "note": "Ferrari (531)"
+    },
+    {
+      "pos": "5",
+      "name": "Lando Norris",
+      "score": "274 pts",
+      "note": "McLaren (456)"
+    }
+  ],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "Formula 1 Official: 2026 Abu Dhabi Grand Prix Schedule",
+      "url": "https://www.formula1.com/en/racing/2026/abu-dhabi"
+    },
+    {
+      "name": "RacingNews365: Constructors Tied Entering Abu Dhabi Finale",
+      "url": "https://racingnews365.com/formula-1-calendar-2026"
+    }
+  ]
+}

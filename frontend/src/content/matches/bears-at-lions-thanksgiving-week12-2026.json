@@ -1,11 +1,11 @@
 {
   "slug": "bears-at-lions-thanksgiving-week12-2026",
-  "headline": "Thanksgiving Day classic: Identical 8-2 Lions and Bears collide at Ford Field for NFC North summit",
+  "headline": "Thanksgiving thriller: Caleb Williams hits Rome Odunze with 3 seconds left as Bears stun Lions 39-35",
   "whyCareScore": 9.6,
   "whyCareReason": "Both heated NFC North rivals enter Thanksgiving Day with matching 8-2 records, as Ben Johnson returns to Detroit leading Caleb Williams resurgent Bears.",
-  "teaser": "First place in the NFC North belongs to the winner as unbeaten-at-home Lions host Ben Johnson five-game-winning Bears on CBS (1:00 PM ET).",
-  "story": "For only the fourth time in 193 all-time meetings, the Detroit Lions and Chicago Bears meet on Thanksgiving Day with identical 8-2 records, putting sole possession of first place in the NFC North on the line at Ford Field.\n\nDetroit carries a six-game winning streak and an unbeaten home mark into the 1:00 PM ET holiday kickoff. Coach Dan Campbell offense continues to surge behind efficient quarterback Jared Goff (leaning on Jameson Williams) and explosive running back Jahmyr Gibbs, who scored twice against Tampa Bay in Week 11.\n\nAcross the sideline stands Chicago head coach Ben Johnson returning to Ford Field after steering the Bears on a five-game winning streak. Quarterback Caleb Williams has guided Chicago through five straight games without trailing even once, matching the 1985 Bears franchise streak alongside receivers Rome Odunze and Luther Burden and pass rushers Jeffery Simmons and Montez Sweat.",
-  "stakes": "Winner takes sole possession of 1st place in the NFC North and keeps pace with 9-1 San Francisco for the NFC top seed.",
+  "teaser": "Chicago (9-2) capture sole possession of first place in the NFC North as Caleb Williams connects with Rome Odunze for a 6-yard winning touchdown with 0:03 remaining.",
+  "story": "Ben Johnson returned to Detroit and pulled off a Thanksgiving Day masterpiece on Thursday, 26 November, as the Chicago Bears defeated the Detroit Lions 39-35 in an unforgettable Ford Field shootout.\n\nAfter trading blows all afternoon between 8-2 NFC North heavyweights, Caleb Williams marched Chicago down the field in the dying seconds and delivered a clutch six-yard touchdown strike to Rome Odunze with just three seconds left on the clock.\n\nThat walk-off score capped the first Thanksgiving slate in NFL history where all three games finished separated by five points or fewer on last-minute scores (Bears 39-35 Lions, Eagles 39-38 Cowboys, Bills 13-10 Chiefs), elevating Chicago to 9-2 atop the division.",
+  "stakes": "Chicago move to 9-2 alone atop the NFC North while Detroit fall to 8-3 entering December.",
   "rivalryAngle": "Former Lions coordinator Ben Johnson coaches Chicago against Dan Campbell Detroit in a historic 8-2 vs 8-2 holiday clash.",
   "funFacts": [
     "Chicago has gone five consecutive games without trailing at any point since Caleb Williams returned from injury.",
@@ -16,17 +16,17 @@
     {
       "name": "Caleb Williams",
       "team": "Chicago Bears",
-      "hook": "Has steered Chicago through five consecutive games without trailing."
+      "hook": "Marched Chicago cleanly downfield to deliver the 6-yard game-winner with three seconds left."
+    },
+    {
+      "name": "Rome Odunze",
+      "team": "Chicago Bears",
+      "hook": "Caught the decisive 6-yard touchdown with 0:03 remaining to silence Ford Field."
     },
     {
       "name": "Jahmyr Gibbs",
       "team": "Detroit Lions",
-      "hook": "Scored twice in Week 11 win over Tampa Bay to fuel Detroit six-game streak."
-    },
-    {
-      "name": "Jared Goff",
-      "team": "Detroit Lions",
-      "hook": "Facing a Chicago front anchored by Jeffery Simmons and Montez Sweat."
+      "hook": "Paced Detroit offense in an unforgettable 74-point Thanksgiving battle."
     }
   ],
   "headToHead": "26 November 2026. 1:00 PM ET (CBS). Ford Field, Detroit. 194th all-time meeting (both 8-2).",
@@ -52,21 +52,21 @@
   "time": "1:00 PM ET",
   "venue": "Ford Field",
   "city": "Detroit",
-  "status": "UPCOMING",
-  "homeScore": null,
-  "awayScore": null,
+  "status": "FINISHED",
+  "homeScore": 35,
+  "awayScore": 39,
   "marquee": true,
   "liveMinute": null,
   "image": "https://images.pexels.com/photos/209954/pexels-photo-209954.jpeg",
-  "decidedBy": null,
+  "decidedBy": "regular",
   "homePen": null,
   "awayPen": null,
   "sport": "football",
   "competition": "nfl-2026",
   "format": "team-match",
   "season": "2026",
-  "roundLabel": "NFL Week 12 · Thanksgiving Classic",
-  "resultSummary": "UPCOMING (Thu 1:00 PM ET CBS): Chicago Bears (8-2) at Detroit Lions (8-2). First place in NFC North.",
+  "roundLabel": "Thanksgiving Classic · Final",
+  "resultSummary": "FINAL (26 Nov): Bears 39, Lions 35 (Williams 6-yd TD to Odunze 0:03 left). CHI 9-2, DET 8-3.",
   "leaderboard": [],
   "tennisSets": [],
   "sources": [

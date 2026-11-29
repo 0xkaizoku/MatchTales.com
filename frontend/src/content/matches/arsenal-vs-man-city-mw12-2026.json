@@ -1,0 +1,81 @@
+{
+  "slug": "arsenal-vs-man-city-mw12-2026",
+  "headline": "Premier League MW12: Jurrien Timber strikes 83rd-minute equalizer as Arsenal salvage 2-2 thriller vs Manchester City",
+  "whyCareScore": 9.7,
+  "whyCareReason": "Jurrien Timber late goal kept unbeaten-at-home Arsenal six points clear atop the Premier League (29 vs 23) after Haaland and Enzo Fernandez twice put City ahead.",
+  "teaser": "Erling Haaland (34) and Enzo Fernandez (48) scored twice for City either side of Kai Havertz (40) header before Jurrien Timber hit back in the 83rd minute at the Emirates.",
+  "story": "Arsenal preserved their six-point summit lead at Emirates Stadium on Sunday, 29 November, fighting back twice to share an enthralling 2-2 Premier League draw with Manchester City.\n\nErling Haaland silenced north London in the 34th minute by firing City in front, only for Kai Havertz to head Arsenal level six minutes later (40'). City struck again three minutes after halftime when Enzo Fernandez made it 2-1 in the 48th minute.\n\nAs time ticked down, defender Jurrien Timber lashed in an 83rd-minute equalizer to lift Arsenal to 29 points after 12 games, maintaining their six-point margin over Manchester City (23) while Brighton and Liverpool sit on 22.",
+  "stakes": "Arsenal move to 29 points atop the table (+6 clear of City at 23), keeping firm command of the 2026/27 title race.",
+  "rivalryAngle": "Haaland and Havertz traded first-half blows before Fernandez and Timber delivered high-drama second-half goals.",
+  "funFacts": [
+    "Four different scorers struck across 49 relentless minutes at Emirates Stadium (34', 40', 48', 83').",
+    "Arsenal hold 29 points from 12 matches (9W-2D-1L, +10 GD) ahead of Man City (23 pts).",
+    "Elsewhere in MW12: Brentford routed Manchester United 4-0 at Old Trafford and Bournemouth beat Fulham 2-1."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Jurrien Timber",
+      "team": "Arsenal",
+      "hook": "Scored the crucial 83rd-minute equalizer to preserve Arsenal six-point table advantage."
+    },
+    {
+      "name": "Kai Havertz",
+      "team": "Arsenal",
+      "hook": "Answered Haaland opener in the 40th minute to keep the Emirates roaring."
+    },
+    {
+      "name": "Erling Haaland",
+      "team": "Manchester City",
+      "hook": "Opened the scoring in the 34th minute before Enzo Fernandez struck on 48 minutes."
+    }
+  ],
+  "headToHead": "29 November 2026. Premier League Matchweek 12. Emirates Stadium, London. Final: 2-2.",
+  "tags": [
+    "soccer",
+    "premier-league",
+    "arsenal",
+    "manchester-city",
+    "haaland",
+    "havertz",
+    "timber"
+  ],
+  "home": "Arsenal",
+  "away": "Manchester City",
+  "homeCode": null,
+  "awayCode": null,
+  "homeFlag": "",
+  "awayFlag": "",
+  "group": "Premier League",
+  "matchday": 12,
+  "date": "2026-11-29",
+  "time": "16:30 GMT",
+  "venue": "Emirates Stadium",
+  "city": "London",
+  "status": "FINISHED",
+  "homeScore": 2,
+  "awayScore": 2,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/1171084/pexels-photo-1171084.jpeg",
+  "decidedBy": "regular",
+  "homePen": null,
+  "awayPen": null,
+  "sport": "soccer",
+  "competition": "premier-league-2026-27",
+  "format": "team-match",
+  "season": "2026-27",
+  "roundLabel": "Premier League · Matchweek 12",
+  "resultSummary": "FINAL (29 Nov): Arsenal 2-2 Man City (Havertz 40, Timber 83; Haaland 34, Fernandez 48). Arsenal 29 pts, City 23 pts.",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "Al Jazeera / The Guardian: Arsenal 2-2 Manchester City Emirates Match Report",
+      "url": "https://www.theguardian.com/football/"
+    },
+    {
+      "name": "NBC Sports: Timber Late Equalizer Preserves Arsenal Lead Over City",
+      "url": "https://www.nbcsports.com/soccer"
+    }
+  ]
+}

@@ -1,85 +1,86 @@
 {
   "slug": "davis-cup-finals-2026-bologna-knockout",
-  "headline": "Davis Cup Bologna: Italy beat South Korea 2-1; Czechia already through",
-  "whyCareScore": 9.0,
-  "whyCareReason": "Defending champions Italy survive Kwon beating Cobolli and close the tie in doubles, joining Czechia in the last four.",
-  "teaser": "Musetti d Hong 6-0, 7-6(5); Kwon d Cobolli 3-6, 7-6(3), 7-6(5); Berrettini and Vavassori d Chung and Kwon 7-6(2), 7-6(11).",
-  "story": "Italy beat South Korea 2-1 in the Davis Cup Final 8 quarterfinals on Wednesday, 25 November, at SuperTennis Arena in Bologna.\n\nLorenzo Musetti opened with a 6-0, 7-6(5) win over Seongchan Hong. Soonwoo Kwon leveled the tie by beating Flavio Cobolli 3-6, 7-6(3), 7-6(5). Matteo Berrettini and Andrea Vavassori then won the doubles 7-6(2), 7-6(11) over Hyeon Chung and Kwon.\n\nCzechia had already booked a semifinal by beating Canada 2-0 on Tuesday. Great Britain later beat Germany 2-1 on Thursday. Austria vs Spain at 17:00 CET on Thursday remains unpublished. Italy meet Czechia in Friday semifinals (16:00 CET).",
-  "stakes": "Italy join Czechia in the last four and meet them on Friday in Bologna.",
-  "rivalryAngle": "Home doubles from Berrettini and Vavassori rescued the title defense after Kwon leveled the singles.",
+  "headline": "Davis Cup Final LIVE in Bologna: Musetti rallies in three sets to put defending champions Italy 1-0 up on Spain",
+  "whyCareScore": 9.8,
+  "whyCareReason": "Three-time defending champions Italy lead Spain 1-0 in the Bologna championship tie after Lorenzo Musetti came from a set and a break down before Carlos Alcaraz faces Flavio Cobolli.",
+  "teaser": "Musetti defeats Rafael Jodar 6-7(4), 6-2, 6-1 to hand Italy the opening rubber as Alcaraz takes the court against Flavio Cobolli with the 2026 trophy on the line.",
+  "story": "The 2026 Davis Cup Finals reached championship Sunday at the Unipol Arena (BolognaFiere) on 29 November as three-time defending champions Italy opened a 1-0 lead over Spain in the title tie.\n\nLorenzo Musetti weathered an early storm from Spain Rafael Jodar, rallying from a set and a break down to triumph 6-7(4), 6-2, 6-1 and ignite the home Bologna crowd. Second singles pitted Spain Carlos Alcaraz against Italy Flavio Cobolli with Alcaraz taking the opening set 6-2 as the championship battle unfolded live.\n\nItaly advanced by outlasting Czechia 2-1 in Saturday semifinal action when Musetti teamed with Andrea Vavassori to win the deciding doubles 3-6, 6-1, 7-6 over Jiri Lehecka and Tomas Machac, while Spain booked their final ticket with a 2-0 sweep of Great Britain (Jodar d Norrie 6-2, 7-5; Alcaraz d Arthur Fery 6-2, 6-1).",
+  "stakes": "Italy are chasing a fourth consecutive Davis Cup crown on home soil while Spain attempt to capture the Cup behind Carlos Alcaraz undefeated indoor swing.",
+  "rivalryAngle": "Reigning champion depth meets Turin champion firepower as Bologna crowds rock Unipol Arena.",
   "funFacts": [
-    "Musetti won the opener 6-0, 7-6(5) before Kwon leveled against Cobolli in two tiebreaks.",
-    "Berrettini and Vavassori closed 7-6(2), 7-6(11) in the decisive doubles.",
-    "Czechia swept Canada 2-0 on Tuesday; Italy vs Czechia is Friday at 16:00 CET."
+    "Lorenzo Musetti dropped only three games across sets two and three (6-2, 6-1) after losing the first-set tiebreak.",
+    "Italy eliminated Czechia 2-1 in the semifinals thanks to Musetti and Vavassori winning a third-set doubles tiebreak.",
+    "Spain swept Great Britain 2-0 without dropping a set in the other semifinal tie."
   ],
   "keyPlayers": [
     {
       "name": "Lorenzo Musetti",
       "team": "Italy",
-      "hook": "Beat Seongchan Hong 6-0, 7-6(5) for Italy opening point."
+      "hook": "Rallied from a set and a break down to defeat Rafael Jodar 6-7(4), 6-2, 6-1."
     },
     {
-      "name": "Matteo Berrettini",
+      "name": "Carlos Alcaraz",
+      "team": "Spain",
+      "hook": "Took the opening set 6-2 against Flavio Cobolli seeking to level the championship tie 1-1."
+    },
+    {
+      "name": "Flavio Cobolli",
       "team": "Italy",
-      "hook": "Won the decisive doubles with Andrea Vavassori 7-6(2), 7-6(11)."
-    },
-    {
-      "name": "Soonwoo Kwon",
-      "team": "South Korea",
-      "hook": "Leveled the tie by beating Flavio Cobolli 3-6, 7-6(3), 7-6(5)."
+      "hook": "Facing World No. 2 Alcaraz in a bid to clinch Italy fourth straight title before doubles."
     }
   ],
-  "headToHead": "25 November 2026. SuperTennis Arena, BolognaFiere. Final: Italy 2-1 South Korea.",
+  "headToHead": "29 November 2026. Davis Cup Final. Unipol Arena, BolognaFiere. Italy lead Spain 1-0.",
   "tags": [
     "tennis",
     "davis-cup",
     "bologna",
     "italy",
-    "south-korea",
+    "spain",
     "musetti",
-    "czechia"
+    "alcaraz",
+    "cobolli"
   ],
   "home": "Italy",
-  "away": "South Korea",
+  "away": "Spain",
   "homeCode": "ITA",
-  "awayCode": "KOR",
+  "awayCode": "ESP",
   "homeFlag": "it",
-  "awayFlag": "kr",
-  "group": "Davis Cup Final 8",
+  "awayFlag": "es",
+  "group": "Davis Cup Final",
   "matchday": 0,
-  "date": "2026-11-25",
+  "date": "2026-11-29",
   "time": "16:00 CET",
-  "venue": "SuperTennis Arena, BolognaFiere",
+  "venue": "Unipol Arena, BolognaFiere",
   "city": "Bologna",
-  "status": "FINISHED",
-  "homeScore": 2,
-  "awayScore": 1,
+  "status": "LIVE",
+  "homeScore": "1",
+  "awayScore": "0",
   "marquee": true,
-  "liveMinute": null,
+  "liveMinute": "Rubber 2",
   "image": "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg",
-  "decidedBy": "regular",
+  "decidedBy": null,
   "homePen": null,
   "awayPen": null,
   "sport": "tennis",
   "competition": "davis-cup-2026",
   "format": "team-match",
   "season": "2026",
-  "roundLabel": "Davis Cup Final 8 · Quarterfinals",
-  "resultSummary": "FINAL: Italy 2-1 South Korea (Musetti d Hong 6-0, 7-6(5); Kwon d Cobolli 3-6, 7-6(3), 7-6(5); Berrettini/Vavassori d Chung/Kwon 7-6(2), 7-6(11)).",
+  "roundLabel": "Davis Cup Final · Live",
+  "resultSummary": "LIVE Final (29 Nov): Italy 1-0 Spain (Musetti d Jodar 6-7(4), 6-2, 6-1; Cobolli vs Alcaraz in progress).",
   "leaderboard": [],
   "tennisSets": [],
   "sources": [
     {
-      "name": "Davis Cup Official: Italy vs South Korea Quarterfinal Tie",
-      "url": "https://www.daviscup.com/en/draws-results/tie.aspx"
+      "name": "Davis Cup Official: 2026 Final Italy vs Spain Live Tie",
+      "url": "https://www.daviscup.com/en/"
     },
     {
-      "name": "ATP Tour / CNA: Musetti gives Italy 1-0 lead over South Korea in Bologna",
-      "url": "https://www.channelnewsasia.com/sport/tennis-musetti-italy-davis-cup-south-korea-2026"
+      "name": "ATP Tour: Musetti Puts Italy Ahead in Bologna Final Against Spain",
+      "url": "https://www.atptour.com/en/news/italy-spain-davis-cup-final-2026"
     },
     {
-      "name": "GuelphToday / CP: Czechia sweep Canada 2-0 in Davis Cup quarterfinals",
-      "url": "https://www.guelphtoday.com/sports/czechia-canada-davis-cup-2026"
+      "name": "The Hindu / VAVEL: Italy vs Spain Finals Updates & Semifinal Recaps",
+      "url": "https://www.vavel.com/en/tennis/"
     }
   ]
 }

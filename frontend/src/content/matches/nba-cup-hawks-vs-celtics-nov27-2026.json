@@ -1,0 +1,77 @@
+{
+  "slug": "nba-cup-hawks-vs-celtics-nov27-2026",
+  "headline": "Emirates NBA Cup Drama: Jalen Johnson powers Hawks past Celtics 87-86 in TD Garden defense duel",
+  "whyCareScore": 9.1,
+  "whyCareReason": "Atlanta erased a 15-point first-quarter hole to stun Boston 87-86 on group-play finale night, punching the #2 seed in the East knockout bracket.",
+  "teaser": "Jalen Johnson logs 24 points and 12 rebounds while Nickeil Alexander-Walker scores 20 as Atlanta force 26 Boston turnovers to clinch 87-86 despite Neemias Queta 22 rebounds.",
+  "story": "Friday night Emirate NBA Cup group-stage finale (27 November) delivered playoff-level defense inside TD Garden as the Atlanta Hawks erased a 29-14 first-quarter deficit to defeat the Boston Celtics 87-86.\n\nJalen Johnson steered Atlanta with 24 points and 12 rebounds while Nickeil Alexander-Walker poured in 20 points and Luguentz Dort added 14 as Hawks defense harassed Boston into 26 turnovers.\n\nJayson Tatum finished with 20 points, nine rebounds, and five assists and Neemias Queta grabbed a monster 22 rebounds for Boston, whose late Derrick White buzzer-beating three fell one point short as both clubs nevertheless qualified for December quarterfinals.",
+  "stakes": "Atlanta (#2 seed) host #3 Philadelphia Dec 4 while #4 wild-card Boston visit top-seeded Detroit Dec 5 in Cup knockout play.",
+  "rivalryAngle": "Gritty 31-18 third-quarter blitz flipped TD Garden and set up an intriguing East Cup knockout rematch path.",
+  "funFacts": [
+    "Hawks outscored Boston 31-18 in the third quarter and forced 26 Celtics turnovers on Friday.",
+    "Neemias Queta pulled down 22 rebounds alongside 11 points for Boston.",
+    "Same Cup finale night: Spurs edged Lakers 99-96, Heat beat Knicks 108-105, and Pistons beat Bucks 113-98."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Jalen Johnson",
+      "team": "Atlanta Hawks",
+      "hook": "Posted 24 points, 12 rebounds, and 2 blocks to spearhead Atlanta comeback victory."
+    },
+    {
+      "name": "Nickeil Alexander-Walker",
+      "team": "Atlanta Hawks",
+      "hook": "Provided 20 vital points as Atlanta overcame a slow start."
+    },
+    {
+      "name": "Jayson Tatum",
+      "team": "Boston Celtics",
+      "hook": "Tallied 20 points, 9 rebounds, 5 assists, and 4 steals while Neemias Queta grabbed 22 boards."
+    }
+  ],
+  "headToHead": "27 November 2026. Emirates NBA Cup Group Finale. TD Garden, Boston. Final: Hawks 87, Celtics 86.",
+  "tags": [
+    "basketball",
+    "nba",
+    "nba-cup",
+    "hawks",
+    "celtics",
+    "jalen-johnson",
+    "tatum"
+  ],
+  "home": "Boston Celtics",
+  "away": "Atlanta Hawks",
+  "homeCode": "USA",
+  "awayCode": "USA",
+  "homeFlag": "us",
+  "awayFlag": "us",
+  "group": "Emirates NBA Cup",
+  "matchday": 6,
+  "date": "2026-11-27",
+  "time": "7:30 PM ET",
+  "venue": "TD Garden",
+  "city": "Boston",
+  "status": "FINISHED",
+  "homeScore": 86,
+  "awayScore": 87,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/1752757/pexels-photo-1752757.jpeg",
+  "decidedBy": "regular",
+  "homePen": null,
+  "awayPen": null,
+  "sport": "basketball",
+  "competition": "nba-2026-27",
+  "format": "team-match",
+  "season": "2026-27",
+  "roundLabel": "Emirates NBA Cup · Final",
+  "resultSummary": "FINAL (27 Nov): Hawks 87, Celtics 86 (Johnson 24/12, Alexander-Walker 20; Tatum 20/9/5, Queta 11/22).",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "RealGM / CBS News: Hawks 87-86 Celtics Box Score & Cup Bracket Recap",
+      "url": "https://basketball.realgm.com/nba/boxscores"
+    }
+  ]
+}

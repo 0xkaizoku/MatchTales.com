@@ -1,30 +1,35 @@
 {
   "slug": "qatar-gp-lusail-preview-2026",
-  "headline": "Qatar Grand Prix preview: three points split Hamilton, Russell, and Norris as the grid arrives in Lusail",
-  "whyCareScore": 8.8,
-  "whyCareReason": "After Las Vegas, Formula 1 returns to three practices and Sunday's 57-lap night race with P3 in both championships on a knife-edge.",
-  "teaser": "Round 22 heads to Lusail (27-29 Nov) with a standard weekend, no F1 sprint. Hamilton 267, Russell and Norris 264, Verstappen 304.",
-  "story": "Formula 1 trades Las Vegas neon for the floodlights of Lusail International Circuit as Round 22 of the 2026 World Championship unfolds in Qatar from Friday, 27 November through Sunday, 29 November.\n\nUnlike previous seasons, the 2026 Qatar Grand Prix runs under the standard weekend format with three practice sessions, Saturday qualifying (21:00 AST), and a 57-lap Grand Prix on Sunday night (19:00 AST). Practice opens on Friday with FP1 at 16:30 local time and night practice FP2 at 20:00.\n\nAlthough Mercedes driver Kimi Antonelli has wrapped up the Drivers crown (402 pts) and Mercedes own the Constructors title (666 pts), intense scraps remain live. Max Verstappen sits comfortably second on 304 points following his Vegas triumph, while just three points divide Lewis Hamilton (267) from George Russell and Lando Norris (264 apiece). Meanwhile, McLaren (431) sit just nine points shy of Red Bull (440) for third in Constructors.",
-  "stakes": "Just two Grands Prix remain (Qatar and Abu Dhabi) to settle Drivers P3 through P5 and the $10M Constructors battle between Red Bull and McLaren.",
-  "rivalryAngle": "After Norris and Piastri stormed the Vegas podium, McLaren carry huge high-downforce momentum into Lusail fast sweepers.",
+  "headline": "Qatar GP Final: Antonelli storms to 10th victory in Mercedes 1-2 as McLaren and Red Bull deadlock on 456",
+  "whyCareScore": 9.6,
+  "whyCareReason": "Antonelli reaches 10 wins on the year while Piastri P3 and Norris P5 pull McLaren level with Red Bull (456-456) entering next week Abu Dhabi finale.",
+  "teaser": "World champion Kimi Antonelli dominates Lusail ahead of floor-damaged poleman George Russell (+31.4s) and Oscar Piastri while McLaren tie Red Bull at 456 points.",
+  "story": "World champion Kimi Antonelli added a commanding 10th win of the 2026 season on Sunday night, 29 November, spearheading a Mercedes 1-2 finish under the Lusail floodlights at the Qatar Grand Prix.\n\nTeammate George Russell launched from pole position and held early command before striking track debris on the opening lap, sustaining heavy floor damage that capped his pace. Antonelli swept cleanly into control to win unchallenged, while Russell recovered superbly to finish second (+31.4s) ahead of McLaren Oscar Piastri in third.\n\nBehind the podium, Max Verstappen took fourth for Red Bull (clinching 2nd overall on 316 pts), followed by Lando Norris (5th), Lewis Hamilton (6th), Charles Leclerc (7th), and Isack Hadjar (8th). That haul brings McLaren level with Red Bull on 456 Constructors points ahead of the December 3-6 season finale in Abu Dhabi.",
+  "stakes": "Red Bull and McLaren enter Abu Dhabi tied on 456 Constructors points; Russell (282), Hamilton (275), and Norris (274) fight within eight points for P3.",
+  "rivalryAngle": "Poleman Russell hit opening-lap debris that compromised his floor before nursing his Mercedes home 31.4 seconds behind Antonelli.",
   "funFacts": [
-    "Qatar 2026 follows the traditional three-practice format with no Formula 1 sprint race.",
-    "Grand Prix lights out is Sunday, 29 November at 19:00 local AST (16:00 UTC) for 57 laps.",
-    "Ferrari (517) hold a 77-point lead over Red Bull (440), who lead McLaren (431) by 9 points."
+    "Kimi Antonelli notched his 10th Grand Prix victory of the 2026 season (427 Championship points).",
+    "McLaren (Norris 5th, Piastri 3rd) gained 25 points while Red Bull (Verstappen 4th, Hadjar 8th) took 16, knotting both teams at 456 points.",
+    "Fernando Alonso, Lance Stroll, and Arvid Lindblad retired from the Qatar Grand Prix."
   ],
   "keyPlayers": [
     {
-      "name": "Max Verstappen",
-      "team": "Red Bull",
-      "hook": "Carries Las Vegas win (1:27:39.624) into a standard Lusail weekend with no sprint."
+      "name": "Kimi Antonelli",
+      "team": "Mercedes",
+      "hook": "Claimed his 10th victory of the 2026 campaign cleanly in Lusail."
     },
     {
-      "name": "Lando Norris",
+      "name": "George Russell",
+      "team": "Mercedes",
+      "hook": "Overcame opening-lap floor damage from pole to salvage second (+31.4s) and climb to P3 in Drivers (282 pts)."
+    },
+    {
+      "name": "Oscar Piastri",
       "team": "McLaren",
-      "hook": "Tied on 264 points with George Russell and only 3 behind Lewis Hamilton."
+      "hook": "Scored a vital third-place podium finish to pull McLaren level with Red Bull on 456 points."
     }
   ],
-  "headToHead": "27-29 November 2026. Round 22. Lusail International Circuit, Qatar. Upcoming.",
+  "headToHead": "29 November 2026. Round 22. Lusail International Circuit. Final: 1. Antonelli, 2. Russell, 3. Piastri.",
   "tags": [
     "f1",
     "formula-1",
@@ -34,21 +39,21 @@
     "norris",
     "hamilton"
   ],
-  "home": "Max Verstappen",
-  "away": "Lando Norris",
-  "homeCode": "NED",
+  "home": "Kimi Antonelli",
+  "away": "George Russell",
+  "homeCode": "ITA",
   "awayCode": "ENG",
-  "homeFlag": "nl",
+  "homeFlag": "it",
   "awayFlag": "gb-eng",
   "group": "Formula 1",
   "matchday": 22,
-  "date": "2026-11-27",
-  "time": "16:30 AST",
+  "date": "2026-11-29",
+  "time": "19:00 AST",
   "venue": "Lusail International Circuit",
   "city": "Lusail",
-  "status": "UPCOMING",
-  "homeScore": null,
-  "awayScore": null,
+  "status": "FINISHED",
+  "homeScore": "1",
+  "awayScore": "2",
   "marquee": true,
   "liveMinute": null,
   "image": "https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg",
@@ -59,49 +64,67 @@
   "competition": "f1-2026",
   "format": "race",
   "season": "2026",
-  "roundLabel": "Round 22 · Qatar GP Preview",
-  "resultSummary": "UPCOMING (27-29 Nov): Antonelli 402 (Champ), Verstappen 304, Hamilton 267, Russell 264, Norris 264.",
+  "roundLabel": "Round 22 · Qatar GP Final",
+  "resultSummary": "FINAL (29 Nov): 1. Antonelli (Mercedes), 2. Russell (+31.4s), 3. Piastri (McLaren), 4. Verstappen, 5. Norris.",
   "leaderboard": [
     {
       "pos": "1",
-      "name": "Kimi Antonelli (Champion)",
-      "score": "402 pts",
-      "note": "Mercedes"
+      "name": "Kimi Antonelli",
+      "score": "Winner (Mercedes)",
+      "note": "10th season win (427 pts)"
     },
     {
       "pos": "2",
-      "name": "Max Verstappen",
-      "score": "304 pts",
-      "note": "Red Bull"
+      "name": "George Russell",
+      "score": "+31.4s (Mercedes)",
+      "note": "Poleman; floor damage (282 pts)"
     },
     {
       "pos": "3",
-      "name": "Lewis Hamilton",
-      "score": "267 pts",
-      "note": "Ferrari"
+      "name": "Oscar Piastri",
+      "score": "P3 (McLaren)",
+      "note": "182 pts; McLaren 456"
     },
     {
       "pos": "4",
-      "name": "George Russell",
-      "score": "264 pts",
-      "note": "Mercedes"
+      "name": "Max Verstappen",
+      "score": "P4 (Red Bull)",
+      "note": "316 pts (locked P2); RB 456"
     },
     {
       "pos": "5",
       "name": "Lando Norris",
-      "score": "264 pts",
-      "note": "McLaren"
+      "score": "P5 (McLaren)",
+      "note": "274 pts (McLaren 456)"
+    },
+    {
+      "pos": "6",
+      "name": "Lewis Hamilton",
+      "score": "P6 (Ferrari)",
+      "note": "275 pts (Ferrari locked P2)"
+    },
+    {
+      "pos": "7",
+      "name": "Charles Leclerc",
+      "score": "P7 (Ferrari)",
+      "note": "256 pts"
+    },
+    {
+      "pos": "8",
+      "name": "Isack Hadjar",
+      "score": "P8 (Red Bull)",
+      "note": "126 pts"
     }
   ],
   "tennisSets": [],
   "sources": [
     {
-      "name": "Formula 1 Official: 2026 Qatar Grand Prix Schedule & Timetable",
+      "name": "Formula 1 Official: Antonelli Leads Mercedes 1-2 at 2026 Qatar GP",
       "url": "https://www.formula1.com/en/racing/2026/qatar"
     },
     {
-      "name": "GridGuy / OneRacing: 2026 Drivers Standings Post-Las Vegas GP",
-      "url": "https://www.formula1.com/en/results/2026/drivers"
+      "name": "PlanetF1 / The Race: 2026 Qatar GP Classification & Championship Standings",
+      "url": "https://www.the-race.com/formula-1/qatar-gp-2026-results/"
     }
   ]
 }

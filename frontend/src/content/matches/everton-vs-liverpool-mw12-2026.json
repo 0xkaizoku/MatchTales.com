@@ -1,0 +1,70 @@
+{
+  "slug": "everton-vs-liverpool-mw12-2026",
+  "headline": "Merseyside Derby: Everton hold Liverpool 1-1 as Frimpong own-goal cancels out Szoboszlai opener",
+  "whyCareScore": 9.1,
+  "whyCareReason": "Liverpool win streak halts in fiery derby combat at Everton, moving the Reds to 22 points (7 behind Arsenal) and lifting Everton to 17.",
+  "teaser": "Dominik Szoboszlai fired Liverpool ahead inside five minutes before Jeremie Frimpong 25th-minute own-goal rescued a gritty point for Everton.",
+  "story": "Everton dug deep to deny rivals Liverpool on Sunday, 29 November, fighting out a ferocious 1-1 Merseyside derby stalemate that trimmed Liverpool hopes of gaining ground on leaders Arsenal.\n\nDominik Szoboszlai stunned the home faithful with a blistering fifth-minute opener for Liverpool. However, Everton pressed relentlessly and forced parity in the 25th minute when Liverpool fullback Jeremie Frimpong diverted the ball into his own net.\n\nNeither club could force a second-half winner, leaving Liverpool on 22 points (level with Brighton) and Everton climbing to 17 points across 12 fixtures.",
+  "stakes": "Liverpool drop two points in the top-four scrum (22 pts) while Everton earn a morale-boosting derby point to sit ninth on 17.",
+  "rivalryAngle": "Blistering early derby strike from Szoboszlai answered by an unforgiving 25th-minute own-goal.",
+  "funFacts": [
+    "Szoboszlai opener after 5 minutes marked Liverpool fastest Merseyside derby strike since 2021.",
+    "Brighton lost 1-0 to Newcastle on Sunday while Bournemouth beat Fulham 2-1 and Tottenham downed Sunderland 2-0."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Dominik Szoboszlai",
+      "team": "Liverpool",
+      "hook": "Struck inside five minutes to put Liverpool briefly in control of the derby."
+    },
+    {
+      "name": "Jeremie Frimpong",
+      "team": "Liverpool",
+      "hook": "Charged down the right flank all afternoon after suffering an unfortunate 25th-minute own goal."
+    }
+  ],
+  "headToHead": "29 November 2026. Premier League Matchweek 12. Liverpool Stadium. Final: Everton 1-1 Liverpool.",
+  "tags": [
+    "soccer",
+    "premier-league",
+    "everton",
+    "liverpool",
+    "merseyside-derby",
+    "szoboszlai"
+  ],
+  "home": "Everton",
+  "away": "Liverpool",
+  "homeCode": null,
+  "awayCode": null,
+  "homeFlag": "",
+  "awayFlag": "",
+  "group": "Premier League",
+  "matchday": 12,
+  "date": "2026-11-29",
+  "time": "14:00 GMT",
+  "venue": "Hill Dickinson Stadium",
+  "city": "Liverpool",
+  "status": "FINISHED",
+  "homeScore": 1,
+  "awayScore": 1,
+  "marquee": false,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/1171084/pexels-photo-1171084.jpeg",
+  "decidedBy": "regular",
+  "homePen": null,
+  "awayPen": null,
+  "sport": "soccer",
+  "competition": "premier-league-2026-27",
+  "format": "team-match",
+  "season": "2026-27",
+  "roundLabel": "Premier League · Matchweek 12",
+  "resultSummary": "FINAL (29 Nov): Everton 1-1 Liverpool (Frimpong 25 og; Szoboszlai 5). Liverpool 22 pts, Everton 17 pts.",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "InfoNews / Sky Sports: Everton 1-1 Liverpool Merseyside Derby Recap",
+      "url": "https://www.skysports.com/football"
+    }
+  ]
+}

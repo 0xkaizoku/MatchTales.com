@@ -1,0 +1,73 @@
+{
+  "slug": "nba-cup-quarterfinals-bracket-preview-2026",
+  "headline": "Emirates NBA Cup Quarterfinals Bracket: Celtics visit #1 Pistons, Spurs face #1 Mavericks Dec 4-5",
+  "whyCareScore": 8.8,
+  "whyCareReason": "Eight knockout teams are locked for single-elimination NBA Cup action starting Friday Dec 4, culminating in Indianapolis on Dec 11.",
+  "teaser": "Dec 4 (Prime Video): 76ers at Hawks (7 PM ET), Spurs at Mavericks (9:30 PM ET). Dec 5: Celtics at Pistons (7:30 PM ET), Grizzlies at Blazers (10 PM ET).",
+  "story": "Following a thrilling Thanksgiving weekend conclusion to Emirates NBA Cup group play on Friday (Hawks 87-86 Celtics, Spurs 99-96 Lakers, Pistons 113-98 Bucks) and Saturday regular-season blowouts (Bucks 119-111 Thunder, Rockets 131-93 Sixers), the 2026 Cup Knockout Bracket is set.\n\nFriday, 4 December tips off the quarterfinals on Prime Video: #3 Philadelphia visit #2 Atlanta (7:00 PM ET) before an all-Texas Western battle pits Victor Wembanyama #4 San Antonio Spurs against #1 Dallas Mavericks (9:30 PM ET).\n\nSaturday, 5 December sends #4 Boston Celtics to #1 Detroit Pistons (7:30 PM ET) and #3 Memphis Grizzlies to #2 Portland Trail Blazers (10:00 PM ET) ahead of the Dec 11 Championship Game at Hinkle Fieldhouse in Indianapolis.",
+  "stakes": "Win-or-go-home knockout basketball shifts into December, with high seeds hosting semifinals leading to Indianapolis.",
+  "rivalryAngle": "Detroit top East seed faces defending-powerhouse Boston while Cooper Flagg Dallas meets Victor Wembanyama Spurs.",
+  "funFacts": [
+    "Friday Dec 4 matchups: 76ers at Hawks (7:00 PM ET) and Spurs at Mavericks (9:30 PM ET).",
+    "Saturday Dec 5 matchups: Celtics at Pistons (7:30 PM ET) and Grizzlies at Blazers (10:00 PM ET).",
+    "The 2026 Cup Championship Game will be staged December 11 at Hinkle Fieldhouse in Indianapolis."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Cooper Flagg",
+      "team": "Dallas Mavericks",
+      "hook": "Anchors #1 West seed Dallas into Friday night showdown against San Antonio."
+    },
+    {
+      "name": "Cade Cunningham",
+      "team": "Detroit Pistons",
+      "hook": "Detroit owns East top seed and hosts Boston Dec 5 at Little Caesars Arena."
+    }
+  ],
+  "headToHead": "4-5 December 2026. Emirates NBA Cup Quarterfinals. Upcoming.",
+  "tags": [
+    "basketball",
+    "nba",
+    "nba-cup",
+    "quarterfinals",
+    "pistons",
+    "mavericks",
+    "celtics",
+    "spurs"
+  ],
+  "home": "Detroit Pistons",
+  "away": "Boston Celtics",
+  "homeCode": "USA",
+  "awayCode": "USA",
+  "homeFlag": "us",
+  "awayFlag": "us",
+  "group": "Emirates NBA Cup QF",
+  "matchday": 7,
+  "date": "2026-12-04",
+  "time": "7:00 PM ET",
+  "venue": "Little Caesars Arena",
+  "city": "Detroit",
+  "status": "UPCOMING",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": false,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/1752757/pexels-photo-1752757.jpeg",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "basketball",
+  "competition": "nba-2026-27",
+  "format": "team-match",
+  "season": "2026-27",
+  "roundLabel": "Emirates NBA Cup · Quarterfinals",
+  "resultSummary": "UPCOMING Dec 4-5: 76ers at Hawks, Spurs at Mavs; Celtics at Pistons, Grizzlies at Blazers.",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "SLAM / Sports Illustrated: 2026 Emirates NBA Cup Quarterfinals Schedule",
+      "url": "https://www.nba.com/nba-cup/2026"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "slug": "davis-cup-britain-vs-germany-nov26-2026",
-  "headline": "Davis Cup: Great Britain beat Germany 2-1 to reach first semifinal since 2019",
+  "headline": "Davis Cup Quarterfinal: Patten and Skupski seal Great Britain 2-1 win over Germany in Bologna",
   "whyCareScore": 9.2,
   "whyCareReason": "Patten and Skupski win the decisive doubles after Norrie beats Struff and Zverev levels against Fery.",
-  "teaser": "Norrie d Struff 6-3, 3-6, 6-2; Zverev d Fery 6-3, 6-2; Patten and Skupski d Krawietz and Puetz 6-2, 7-6(6).",
-  "story": "Great Britain beat Germany 2-1 in the Davis Cup Final 8 quarterfinals on Thursday, 26 November, at SuperTennis Arena in Bologna and reached a first semifinal since 2019.\n\nCameron Norrie beat Jan-Lennard Struff 6-3, 3-6, 6-2, saving four break points at 2-2 in the third set. World No. 1 Alexander Zverev leveled the tie by beating Arthur Fery 6-3, 6-2.\n\nHenry Patten and Neal Skupski then beat Kevin Krawietz and Tim Puetz 6-2, 7-6(6) in the decisive doubles. Great Britain will meet Austria or Spain on Saturday. Austria vs Spain at 17:00 CET on Thursday is unpublished as a final.",
+  "teaser": "Cameron Norrie defeated Jan-Lennard Struff before Henry Patten and Neal Skupski swept Krawietz and Puetz 6-2, 7-6(6) to decide the quarterfinal.",
+  "story": "Great Britain outlasted Germany 2-1 in Thursday Bologna quarterfinal action (26 November) at SuperTennis Arena before eventually bowing out to Spain in the semifinals.\n\nCameron Norrie gave Great Britain the early lead by beating Jan-Lennard Struff 6-3, 3-6, 6-2. Alexander Zverev pulled Germany level by dismissing Arthur Fery 6-3, 6-2, sending the tie to decisive doubles.\n\nHenry Patten and Neal Skupski stepped up in the clutch, dispatching Kevin Krawietz and Tim Puetz 6-2, 7-6(6) to book Great Britain semifinal berth.",
   "stakes": "Great Britain are into a first Davis Cup Final 4 since 2019 and wait on Austria vs Spain for a Saturday opponent.",
   "rivalryAngle": "A new Patten-Skupski pairing closed a 1-1 tie against Germany experienced doubles pair.",
   "funFacts": [
@@ -16,17 +16,17 @@
     {
       "name": "Cameron Norrie",
       "team": "Great Britain",
-      "hook": "Beat Jan-Lennard Struff 6-3, 3-6, 6-2 to put GB 1-0 up."
+      "hook": "Opened Thursday tie with a clinical 6-3, 3-6, 6-2 singles victory over Jan-Lennard Struff."
     },
     {
-      "name": "Henry Patten",
+      "name": "Henry Patten & Neal Skupski",
       "team": "Great Britain",
-      "hook": "Won the decisive doubles with Neal Skupski 6-2, 7-6(6)."
+      "hook": "Sealed the 2-1 quarterfinal triumph with a 6-2, 7-6(6) win over Krawietz and Puetz."
     },
     {
       "name": "Alexander Zverev",
       "team": "Germany",
-      "hook": "Leveled the tie 6-3, 6-2 over Arthur Fery."
+      "hook": "Defeated Arthur Fery 6-3, 6-2 in second singles to keep Germany alive until doubles."
     }
   ],
   "headToHead": "26 November 2026. 10:00 CET. SuperTennis Arena, Bologna. Final: Great Britain 2-1 Germany.",
@@ -52,8 +52,8 @@
   "venue": "SuperTennis Arena, BolognaFiere",
   "city": "Bologna",
   "status": "FINISHED",
-  "homeScore": 2,
-  "awayScore": 1,
+  "homeScore": "2",
+  "awayScore": "1",
   "marquee": true,
   "liveMinute": null,
   "image": "https://images.pexels.com/photos/2291006/pexels-photo-2291006.jpeg",
@@ -64,8 +64,8 @@
   "competition": "davis-cup-2026",
   "format": "team-match",
   "season": "2026",
-  "roundLabel": "Davis Cup Final 8 · Thursday Quarterfinal",
-  "resultSummary": "FINAL: Great Britain 2-1 Germany (Norrie d Struff 6-3, 3-6, 6-2; Zverev d Fery 6-3, 6-2; Patten/Skupski d Krawietz/Puetz 6-2, 7-6(6)). Austria vs Spain 17:00 CET unpublished.",
+  "roundLabel": "Davis Cup Quarterfinal · Final",
+  "resultSummary": "FINAL (26 Nov): Great Britain 2-1 Germany (Norrie d Struff, Zverev d Fery, Patten/Skupski 6-2, 7-6(6)).",
   "leaderboard": [],
   "tennisSets": [],
   "sources": [

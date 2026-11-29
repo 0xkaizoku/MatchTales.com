@@ -1,0 +1,96 @@
+{
+  "slug": "bmw-australian-pga-sydney-2026",
+  "headline": "BMW Australian PGA Championship: Nicolai von Dellingshausen wins by two at 16-under 272 in Sydney",
+  "whyCareScore": 8.9,
+  "whyCareReason": "Germany Nicolai von Dellingshausen wire-to-wire push from round two earns his second DP World Tour title ahead of Nicolai Hojgaard, Haydn Barron, and Kiradech Aphibarnrat.",
+  "teaser": "Von Dellingshausen closes at 16-under 272 at The Lakes Golf Club to seal a two-shot triumph in Sydney ahead of next week Hero World Challenge and Australian Open.",
+  "story": "Germany Nicolai von Dellingshausen completed a composed wire-to-wire stretch since the second round on Sunday, 29 November, winning the BMW Australian PGA Championship by two strokes at The Lakes Golf Club in Sydney.\n\nPosting 16-under-par 272 across four crisp days in New South Wales, von Dellingshausen captured his second career DP World Tour title while holding off a three-way chase at 14-under.\n\nNicolai Hojgaard, Haydn Barron, and Kiradech Aphibarnrat shared second place two shots adrift, turning golf spotlight cleanly toward next week twin December showcases: Tiger Woods Hero World Challenge (3-6 Dec in Albany, Bahamas) and the Australian Open at Kingston Heath in Melbourne.",
+  "stakes": "Second DP World Tour title elevates von Dellingshausen into the early 2027 international points lead ahead of Melbourne.",
+  "rivalryAngle": "German star fended off Ryder Cup winner Nicolai Hojgaard and home contender Haydn Barron down Sydney back nine.",
+  "funFacts": [
+    "Nicolai von Dellingshausen led after every round from Friday through Sunday championship ceremony.",
+    "Hojgaard, Barron, and Aphibarnrat deadlocked at 14-under, two behind von Dellingshausen 16-under 272.",
+    "Attention moves Dec 3-6 to both Kingston Heath (Australian Open) and Albany (Hero World Challenge)."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Nicolai von Dellingshausen",
+      "team": "Germany",
+      "hook": "Shot 16-under 272 to claim his second career DP World Tour trophy."
+    },
+    {
+      "name": "Haydn Barron",
+      "team": "Australia",
+      "hook": "Shared T2 at 14-under on home Australian turf alongside Nicolai Hojgaard and Kiradech Aphibarnrat."
+    }
+  ],
+  "headToHead": "26-29 November 2026. The Lakes Golf Club, Sydney. Winner: Nicolai von Dellingshausen (-16, 272).",
+  "tags": [
+    "golf",
+    "dp-world-tour",
+    "australian-pga",
+    "sydney",
+    "von-dellingshausen",
+    "hojgaard"
+  ],
+  "home": "Nicolai von Dellingshausen",
+  "away": "Haydn Barron",
+  "homeCode": "GER",
+  "awayCode": "AUS",
+  "homeFlag": "de",
+  "awayFlag": "au",
+  "group": "DP World Tour",
+  "matchday": 4,
+  "date": "2026-11-29",
+  "time": "16:30 AEDT",
+  "venue": "The Lakes Golf Club",
+  "city": "Sydney",
+  "status": "FINISHED",
+  "homeScore": "-16",
+  "awayScore": "-14",
+  "marquee": false,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg",
+  "decidedBy": "regular",
+  "homePen": null,
+  "awayPen": null,
+  "sport": "golf",
+  "competition": "dp-world-tour-2026",
+  "format": "leaderboard",
+  "season": "2026-27",
+  "roundLabel": "BMW Australian PGA · Final",
+  "resultSummary": "FINAL (29 Nov): 1. N. von Dellingshausen -16 (272); T2. N. Hojgaard, H. Barron, K. Aphibarnrat -14.",
+  "leaderboard": [
+    {
+      "pos": "1",
+      "name": "Nicolai von Dellingshausen",
+      "score": "-16 (272)",
+      "note": "Winner (2-shot victory)"
+    },
+    {
+      "pos": "T2",
+      "name": "Nicolai Hojgaard",
+      "score": "-14 (274)",
+      "note": "Runner-up"
+    },
+    {
+      "pos": "T2",
+      "name": "Haydn Barron",
+      "score": "-14 (274)",
+      "note": "Runner-up"
+    },
+    {
+      "pos": "T2",
+      "name": "Kiradech Aphibarnrat",
+      "score": "-14 (274)",
+      "note": "Runner-up"
+    }
+  ],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "DP World Tour / Golf News Net: Von Dellingshausen Wins BMW Australian PGA",
+      "url": "https://www.europeantour.com/dpworld-tour/"
+    }
+  ]
+}

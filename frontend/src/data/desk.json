@@ -1,125 +1,125 @@
 {
-  "asOf": "2026-11-26",
+  "asOf": "2026-11-29",
   "premierLeagueTable": [
     {
       "pos": 1,
       "team": "Arsenal",
-      "p": 11,
+      "p": 12,
       "w": 9,
-      "d": 1,
+      "d": 2,
       "l": 1,
-      "gf": 17,
-      "ga": 7,
+      "gf": 19,
+      "ga": 9,
       "gd": 10,
-      "pts": 28
+      "pts": 29
     },
     {
       "pos": 2,
-      "team": "Brighton",
-      "p": 11,
+      "team": "Manchester City",
+      "p": 12,
       "w": 7,
-      "d": 1,
+      "d": 2,
       "l": 3,
-      "gf": 26,
-      "ga": 9,
-      "gd": 17,
-      "pts": 22
+      "gf": 24,
+      "ga": 16,
+      "gd": 8,
+      "pts": 23
     },
     {
       "pos": 3,
-      "team": "Manchester City",
-      "p": 11,
+      "team": "Brighton",
+      "p": 12,
       "w": 7,
       "d": 1,
-      "l": 3,
-      "gf": 22,
-      "ga": 14,
-      "gd": 8,
+      "l": 4,
+      "gf": 26,
+      "ga": 10,
+      "gd": 16,
       "pts": 22
     },
     {
       "pos": 4,
       "team": "Liverpool",
-      "p": 11,
+      "p": 12,
       "w": 6,
-      "d": 3,
+      "d": 4,
       "l": 2,
-      "gf": 18,
-      "ga": 10,
+      "gf": 19,
+      "ga": 11,
       "gd": 8,
-      "pts": 21
+      "pts": 22
     },
     {
       "pos": 5,
       "team": "Bournemouth",
-      "p": 11,
-      "w": 5,
+      "p": 12,
+      "w": 6,
       "d": 3,
       "l": 3,
-      "gf": 18,
-      "ga": 14,
-      "gd": 4,
-      "pts": 18
+      "gf": 20,
+      "ga": 15,
+      "gd": 5,
+      "pts": 21
     },
     {
       "pos": 6,
       "team": "Brentford",
-      "p": 11,
-      "w": 4,
+      "p": 12,
+      "w": 5,
       "d": 5,
       "l": 2,
-      "gf": 20,
+      "gf": 24,
       "ga": 11,
-      "gd": 9,
-      "pts": 17
+      "gd": 13,
+      "pts": 20
     },
     {
       "pos": 7,
       "team": "Leeds",
-      "p": 11,
-      "w": 4,
+      "p": 12,
+      "w": 5,
       "d": 5,
       "l": 2,
-      "gf": 14,
+      "gf": 17,
       "ga": 9,
-      "gd": 5,
-      "pts": 17
+      "gd": 8,
+      "pts": 20
     },
     {
       "pos": 8,
-      "team": "Chelsea",
-      "p": 11,
+      "team": "Tottenham",
+      "p": 12,
       "w": 5,
-      "d": 1,
-      "l": 5,
-      "gf": 20,
-      "ga": 20,
-      "gd": 0,
-      "pts": 16
+      "d": 3,
+      "l": 4,
+      "gf": 14,
+      "ga": 11,
+      "gd": 3,
+      "pts": 18
     },
     {
       "pos": 9,
       "team": "Everton",
-      "p": 11,
+      "p": 12,
       "w": 4,
-      "d": 4,
+      "d": 5,
       "l": 3,
-      "gf": 12,
-      "ga": 14,
+      "gf": 13,
+      "ga": 15,
       "gd": -2,
-      "pts": 16
+      "pts": 17
     },
     {
       "pos": 10,
-      "team": "Tottenham",
-      "p": 11,
-      "w": 4,
-      "d": 3,
-      "l": 4,
-      "gf": 12,
-      "ga": 11,
-      "gd": 1,
-      "pts": 15
+      "team": "Chelsea",
+      "p": 12,
+      "w": 5,
+      "d": 1,
+      "l": 6,
+      "gf": 22,
+      "ga": 23,
+      "gd": -1,
+      "pts": 16
     }
   ],
   "f1Drivers": [
@@ -127,59 +127,65 @@
       "pos": 1,
       "name": "Kimi Antonelli (Champion)",
       "team": "Mercedes",
-      "pts": 402
+      "pts": 427
     },
     {
       "pos": 2,
       "name": "Max Verstappen",
       "team": "Red Bull",
-      "pts": 304
+      "pts": 316
     },
     {
       "pos": 3,
-      "name": "Lewis Hamilton",
-      "team": "Ferrari",
-      "pts": 267
+      "name": "George Russell",
+      "team": "Mercedes",
+      "pts": 282
     },
     {
       "pos": 4,
-      "name": "George Russell",
-      "team": "Mercedes",
-      "pts": 264
+      "name": "Lewis Hamilton",
+      "team": "Ferrari",
+      "pts": 275
     },
     {
       "pos": 5,
       "name": "Lando Norris",
       "team": "McLaren",
-      "pts": 264
+      "pts": 274
     },
     {
       "pos": 6,
       "name": "Charles Leclerc",
       "team": "Ferrari",
-      "pts": 250
+      "pts": 256
+    },
+    {
+      "pos": 7,
+      "name": "Oscar Piastri",
+      "team": "McLaren",
+      "pts": 182
     }
   ],
   "f1Constructors": [
     {
       "pos": 1,
       "name": "Mercedes (Champions)",
-      "pts": 666
+      "pts": 709
     },
     {
       "pos": 2,
       "name": "Ferrari",
-      "pts": 517
+      "pts": 531
     },
     {
       "pos": 3,
-      "name": "Red Bull",
-      "pts": 440
+      "name": "McLaren",
+      "pts": 456
     },
     {
       "pos": 4,
-      "name": "McLaren",
-      "pts": 431
+      "name": "Red Bull",
+      "pts": 456
     }
   ],
   "wnbaSeeds": [
@@ -612,38 +618,52 @@
     },
     {
       "date": "2026-11-25",
-      "time": "8:00 p.m. ET",
+      "time": "8:15 p.m. ET",
       "home": "Los Angeles Rams",
       "away": "Green Bay Packers",
-      "note": "FINAL: Rams 26, Packers 13. Corum 32-184-1 TD, McManus 4 FGs. LAR 7-4 fifth straight, GB 6-5."
+      "note": "FINAL (Netflix Thanksgiving Eve): Rams 26, Packers 13. Blake Corum 184 rush yds, 1 TD; LA 5th straight win."
     },
     {
       "date": "2026-11-26",
       "time": "1:00 p.m. ET",
       "home": "Detroit Lions",
       "away": "Chicago Bears",
-      "note": "UPCOMING Thanksgiving Day (CBS): Both rivals 8-2 at Ford Field for NFC North lead."
+      "note": "FINAL (Thanksgiving CBS): Bears 39, Lions 35. Caleb Williams 6-yd TD to Rome Odunze with 3s left; Bears 9-2, Lions 8-3."
     },
     {
       "date": "2026-11-26",
       "time": "4:30 p.m. ET",
       "home": "Dallas Cowboys",
       "away": "Philadelphia Eagles",
-      "note": "UPCOMING Thanksgiving Day (FOX): Cowboys (5-6) host Eagles (3-7) at AT&T Stadium."
+      "note": "FINAL (Thanksgiving FOX): Eagles 39, Cowboys 38. Largest Thanksgiving comeback (down 31-10); Jake Elliott 59-yd GW FG with 2s left."
     },
     {
       "date": "2026-11-26",
       "time": "8:20 p.m. ET",
       "home": "Buffalo Bills",
       "away": "Kansas City Chiefs",
-      "note": "UPCOMING Thanksgiving Night (NBC): Chiefs (8-2) at Bills (9-1) in AFC heavyweight clash."
+      "note": "FINAL (Thanksgiving NBC): Bills 13, Chiefs 10. Tyler Bass 57-yd walk-off FG; Buffalo leads AFC at 10-1, Chiefs 8-3."
     },
     {
       "date": "2026-11-27",
       "time": "3:00 p.m. ET",
       "home": "Pittsburgh Steelers",
       "away": "Denver Broncos",
-      "note": "UPCOMING Black Friday (Prime Video): Broncos (8-2) visit Steelers (6-4)."
+      "note": "FINAL (Black Friday Prime): Steelers 27, Broncos 5 (NFL Scorigami). T.J. Watt fumble TD, Jalen Ramsey pick-six; Steelers force 3 turnovers."
+    },
+    {
+      "date": "2026-11-29",
+      "time": "4:25 p.m. ET",
+      "home": "San Francisco 49ers",
+      "away": "Seattle Seahawks",
+      "note": "UPCOMING Sun Week 12 (FOX): Seahawks (6-4) at NFC-leading 49ers (9-1) in NFC West clash."
+    },
+    {
+      "date": "2026-11-29",
+      "time": "8:20 p.m. ET",
+      "home": "Cleveland Browns",
+      "away": "Las Vegas Raiders",
+      "note": "UPCOMING Sunday Night Football (NBC): Raiders visit Browns in Week 12 primetime."
     }
   ],
   "usOpenQF": [
@@ -805,15 +825,27 @@
     },
     {
       "draw": "Davis Cup QF",
-      "p1": "Italy",
-      "p2": "South Korea",
-      "status": "Italy won 2-1 on 25 Nov (Musetti d Hong 6-0, 7-6(5); Kwon d Cobolli 3-6, 7-6(3), 7-6(5); Berrettini/Vavassori d Chung/Kwon 7-6(2), 7-6(11))"
-    },
-    {
-      "draw": "Davis Cup QF",
       "p1": "Great Britain",
       "p2": "Germany",
-      "status": "Great Britain won 2-1 on 26 Nov (Norrie d Struff 6-3, 3-6, 6-2; Zverev d Fery 6-3, 6-2; Patten/Skupski d Krawietz/Puetz 6-2, 7-6(6)). Austria vs Spain 17:00 CET unpublished."
+      "status": "GB won 2-1 on 26 Nov (Norrie d Struff, Zverev d Fery, Patten/Skupski 6-2, 7-6(6))"
+    },
+    {
+      "draw": "Davis Cup SF",
+      "p1": "Italy",
+      "p2": "Czechia",
+      "status": "Italy won 2-1 (Musetti d Mensik; Musetti/Vavassori d Lehecka/Machac 3-6, 6-1, 7-6)"
+    },
+    {
+      "draw": "Davis Cup SF",
+      "p1": "Spain",
+      "p2": "Great Britain",
+      "status": "Spain won 2-0 (Jodar d Norrie 6-2, 7-5; Alcaraz d Fery 6-2, 6-1)"
+    },
+    {
+      "draw": "Davis Cup Final",
+      "p1": "Italy",
+      "p2": "Spain",
+      "status": "LIVE 29 Nov: Italy 1-0 Spain (Musetti d Jodar 6-7(4), 6-2, 6-1; Cobolli vs Alcaraz underway)"
     }
   ]
 }
