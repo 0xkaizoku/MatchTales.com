@@ -1,0 +1,70 @@
+{
+  "slug": "brentford-vs-arsenal-mw13-2026",
+  "headline": "Premier League MW13 Preview: 4-0 Old Trafford conquerors Brentford test leaders Arsenal Wednesday",
+  "whyCareScore": 9.3,
+  "whyCareReason": "After smashing Man United 4-0 Saturday and climbing to sixth (20 pts), Brentford host league-leading Arsenal (29 pts) in a crucial midweek London derby.",
+  "teaser": "Brentford ride high off a 4-0 rout at Man United to welcome table-topping Arsenal (29 pts) Wednesday at 20:15 GMT in a stacked Matchweek 13.",
+  "story": "No rest comes in the Premier League festive sprint: fresh from Sunday thrilling 2-2 draw with Manchester City, leaders Arsenal (29 pts) travel across London to face flying Brentford (20 pts) on Wednesday, 2 December (20:15 GMT).\n\nBrentford enter Matchweek 13 in sixth place brimming with confidence after routing Manchester United 4-0 at Old Trafford on Saturday, while Arsenal know Manchester City (23 pts, hosting Leeds), Brighton (22, at Bournemouth), and Liverpool (22, hosting Sunderland) all play the same evening.",
+  "stakes": "Arsenal seek to protect their six-point lead (29 vs 23) while Brentford hunt top-five qualification momentum.",
+  "rivalryAngle": "West-vs-North London derby on a crowded Wednesday slate featuring eight Premier League kickoffs.",
+  "funFacts": [
+    "Matchweek 13 opens Tuesday Dec 1 with Coventry City vs Ipswich Town (20:00 GMT).",
+    "Wednesday Dec 2 packs eight Premier League matches including Brentford-Arsenal and Man City-Leeds.",
+    "Brentford moved to +13 GD and 20 points after thrashing Manchester United 4-0."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Bukayo Saka",
+      "team": "Arsenal",
+      "hook": "Key creative force for 29-point Arsenal chasing victory at Gtech Community Stadium."
+    },
+    {
+      "name": "Jurrien Timber",
+      "team": "Arsenal",
+      "hook": "Scored Arsenal 83rd-minute equalizer against Man City on Sunday."
+    }
+  ],
+  "headToHead": "2 December 2026. 20:15 GMT. Gtech Community Stadium, London. Matchweek 13.",
+  "tags": [
+    "soccer",
+    "premier-league",
+    "brentford",
+    "arsenal",
+    "matchweek-13"
+  ],
+  "home": "Brentford",
+  "away": "Arsenal",
+  "homeCode": null,
+  "awayCode": null,
+  "homeFlag": "",
+  "awayFlag": "",
+  "group": "Premier League",
+  "matchday": 13,
+  "date": "2026-12-02",
+  "time": "20:15 GMT",
+  "venue": "Gtech Community Stadium",
+  "city": "London",
+  "status": "UPCOMING",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/1171084/pexels-photo-1171084.jpeg",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "soccer",
+  "competition": "premier-league-2026-27",
+  "format": "team-match",
+  "season": "2026-27",
+  "roundLabel": "Premier League · Matchweek 13",
+  "resultSummary": "UPCOMING Wed Dec 2 (20:15 GMT): Brentford (20 pts) vs Arsenal (29 pts). MW13 opens Tue Coventry-Ipswich.",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "Premier League Official: Matchweek 13 Full Midweek Fixture List",
+      "url": "https://www.premierleague.com/fixtures"
+    }
+  ]
+}

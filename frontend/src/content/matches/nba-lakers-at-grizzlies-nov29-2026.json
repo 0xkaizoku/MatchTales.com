@@ -1,0 +1,81 @@
+{
+  "slug": "nba-lakers-at-grizzlies-nov29-2026",
+  "headline": "NBA: Luka Doncic drops 38 and Austin Reaves adds 27 as Lakers hold off Grizzlies 103-95 for 16-4 start",
+  "whyCareScore": 9.2,
+  "whyCareReason": "Doncic hit six threes and scored 10 fourth-quarter points to stave off Memphis rally on a Sunday featuring Wembanyama 40 and Giannis 36 off the bench.",
+  "teaser": "Luka Doncic pours in 38 points and Austin Reaves shoots 14-of-16 at the line (27 pts) while Walker Kessler grabs 16 rebounds as Los Angeles move to 16-4 in Memphis.",
+  "story": "The Los Angeles Lakers rolled to a sparkling 16-4 start on Sunday, 29 November, riding Luka Doncic brilliance to a 103-95 victory over the Memphis Grizzlies (15-6) inside FedExForum.\n\nDoncic drained six three-pointers on his way to 38 points, seven rebounds, and six assists, calmly supplying 10 critical fourth-quarter points to extinguish a gritty Memphis comeback. Austin Reaves pitched in 27 points, eight rebounds, and six assists on 14-of-16 free-throw shooting, while center Walker Kessler controlled the paint with 11 points and 16 rebounds against Grizzlies rebound leader Cedric Coward (16 points, 13 rebounds).\n\nSunday slate also produced Victor Wembanyama pouring in 40 points as San Antonio crushed Boston 126-105, Giannis Antetokounmpo erupting for 36 points off Miami bench to sink Cleveland 124-119, and Gui Santos buzzer-beating layup handing Golden State a 105-103 win over the skidding Clippers.",
+  "stakes": "Lakers climb to 16-4 in the Western Conference race ahead of Monday night road test in Houston.",
+  "rivalryAngle": "Doncic and Reaves out-duel Memphis young core (Coward, Murray, Stewart) in pivotal West clash.",
+  "funFacts": [
+    "Luka Doncic delivered 10 of his 38 points in the fourth quarter to protect a 33-16 first-quarter cushion.",
+    "Austin Reaves went 14-for-16 from the free-throw line for 27 points, 8 rebounds, and 6 assists.",
+    "Elsewhere Sunday: Wembanyama dropped 40 on Boston (126-105) and Giannis scored 36 off the bench for Miami (124-119)."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Luka Doncic",
+      "team": "Los Angeles Lakers",
+      "hook": "Lit up Memphis with 38 points, 7 rebounds, 6 assists, and six threes."
+    },
+    {
+      "name": "Austin Reaves",
+      "team": "Los Angeles Lakers",
+      "hook": "Scored 27 points on 14-of-16 foul shooting with 8 boards and 6 assists."
+    },
+    {
+      "name": "Cedric Coward",
+      "team": "Memphis Grizzlies",
+      "hook": "Led Memphis comeback effort with a 16-point, 13-rebound double-double."
+    }
+  ],
+  "headToHead": "29 November 2026. FedExForum, Memphis. Final: Lakers 103, Grizzlies 95 (LAL 16-4, MEM 15-6).",
+  "tags": [
+    "basketball",
+    "nba",
+    "lakers",
+    "grizzlies",
+    "doncic",
+    "reaves",
+    "kessler"
+  ],
+  "home": "Memphis Grizzlies",
+  "away": "Los Angeles Lakers",
+  "homeCode": "USA",
+  "awayCode": "USA",
+  "homeFlag": "us",
+  "awayFlag": "us",
+  "group": "NBA",
+  "matchday": 0,
+  "date": "2026-11-29",
+  "time": "7:00 PM ET",
+  "venue": "FedExForum",
+  "city": "Memphis",
+  "status": "FINISHED",
+  "homeScore": 95,
+  "awayScore": 103,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/1752757/pexels-photo-1752757.jpeg",
+  "decidedBy": "regular",
+  "homePen": null,
+  "awayPen": null,
+  "sport": "basketball",
+  "competition": "nba-2026-27",
+  "format": "team-match",
+  "season": "2026-27",
+  "roundLabel": "NBA Regular Season · Final",
+  "resultSummary": "FINAL (29 Nov): Lakers 103, Grizzlies 95 (Doncic 38/7/6, Reaves 27, Kessler 11/16). LAL 16-4, MEM 15-6.",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "RotoWire / Washington Post: Doncic Scores 38 as Lakers Hold Off Grizzlies 103-95",
+      "url": "https://www.nba.com/games"
+    },
+    {
+      "name": "CBS Sports / RealGM: Heat 124-119 Cavs (Giannis 36) & Spurs 126-105 Celtics (Wemby 40)",
+      "url": "https://www.cbssports.com/nba/"
+    }
+  ]
+}

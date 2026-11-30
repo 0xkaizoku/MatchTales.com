@@ -1,0 +1,101 @@
+{
+  "slug": "hero-world-challenge-albany-preview-2026",
+  "headline": "Hero World Challenge Preview: Scottie Scheffler, Hideki Matsuyama, and host Tiger Woods gather at Albany Dec 3-6",
+  "whyCareScore": 9.0,
+  "whyCareReason": "World No. 1 Scottie Scheffler and defending champ Hideki Matsuyama lead an elite 20-player field in the Bahamas as Rory McIlroy headlines Kingston Heath in Australia.",
+  "teaser": "Twenty stars assemble Dec 3-6 in Albany, Bahamas alongside Tiger Woods, while Rory McIlroy, Cameron Smith, and Open champ Ryan Fox battle at the Australian Open.",
+  "story": "December opens with a bi-continental golf showcase from Thursday 3 to Sunday 6 December, pitting Tiger Woods star-studded Hero World Challenge in Albany, Bahamas against the 122nd Australian Open at Kingston Heath in Melbourne.\n\nDefending champion Hideki Matsuyama returns to Albany to protect his 2025 trophy against World No. 1 Scottie Scheffler, Xander Schauffele, Matt Fitzpatrick, Cameron Young, Sam Burns, Rickie Fowler, Keegan Bradley, and host Tiger Woods in the exclusive 20-man field.\n\nMeanwhile down under, Rory McIlroy launches his new DP World Tour campaign alongside Open Champion Ryan Fox, defending Australian Open winner Rasmus Neergaard-Petersen, Cameron Smith, Adam Scott, and Min Woo Lee chasing the Stonehaven Cup and three Open Championship spots.",
+  "stakes": "Official World Golf Ranking points on New Providence while three 155th Open Championship places lie up for grabs in Melbourne.",
+  "rivalryAngle": "Scheffler hunts another victory at Albany while McIlroy returns to revered Melbourne Sandbelt turf.",
+  "funFacts": [
+    "The 2026 Hero World Challenge boasts an elite 20-player Bahamas field featuring defending champ Hideki Matsuyama and host Tiger Woods.",
+    "The 122nd Australian Open at Kingston Heath features stars from 27 countries including Rory McIlroy and Ryan Fox.",
+    "Three qualifying spots for the 155th Open Championship are awarded at Kingston Heath."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Scottie Scheffler",
+      "team": "United States",
+      "hook": "World No. 1 returns to Albany seeking another dominant trophy week."
+    },
+    {
+      "name": "Hideki Matsuyama",
+      "team": "Japan",
+      "hook": "Defending Hero World Challenge champion back to protect his 2025 title."
+    }
+  ],
+  "headToHead": "3-6 December 2026. Albany Golf Course, Bahamas (Hero World Challenge) & Kingston Heath (Australian Open).",
+  "tags": [
+    "golf",
+    "pga-tour",
+    "hero-world-challenge",
+    "australian-open",
+    "scheffler",
+    "mcilroy",
+    "woods"
+  ],
+  "home": "Scottie Scheffler",
+  "away": "Hideki Matsuyama",
+  "homeCode": "USA",
+  "awayCode": "JPN",
+  "homeFlag": "us",
+  "awayFlag": "jp",
+  "group": "Hero World Challenge",
+  "matchday": 1,
+  "date": "2026-12-03",
+  "time": "11:00 EST",
+  "venue": "Albany Golf Course",
+  "city": "New Providence",
+  "status": "UPCOMING",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "golf",
+  "competition": "pga-tour-2026",
+  "format": "leaderboard",
+  "season": "2026-27",
+  "roundLabel": "Hero World Challenge · Preview",
+  "resultSummary": "UPCOMING (3-6 Dec): 20-man Albany field (Scheffler, Matsuyama, Woods) & Kingston Heath Australian Open (McIlroy, Fox).",
+  "leaderboard": [
+    {
+      "pos": "1",
+      "name": "Scottie Scheffler",
+      "score": "Top seed",
+      "note": "2023-24 winner"
+    },
+    {
+      "pos": "2",
+      "name": "Hideki Matsuyama",
+      "score": "Defending",
+      "note": "2025 Albany champion"
+    },
+    {
+      "pos": "3",
+      "name": "Tiger Woods",
+      "score": "Host & Exempt",
+      "note": "Albany tournament host"
+    },
+    {
+      "pos": "4",
+      "name": "Xander Schauffele",
+      "score": "In field",
+      "note": "Top-ranked contender"
+    }
+  ],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "Hero World Challenge Official: 2026 Albany Field & Exemptions",
+      "url": "https://heroworldchallenge.com/"
+    },
+    {
+      "name": "Sportstralia / Golfshake: 122nd Australian Open Field at Kingston Heath",
+      "url": "https://www.golfshake.com/"
+    }
+  ]
+}

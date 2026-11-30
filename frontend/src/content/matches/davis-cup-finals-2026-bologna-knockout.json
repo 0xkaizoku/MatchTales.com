@@ -1,35 +1,35 @@
 {
   "slug": "davis-cup-finals-2026-bologna-knockout",
-  "headline": "Davis Cup Final LIVE in Bologna: Musetti rallies in three sets to put defending champions Italy 1-0 up on Spain",
+  "headline": "Davis Cup Final Bologna: Musetti and Vavassori down Alcaraz in doubles as Italy capture fourth straight crown",
   "whyCareScore": 9.8,
-  "whyCareReason": "Three-time defending champions Italy lead Spain 1-0 in the Bologna championship tie after Lorenzo Musetti came from a set and a break down before Carlos Alcaraz faces Flavio Cobolli.",
-  "teaser": "Musetti defeats Rafael Jodar 6-7(4), 6-2, 6-1 to hand Italy the opening rubber as Alcaraz takes the court against Flavio Cobolli with the 2026 trophy on the line.",
-  "story": "The 2026 Davis Cup Finals reached championship Sunday at the Unipol Arena (BolognaFiere) on 29 November as three-time defending champions Italy opened a 1-0 lead over Spain in the title tie.\n\nLorenzo Musetti weathered an early storm from Spain Rafael Jodar, rallying from a set and a break down to triumph 6-7(4), 6-2, 6-1 and ignite the home Bologna crowd. Second singles pitted Spain Carlos Alcaraz against Italy Flavio Cobolli with Alcaraz taking the opening set 6-2 as the championship battle unfolded live.\n\nItaly advanced by outlasting Czechia 2-1 in Saturday semifinal action when Musetti teamed with Andrea Vavassori to win the deciding doubles 3-6, 6-1, 7-6 over Jiri Lehecka and Tomas Machac, while Spain booked their final ticket with a 2-0 sweep of Great Britain (Jodar d Norrie 6-2, 7-5; Alcaraz d Arthur Fery 6-2, 6-1).",
-  "stakes": "Italy are chasing a fourth consecutive Davis Cup crown on home soil while Spain attempt to capture the Cup behind Carlos Alcaraz undefeated indoor swing.",
+  "whyCareReason": "Italy complete a historic four-peat without Jannik Sinner by beating Carlos Alcaraz and Marcel Granollers in a straight-sets doubles decider.",
+  "teaser": "Even without injured Jannik Sinner, Italy rally past Spain 2-1 in Sunday decisive doubles (6-2, 7-5) to become the first four-in-a-row Davis Cup winner since 1972.",
+  "story": "Italy cemented an unforgettable modern Davis Cup dynasty inside Bologna Unipol Arena on Sunday, 29 November, defeating Spain 2-1 in the championship tie to lift their fourth consecutive trophy and fifth overall despite missing injured star Jannik Sinner.\n\nLorenzo Musetti launched the defense by coming from a set and a break down to defeat Rafael Jodar 6-7(4), 6-2, 6-1. Spain roared back into contention in second singles as Nitto ATP Finals winner Carlos Alcaraz swept past Flavio Cobolli 6-2, 7-6(4), pushing the final into a winner-take-all doubles decider.\n\nReturning to court alongside doubles specialist Andrea Vavassori against Alcaraz and veteran Marcel Granollers, Musetti delivered another masterclass as the Italian tandem triumphed 6-2, 7-5, sparking four-peat celebrations unseen since the United States won five straight from 1968 to 1972.",
+  "stakes": "Italy clinch their 4th straight title (2023-2026), matching historic national dynasties of the 1960s and 1970s.",
   "rivalryAngle": "Reigning champion depth meets Turin champion firepower as Bologna crowds rock Unipol Arena.",
   "funFacts": [
-    "Lorenzo Musetti dropped only three games across sets two and three (6-2, 6-1) after losing the first-set tiebreak.",
-    "Italy eliminated Czechia 2-1 in the semifinals thanks to Musetti and Vavassori winning a third-set doubles tiebreak.",
-    "Spain swept Great Britain 2-0 without dropping a set in the other semifinal tie."
+    "Italy became the first nation to win four straight Davis Cup trophies since the USA won five consecutive titles (1968-1972).",
+    "Lorenzo Musetti won both his singles comeback (6-7(4), 6-2, 6-1) and the decisive doubles final (6-2, 7-5) with Andrea Vavassori.",
+    "Carlos Alcaraz won singles 6-2, 7-6(4) against Cobolli but came up short in deciding doubles with Granollers."
   ],
   "keyPlayers": [
     {
       "name": "Lorenzo Musetti",
       "team": "Italy",
-      "hook": "Rallied from a set and a break down to defeat Rafael Jodar 6-7(4), 6-2, 6-1."
+      "hook": "Won opening singles in three sets before teaming with Andrea Vavassori to clinch the championship doubles 6-2, 7-5."
+    },
+    {
+      "name": "Andrea Vavassori",
+      "team": "Italy",
+      "hook": "Served cleanly beside Musetti to shut down Alcaraz and Granollers across decisive doubles."
     },
     {
       "name": "Carlos Alcaraz",
       "team": "Spain",
-      "hook": "Took the opening set 6-2 against Flavio Cobolli seeking to level the championship tie 1-1."
-    },
-    {
-      "name": "Flavio Cobolli",
-      "team": "Italy",
-      "hook": "Facing World No. 2 Alcaraz in a bid to clinch Italy fourth straight title before doubles."
+      "hook": "Defeated Flavio Cobolli 6-2, 7-6(4) to keep Spain alive before falling in doubles."
     }
   ],
-  "headToHead": "29 November 2026. Davis Cup Final. Unipol Arena, BolognaFiere. Italy lead Spain 1-0.",
+  "headToHead": "29 November 2026. Davis Cup Final. Unipol Arena, BolognaFiere. Final: Italy 2-1 Spain.",
   "tags": [
     "tennis",
     "davis-cup",
@@ -52,11 +52,11 @@
   "time": "16:00 CET",
   "venue": "Unipol Arena, BolognaFiere",
   "city": "Bologna",
-  "status": "LIVE",
-  "homeScore": "1",
-  "awayScore": "0",
+  "status": "FINISHED",
+  "homeScore": "2",
+  "awayScore": "1",
   "marquee": true,
-  "liveMinute": "Rubber 2",
+  "liveMinute": null,
   "image": "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg",
   "decidedBy": null,
   "homePen": null,
@@ -65,22 +65,18 @@
   "competition": "davis-cup-2026",
   "format": "team-match",
   "season": "2026",
-  "roundLabel": "Davis Cup Final · Live",
-  "resultSummary": "LIVE Final (29 Nov): Italy 1-0 Spain (Musetti d Jodar 6-7(4), 6-2, 6-1; Cobolli vs Alcaraz in progress).",
+  "roundLabel": "Davis Cup Final · Champions",
+  "resultSummary": "FINAL (29 Nov): Italy 2-1 Spain (Musetti d Jodar 6-7(4), 6-2, 6-1; Alcaraz d Cobolli 6-2, 7-6(4); Musetti/Vavassori d Alcaraz/Granollers 6-2, 7-5).",
   "leaderboard": [],
   "tennisSets": [],
   "sources": [
     {
-      "name": "Davis Cup Official: 2026 Final Italy vs Spain Live Tie",
+      "name": "Davis Cup Official / Sky Sports: Italy Seal Four-Peat With 2-1 Final Win Over Spain",
       "url": "https://www.daviscup.com/en/"
     },
     {
-      "name": "ATP Tour: Musetti Puts Italy Ahead in Bologna Final Against Spain",
-      "url": "https://www.atptour.com/en/news/italy-spain-davis-cup-final-2026"
-    },
-    {
-      "name": "The Hindu / VAVEL: Italy vs Spain Finals Updates & Semifinal Recaps",
-      "url": "https://www.vavel.com/en/tennis/"
+      "name": "The New Indian Express / Adda247: 2026 Davis Cup Final Rubber Breakdown",
+      "url": "https://www.newindianexpress.com/sport/tennis/"
     }
   ]
 }
