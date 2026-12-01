@@ -1,27 +1,32 @@
 {
   "slug": "panthers-at-buccaneers-mnf-week12-2026",
-  "headline": "Monday Night Football: Surging 5-5 Carolina Panthers aim to extend NFC South edge at 3-7 Buccaneers",
+  "headline": "Monday Night Football Final: Chuba Hubbard explodes for 198 yards and three TDs as Panthers rout Buccaneers 38-20",
   "whyCareScore": 8.9,
-  "whyCareReason": "Carolina hold a two-game loss-column cushion atop the NFC South and enter Raymond James Stadium riding two straight wins against a Tampa Bay club trying to rescue its season.",
-  "teaser": "Division rivals meet on ESPN (8:15 PM ET) tonight in Tampa as 5-5 Carolina bid to avenge October 43-13 rout while 3-7 Tampa Bay chase a 12th win in 14 series games.",
-  "story": "NFL Week 12 closes Monday night, 30 November, at Raymond James Stadium (8:15 PM ET, ESPN) with an NFC South divisional rematch carrying starkly different stakes for both sidelines.\n\nThe Carolina Panthers arrive at 5-5 riding a two-game winning streak and holding a valuable two-game lead in the loss column atop the division. A road win under primetime lights would give Carolina substantial December breathing room, yet memory of Week 7 lingers after Tampa Bay crushed the Panthers 43-13 in Charlotte.\n\nSitting at 3-7 following consecutive losses, the Buccaneers remain 2-0 inside the NFC South and own 11 victories across their last 13 meetings against Carolina dating to 2020.",
-  "stakes": "Carolina can extend their NFC South command to 6-5; Tampa Bay desperately need a home sweep to keep fading division hopes alive.",
+  "whyCareReason": "Carolina turned a one-win division cushion into a three-game lead over 3-8 Tampa Bay, Atlanta, and New Orleans behind Chuba Hubbard 198 rushing yards.",
+  "teaser": "Bryce Young threw for 304 yards and two touchdowns (132.0 rating) while Carolina sacked Baker Mayfield six times to pull clear atop the NFC South at 6-5.",
+  "story": "The Carolina Panthers made a resounding primetime statement Monday night, 30 November, dismantling the Tampa Bay Buccaneers 38-20 at Raymond James Stadium to take commanding control of the NFC South.\n\nRunning back Chuba Hubbard powered the ground attack with 25 carries for 198 yards and three touchdowns, while quarterback Bryce Young completed 22 of 29 passes for 304 yards, two touchdowns, and zero interceptions (132.0 rating). Wideout Jalen Coker hauled in six catches for 162 yards and a score.\n\nCarolina defense sacked Baker Mayfield six times and intercepted him twice despite Mayfield 323 passing yards and Bucky Irving 144 rushing yards with two scores. The Panthers improve to 6-5 while the Buccaneers drop to 3-8 alongside Atlanta and New Orleans.",
+  "stakes": "Carolina extend their NFC South command to 6-5 (.545), three games clear of Tampa Bay, Atlanta, and New Orleans (all 3-8).",
   "rivalryAngle": "Second 2026 meeting after Tampa Bay 43-13 rout in Week 7, with Tampa holding an 11-2 mark in the last 13 series meetings.",
   "funFacts": [
-    "Tampa Bay routed Carolina 43-13 earlier in Week 7 and holds 11 wins in the last 13 head-to-head games.",
-    "Carolina arrives on a two-game winning streak sitting atop the NFC South at 5-5.",
-    "Joe Buck, Troy Aikman, Laura Rutledge, and Lisa Salters call tonight Week 12 finale on ESPN."
+    "Chuba Hubbard rushed 25 times for 198 yards and 3 touchdowns in Tampa.",
+    "Bryce Young threw for 304 yards and 2 TDs on 22-of-29 passing with zero interceptions.",
+    "Panthers defense sacked Baker Mayfield 6 times and picked him off twice."
   ],
   "keyPlayers": [
     {
-      "name": "Bryce Young",
+      "name": "Chuba Hubbard",
       "team": "Carolina Panthers",
-      "hook": "Guides 5-5 Carolina into Tampa seeking revenge for October Week 7 blowout."
+      "hook": "Carried 25 times for 198 yards and three touchdowns in Week 12 MNF victory."
     },
     {
-      "name": "Baker Mayfield",
-      "team": "Tampa Bay Buccaneers",
-      "hook": "Leads 3-7 Buccaneers (2-0 in NFC South) fighting to halt a two-game skid."
+      "name": "Bryce Young",
+      "team": "Carolina Panthers",
+      "hook": "Went 22-of-29 for 304 yards, two scores, and a 132.0 passer rating."
+    },
+    {
+      "name": "Jalen Coker",
+      "team": "Carolina Panthers",
+      "hook": "Caught six passes for 162 yards and a touchdown as Carolina avenged Week 7."
     }
   ],
   "headToHead": "30 November 2026. 8:15 PM ET (ESPN). Raymond James Stadium, Tampa. Season series: TB leads 1-0 (43-13 W7).",
@@ -46,13 +51,13 @@
   "time": "8:15 PM ET",
   "venue": "Raymond James Stadium",
   "city": "Tampa",
-  "status": "UPCOMING",
-  "homeScore": null,
-  "awayScore": null,
-  "marquee": true,
+  "status": "FINISHED",
+  "homeScore": 20,
+  "awayScore": 38,
+  "marquee": false,
   "liveMinute": null,
   "image": "https://images.pexels.com/photos/209954/pexels-photo-209954.jpeg",
-  "decidedBy": null,
+  "decidedBy": "regular",
   "homePen": null,
   "awayPen": null,
   "sport": "football",
@@ -60,17 +65,17 @@
   "format": "team-match",
   "season": "2026",
   "roundLabel": "NFL Week 12 · Monday Night Football",
-  "resultSummary": "UPCOMING Tonight (30 Nov 8:15 PM ET ESPN): Panthers (5-5) at Buccaneers (3-7).",
+  "resultSummary": "FINAL (30 Nov MNF): Panthers 38, Buccaneers 20. Hubbard 198 yds/3 TD, Young 304 yds/2 TD. CAR 6-5, TB 3-8.",
   "leaderboard": [],
   "tennisSets": [],
   "sources": [
     {
-      "name": "Buccaneers.com / Panthers.com: Week 12 MNF Matchup & Records Preview",
-      "url": "https://www.buccaneers.com/"
+      "name": "Buccaneers.com / Panthers.com: Panthers 38, Buccaneers 20 Full Box Score",
+      "url": "https://www.panthers.com/"
     },
     {
-      "name": "Fox Sports / ESPN: Week 12 MNF Preview & NFC South Context",
-      "url": "https://www.espn.com/nfl/"
+      "name": "StatMuse / NBC Sports: Bryce Young 304 yds, Hubbard 198 yds, NFC South 6-5 Standings",
+      "url": "https://www.nfl.com/"
     }
   ]
 }

@@ -30,6 +30,9 @@ const tomorrowStr = addDays(todayStr, 1);
 
 const featured =
   matches.find((m) => m.status === 'LIVE') ||
+  matches.find((m) => m.slug === 'coventry-vs-ipswich-mw13-2026') ||
+  matches.find((m) => m.slug === 'nba-grizzlies-at-sixers-dec01-2026') ||
+  matches.find((m) => m.slug === 'chiefs-at-rams-tnf-week13-2026') ||
   matches.find((m) => m.slug === 'panthers-at-buccaneers-mnf-week12-2026') ||
   matches.find((m) => m.slug === 'davis-cup-finals-2026-bologna-knockout') ||
   matches.find((m) => m.slug === 'nba-lakers-at-grizzlies-nov29-2026') ||

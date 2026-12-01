@@ -1,0 +1,75 @@
+{
+  "slug": "nba-grizzlies-at-sixers-dec01-2026",
+  "headline": "NBA Tuesday: 16-5 76ers host Grizzlies on eight-game slate after Rockets beat Lakers and Pistons stun Nuggets",
+  "whyCareScore": 8.7,
+  "whyCareReason": "East-leading Philadelphia (16-5) host Memphis (15-6) Tuesday night following a seven-game Monday topped by Rockets 110-105 Lakers, Pistons 112-99 Nuggets, and Bucks 132-125 Spurs.",
+  "teaser": "Eight NBA games tip off Tuesday 1 December after Houston halted Los Angeles (Sengun 27) and Detroit downed Denver without Cade Cunningham behind John Collins 33.",
+  "story": "An eight-game NBA Tuesday slate on 1 December features East leader Philadelphia 76ers (16-5) hosting Memphis Grizzlies (15-6), alongside Pacers at Cavaliers, Hawks at Heat, Knicks at Bulls, Raptors at Rockets, Clippers at Suns, Jazz at Warriors, and Timberwolves at Trail Blazers.\n\nMonday 30 November delivered major twists across seven games: Houston edged the Lakers 110-105 behind Alperen Sengun 27 points (13 in the fourth quarter) over Luka Doncic 26-point, 9-assist line; shorthanded Detroit toppled Denver 112-99 behind John Collins 33 points despite Nikola Jokic 28-18-5; and Milwaukee beat Wembanyama-less San Antonio 132-125.\n\nCharlotte also dropped Washington 115-103 (Coby White 32), Oklahoma City beat Brooklyn 109-101 (Shai Gilgeous-Alexander 31), Boston blew out Dallas 125-101, and New Orleans clipped Sacramento 113-105 behind Zion Williamson 34 points and 12 rebounds.",
+  "stakes": "Sixers look to protect top East billing at 16-5 against Memphis on an eight-game Tuesday showcase.",
+  "rivalryAngle": "Two conference contenders collide in Philadelphia after Memphis hosted the Lakers Sunday.",
+  "funFacts": [
+    "Philadelphia enter Tuesday at 16-5 (1st in East); Memphis enter 15-6.",
+    "Monday Finals: Rockets 110-105 Lakers, Pistons 112-99 Nuggets, Bucks 132-125 Spurs, Thunder 109-101 Nets.",
+    "Other Monday winners: Hornets 115-103 Wizards, Celtics 125-101 Mavs, Pelicans 113-105 Kings."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Joel Embiid",
+      "team": "Philadelphia 76ers",
+      "hook": "Leads East-best 16-5 Philadelphia into Tuesday clash against Memphis."
+    },
+    {
+      "name": "Alperen Sengun",
+      "team": "Houston Rockets",
+      "hook": "Scored 13 of his 27 points in Q4 to down Los Angeles 110-105 Monday before hosting Toronto tonight."
+    }
+  ],
+  "headToHead": "1 December 2026. Tuesday 8-game NBA slate. Featured: Grizzlies (15-6) at 76ers (16-5).",
+  "tags": [
+    "basketball",
+    "nba",
+    "sixers",
+    "grizzlies",
+    "rockets",
+    "pistons"
+  ],
+  "home": "Philadelphia 76ers",
+  "away": "Memphis Grizzlies",
+  "homeCode": "USA",
+  "awayCode": "USA",
+  "homeFlag": "us",
+  "awayFlag": "us",
+  "group": "NBA",
+  "matchday": 0,
+  "date": "2026-12-01",
+  "time": "7:00 PM ET",
+  "venue": "Xfinity Mobile Arena",
+  "city": "Philadelphia",
+  "status": "UPCOMING",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/1332237/pexels-photo-1332237.jpeg",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "basketball",
+  "competition": "nba-2026-27",
+  "format": "team-match",
+  "season": "2026-27",
+  "roundLabel": "NBA · Tuesday 1 December",
+  "resultSummary": "UPCOMING Tue 1 Dec (8 games): Grizzlies (15-6) at Sixers (16-5). Mon Finals: Rockets 110-105 Lakers, Pistons 112-99 Nuggets.",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "NBA / EdgeWire / Statz: Tuesday 1 Dec 8-Game Slate & Sixers 16-5 Standings",
+      "url": "https://www.nba.com/games"
+    },
+    {
+      "name": "RealGM / Inquirer / SI: All Seven Monday November 30 Final Scores",
+      "url": "https://basketball.realgm.com/"
+    }
+  ]
+}

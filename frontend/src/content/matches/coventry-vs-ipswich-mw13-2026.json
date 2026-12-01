@@ -1,0 +1,78 @@
+{
+  "slug": "coventry-vs-ipswich-mw13-2026",
+  "headline": "Premier League MW13 opener: Coventry host Ipswich tonight in first top-flight meeting since April 2001",
+  "whyCareScore": 8.9,
+  "whyCareReason": "Matchweek 13 kicks off tonight at 20:00 GMT with 12-point rivals meeting in the top flight for the first time since April 2001 before Arsenal visit Brentford Wednesday.",
+  "teaser": "Frank Lampard Coventry (16th, 12 pts) welcome Gary O'Neil Ipswich (15th, 12 pts) on Tuesday at 20:00 GMT ahead of Wednesday stacked eight-match slate.",
+  "story": "Premier League Matchweek 13 opens Tuesday night, 1 December, at 20:00 GMT as Coventry City host Ipswich Town at the Coventry Building Society Arena in their first Premier League clash since April 2001, when Ipswich won 2-0.\n\nIpswich have won their last four league meetings with Coventry, yet enter 15th (12 pts) with two wins in their last 17 away league games following a 2-2 draw with Aston Villa (goals by Emersonn and Leif Davis). Coventry sit 16th on 12 points after falling 3-0 at Leeds United, where Dominic Calvert-Lewin and Sean Longstaff (two) struck.\n\nAt the top entering MW13: Arsenal lead on 29 points (+10 GD), ahead of Manchester City (23), Brighton (22), Liverpool (22), Bournemouth (21), and Brentford (20). Monday La Liga action saw Espanyol and Getafe play out a 0-0 draw before Wednesday sends Arsenal to Brentford alongside Barcelona hosting Atletico Madrid.",
+  "stakes": "Level on 12 points just above the relegation fight, Coventry and Ipswich battle for vital breathing space opening MW13.",
+  "rivalryAngle": "First Premier League fixture between the clubs since April 2001, pitting Frank Lampard against Gary O'Neil.",
+  "funFacts": [
+    "First Premier League meeting between Coventry and Ipswich since April 2001 (Ipswich won 2-0).",
+    "Both clubs enter tonight locked on 12 points after 12 games (Ipswich 15th, Coventry 16th).",
+    "Monday La Liga finished Espanyol 0-0 Getafe at RCDE Stadium."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Frank Lampard",
+      "team": "Coventry City",
+      "hook": "Guides 12-point Coventry back from a 3-0 Elland Road loss into Tuesday home opener."
+    },
+    {
+      "name": "Gary O'Neil",
+      "team": "Ipswich Town",
+      "hook": "Took charge in June 2026 and aims to make it five straight Ipswich wins over Coventry."
+    }
+  ],
+  "headToHead": "1 December 2026. 20:00 GMT. Coventry Building Society Arena. First PL meeting since April 2001.",
+  "tags": [
+    "soccer",
+    "premier-league",
+    "coventry",
+    "ipswich",
+    "matchweek-13"
+  ],
+  "home": "Coventry City",
+  "away": "Ipswich Town",
+  "homeCode": null,
+  "awayCode": null,
+  "homeFlag": "",
+  "awayFlag": "",
+  "group": "Premier League",
+  "matchday": 13,
+  "date": "2026-12-01",
+  "time": "20:00 GMT",
+  "venue": "Coventry Building Society Arena",
+  "city": "Coventry",
+  "status": "UPCOMING",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/399187/pexels-photo-399187.jpeg",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "soccer",
+  "competition": "premier-league-2026-27",
+  "format": "team-match",
+  "season": "2026-27",
+  "roundLabel": "Premier League · Matchweek 13",
+  "resultSummary": "UPCOMING Tonight (1 Dec 20:00 GMT): Coventry vs Ipswich. Table: Arsenal 29, City 23, Brighton 22. Mon La Liga: Espanyol 0-0 Getafe.",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "Premier League Official / Sports Mole: MW13 Coventry vs Ipswich 1 Dec 20:00 GMT",
+      "url": "https://www.premierleague.com/fixtures"
+    },
+    {
+      "name": "Destino Sport / Premier League: Leeds 3-0 Coventry & Ipswich 2-2 Aston Villa",
+      "url": "https://www.premierleague.com/tables"
+    },
+    {
+      "name": "beIN SPORTS / La Liga: Espanyol 0-0 Getafe 30 Nov",
+      "url": "https://www.laliga.com/"
+    }
+  ]
+}

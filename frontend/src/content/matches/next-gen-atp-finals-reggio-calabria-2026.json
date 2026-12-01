@@ -1,0 +1,78 @@
+{
+  "slug": "next-gen-atp-finals-reggio-calabria-2026",
+  "headline": "Next Gen ATP Finals next: Reggio Calabria hosts December 9-13 showcase after Italy Davis Cup four-peat",
+  "whyCareScore": 8.2,
+  "whyCareReason": "With the ATP calendar quiet on 1 December after Italy defeated Spain 2-1 in Bologna, attention shifts to next week Next Gen ATP Finals in Reggio Calabria (9-13 December).",
+  "teaser": "Italy celebrate four straight Davis Cup titles as PalaCalafiore in Reggio Calabria prepares to stage the Next Gen ATP Finals from 9 to 13 December.",
+  "story": "The official ATP Tour calendar sits quiet on 1 December as Italy celebrate defeating Spain 2-1 in Bologna on 29 November for a fourth straight Davis Cup championship without Jannik Sinner. Lorenzo Musetti defeated Rafael Jodar 6-7(4), 6-2, 6-1, Carlos Alcaraz leveled past Flavio Cobolli 6-2, 7-6(4), and Musetti teamed with Andrea Vavassori to down Alcaraz and Marcel Granollers 6-2, 7-5.\n\nNext up on the ATP schedule is the 20-and-under Next Gen ATP Finals at PalaCalafiore in Reggio Calabria, Italy, running 9 to 13 December on indoor hard courts. Confirmed contenders include Martin Landaluce, Moise Kouame, Rei Sakamoto, Federico Cina, Darwin Blanch, Jan Kumstat, Joel Schwaerzler, and wildcard Pierluigi Basile, following 2025 champion Learner Tien.\n\nUnited Cup 2027 then opens the new team season from 1 to 10 January in Perth and Sydney.",
+  "stakes": "Italy hold the Davis Cup crown for a fourth consecutive year; Reggio Calabria stages the final ATP event of 2026 next week.",
+  "rivalryAngle": "A home Italian showcase in Calabria follows Bologna four-peat glory.",
+  "funFacts": [
+    "Italy became the first nation since USA (1968-1972) to win four consecutive Davis Cup titles.",
+    "Next Gen ATP Finals run 9-13 December at PalaCalafiore in Reggio Calabria.",
+    "Qualifiers include Martin Landaluce, Federico Cina, Darwin Blanch, Rei Sakamoto, and wildcard Pierluigi Basile."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Lorenzo Musetti",
+      "team": "Italy",
+      "hook": "Won opening singles and decisive championship doubles in the 29 November Davis Cup Final."
+    },
+    {
+      "name": "Martin Landaluce",
+      "team": "Spain",
+      "hook": "Headline qualifier bound for Reggio Calabria Next Gen ATP Finals (9-13 Dec)."
+    }
+  ],
+  "headToHead": "9-13 December 2026. Next Gen ATP Finals. PalaCalafiore, Reggio Calabria, Italy.",
+  "tags": [
+    "tennis",
+    "atp",
+    "next-gen",
+    "davis-cup",
+    "italy"
+  ],
+  "home": "Next Gen ATP Finals",
+  "away": "Reggio Calabria field",
+  "homeCode": "ITA",
+  "awayCode": null,
+  "homeFlag": "it",
+  "awayFlag": "",
+  "group": "ATP",
+  "matchday": 0,
+  "date": "2026-12-09",
+  "time": "TBD",
+  "venue": "PalaCalafiore",
+  "city": "Reggio Calabria",
+  "status": "UPCOMING",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/209977/pexels-photo-209977.jpeg",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "tennis",
+  "competition": "atp-next-gen-2026",
+  "format": "singles",
+  "season": "2026",
+  "roundLabel": "Next Gen ATP Finals · Preview",
+  "resultSummary": "UPCOMING 9-13 Dec Reggio Calabria. Davis Cup Final 29 Nov: Italy 2-1 Spain.",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "ATP Tour Official: 2026 Next Gen ATP Finals Reggio Calabria 9-13 Dec & Field",
+      "url": "https://www.atptour.com/"
+    },
+    {
+      "name": "Davis Cup Official: Italy 2-1 Spain Four-Peat 29 Nov",
+      "url": "https://www.daviscup.com/en/"
+    },
+    {
+      "name": "United Cup Official: 2027 Tournament 1-10 Jan Perth & Sydney",
+      "url": "https://www.unitedcup.com/en/about/overview"
+    }
+  ]
+}

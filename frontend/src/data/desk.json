@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "premierLeagueTable": [
     {
       "pos": 1,
@@ -677,7 +677,14 @@
       "time": "8:15 p.m. ET",
       "home": "Tampa Bay Buccaneers",
       "away": "Carolina Panthers",
-      "note": "UPCOMING MNF (ESPN): 5-5 Carolina chase NFC South separation at 3-7 Tampa Bay (Bucs won W7 43-13)."
+      "note": "FINAL (MNF): Panthers 38, Buccaneers 20 (Hubbard 198 rush yds, 3 TD; Young 304 yds, 2 TD; CAR 6-5, TB 3-8)."
+    },
+    {
+      "date": "2026-12-03",
+      "time": "8:15 p.m. ET",
+      "home": "Los Angeles Rams",
+      "away": "Kansas City Chiefs",
+      "note": "UPCOMING TNF (Prime Video): Chiefs (8-3) at Rams (7-4), SoFi Stadium. Week 13 opener after Panthers 38-20 MNF win."
     }
   ],
   "usOpenQF": [

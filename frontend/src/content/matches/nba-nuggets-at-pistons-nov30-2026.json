@@ -1,10 +1,10 @@
 {
   "slug": "nba-nuggets-at-pistons-nov30-2026",
-  "headline": "NBA Monday Clash: 11-7 Denver Nuggets visit #1 Cup-seeded Detroit Pistons (12-7) kicking off 7-game slate",
+  "headline": "NBA Final: John Collins pours in season-high 33 as shorthanded Pistons down Jokic Nuggets 112-99",
   "whyCareScore": 8.7,
-  "whyCareReason": "Eastern NBA Cup top seed Detroit (12-7) rebound from Sunday loss to Orlando by hosting Nikola Jokic Nuggets on a Monday night also featuring Lakers at Rockets and Spurs at Bucks.",
-  "teaser": "Nuggets (11-7) challenge Pistons (12-7) at 7:00 PM ET while Luka Doncic 16-4 Lakers visit Houston and Victor Wembanyama Spurs face Milwaukee.",
-  "story": "A stacked seven-game NBA Monday slate tips off at 7:00 PM ET on 30 November as Little Caesars Arena hosts an intriguing cross-conference clash between Nikola Jokic Denver Nuggets (11-7) and Detroit Pistons (12-7).\n\nDetroit locked down the #1 Eastern Conference seed for December Emirates NBA Cup quarterfinals before dropping a tight 108-101 decision to Orlando on Sunday night. Meanwhile, Los Angeles Lakers (16-4) carry a back-to-back test into Houston (7:30 PM ET), Victor Wembanyama Spurs travel to Milwaukee after dropping 40 in Boston, and the Celtics visit Dallas (8:00 PM ET).",
+  "whyCareReason": "Detroit defended home floor without Cade Cunningham to knock off Denver while Houston toppled Los Angeles 110-105 on Alperen Sengun 27 points.",
+  "teaser": "Without Cade Cunningham, Detroit topped Nikola Jokic (28 pts, 18 reb, 5 ast) on a wild Monday featuring Rockets 110-105 Lakers and Bucks 132-125 Spurs.",
+  "story": "Even without All-Star guard Cade Cunningham, the Detroit Pistons rolled past the Murray-less Denver Nuggets 112-99 Monday night, 30 November, at Little Caesars Arena.\n\nJohn Collins fired a season-high 33 points for Detroit, negating a monster 28-point, 18-rebound, 5-assist line from Nikola Jokic. Across a busy seven-game Monday night, Alperen Sengun scored 13 of his 27 points in the fourth quarter to push Houston past Luka Doncic (26 pts, 9 ast) and the Lakers 110-105.\n\nOther Monday finals saw Charlotte beat Washington 115-103 behind Coby White 32 points, Oklahoma City win 109-101 in Brooklyn behind Shai Gilgeous-Alexander 31, Boston rout Dallas 125-101, Milwaukee down Wembanyama-less San Antonio 132-125, and New Orleans win 113-105 in Sacramento behind Zion Williamson 34 points and 12 rebounds.",
   "stakes": "Detroit defend home court before Saturday Cup quarterfinal against Boston while Denver look for a quality Eastern road scalp.",
   "rivalryAngle": "Playmaking clash at center court before Lakers-Rockets, Celtics-Mavericks, and Spurs-Bucks light up Monday night.",
   "funFacts": [
@@ -47,27 +47,27 @@
   "time": "7:00 PM ET",
   "venue": "Little Caesars Arena",
   "city": "Detroit",
-  "status": "UPCOMING",
-  "homeScore": null,
-  "awayScore": null,
+  "status": "FINISHED",
+  "homeScore": 112,
+  "awayScore": 99,
   "marquee": false,
   "liveMinute": null,
   "image": "https://images.pexels.com/photos/1752757/pexels-photo-1752757.jpeg",
-  "decidedBy": null,
+  "decidedBy": "regular",
   "homePen": null,
   "awayPen": null,
   "sport": "basketball",
   "competition": "nba-2026-27",
   "format": "team-match",
   "season": "2026-27",
-  "roundLabel": "NBA Regular Season · Monday",
-  "resultSummary": "UPCOMING Tonight (30 Nov 7:00 PM ET): Nuggets (11-7) at Pistons (12-7); Lakers at Rockets; Celtics at Mavs.",
+  "roundLabel": "NBA Regular Season · Final",
+  "resultSummary": "FINAL (30 Nov): Pistons 112, Nuggets 99 (Collins 33, Jokic 28/18/5); Rockets 110, Lakers 105.",
   "leaderboard": [],
   "tennisSets": [],
   "sources": [
     {
-      "name": "NBA Official: Monday November 30 Seven-Game Schedule & Standings",
-      "url": "https://www.nba.com/schedule"
+      "name": "Inquirer / RotoWire: Pistons 112-99 Nuggets Box Score (John Collins 33)",
+      "url": "https://www.nba.com/games"
     }
   ]
 }

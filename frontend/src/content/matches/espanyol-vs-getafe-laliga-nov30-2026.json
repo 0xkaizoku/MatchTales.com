@@ -1,10 +1,10 @@
 {
   "slug": "espanyol-vs-getafe-laliga-nov30-2026",
-  "headline": "La Liga Monday Night: Espanyol host Getafe at Cornella as European leagues prepare for midweek action",
+  "headline": "La Liga Final: Espanyol and Getafe share points in crisp 0-0 stalemate at RCDE Stadium",
   "whyCareScore": 8.4,
-  "whyCareReason": "Monday European football centers on Cornella-El Prat tonight before Barcelona face Atletico Madrid and Premier League Matchweek 13 opens midweek.",
-  "teaser": "RCD Espanyol entertain Getafe at 21:00 CET tonight in La Liga solo Monday match ahead of Premier League MW13 and Wednesday Barcelona-Atletico clash.",
-  "story": "With Premier League Matchweek 12 wrapped cleanly into the books (Arsenal 29, Man City 23, Brighton 22, Liverpool 22, Bournemouth 21), European football spotlight tonight (Monday, 30 November) settles in Barcelona where RCD Espanyol host Getafe at 21:00 CET.\n\nThe midweek calendar sprints immediately forward: Tuesday opens Premier League Matchweek 13 with Coventry hosting Ipswich Town before Wednesday features Brentford vs Arsenal, Manchester City vs Leeds, Liverpool vs Sunderland, and Spain blockbuster clash between FC Barcelona and Atletico Madrid.",
+  "whyCareReason": "Both clubs collected a clean-sheet point on Matchday 14 Monday night before attention shifts to Barcelona vs Atletico Madrid on Wednesday.",
+  "teaser": "Roberto Fernandez and Javi Puado threatened for Espanyol while Enes Unal led Getafe counters, but defenses prevailed Monday night in Cornella.",
+  "story": "RCD Espanyol and Getafe CF played to a disciplined 0-0 La Liga Matchday 14 draw Monday night, 30 November, under the lights at RCDE Stadium.\n\nRoberto Fernandez and Javi Puado carved out home openings for Espanyol while Enes Unal carried visiting threat for Getafe, yet neither side broke the deadlock across ninety compact minutes.\n\nThe clean-sheet point closes November action cleanly before FC Barcelona host Atletico Madrid on Wednesday night alongside eight Premier League Matchweek 13 fixtures.",
   "stakes": "Key mid-table points in La Liga tonight right before Spain and England dive into packed early-December midweek rounds.",
   "rivalryAngle": "Cornella floodlights host La Liga Monday night test before midweek heavyweights take center stage.",
   "funFacts": [
@@ -44,26 +44,26 @@
   "time": "21:00 CET",
   "venue": "RCDE Stadium",
   "city": "Barcelona",
-  "status": "UPCOMING",
-  "homeScore": null,
-  "awayScore": null,
+  "status": "FINISHED",
+  "homeScore": 0,
+  "awayScore": 0,
   "marquee": false,
   "liveMinute": null,
   "image": "https://images.pexels.com/photos/1171084/pexels-photo-1171084.jpeg",
-  "decidedBy": null,
+  "decidedBy": "regular",
   "homePen": null,
   "awayPen": null,
   "sport": "soccer",
   "competition": "la-liga-2026-27",
   "format": "team-match",
   "season": "2026-27",
-  "roundLabel": "La Liga · Monday Night",
-  "resultSummary": "UPCOMING Tonight (30 Nov 21:00 CET): Espanyol vs Getafe.",
+  "roundLabel": "La Liga · Full Time",
+  "resultSummary": "FINAL (30 Nov La Liga): Espanyol 0-0 Getafe at RCDE Stadium.",
   "leaderboard": [],
   "tennisSets": [],
   "sources": [
     {
-      "name": "La Liga Official / VisitFootball: Espanyol vs Getafe Monday Schedule",
+      "name": "beIN SPORTS / La Liga Official: Espanyol 0-0 Getafe Matchday 14 Summary",
       "url": "https://www.laliga.com/"
     }
   ]
