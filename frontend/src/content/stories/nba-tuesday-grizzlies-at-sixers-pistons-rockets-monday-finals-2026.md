@@ -1,8 +1,8 @@
 ---
-title: "NBA Tuesday: 16-5 76ers host Grizzlies after Rockets clip Lakers and shorthanded Pistons topple Nuggets"
-subtitle: "Alperen Sengun scored 27 to lead Houston (110-105) and John Collins dropped 33 in Detroit (112-99) ahead of an eight-game Tuesday slate."
+title: "NBA Tuesday finals: Sixers 103-97 Grizzlies as Maxey scores 29 and Siakam drops 38"
+subtitle: "All eight 1 December games are in the books, with Scottie Barnes 39 in Houston and Giannis 27 in Miami."
 category: "basketball"
-excerpt: "East-leading Philadelphia (16-5) welcome Memphis on Tuesday night after all seven Monday NBA fixtures produced upsets and fourth-quarter surges."
+excerpt: "Philadelphia beat Memphis 103-97. Indiana won 124-107 at Cleveland. Heat 105-100 Hawks. Rockets 119-114 Raptors."
 image: "https://images.pexels.com/photos/1332237/pexels-photo-1332237.jpeg"
 readingTime: 5
 pubDate: 2026-12-01
@@ -10,16 +10,16 @@ sport: "basketball"
 competition: "nba-2026-27"
 relatedSlug: "nba-grizzlies-at-sixers-dec01-2026"
 sources:
-  - name: "NBA / Statz: Tuesday 1 Dec Eight-Game Schedule & 76ers 16-5 East Lead"
+  - name: "ESPN NBA scoreboard 1 Dec 2026: eight Tuesday finals"
+    url: "https://www.espn.com/nba/scoreboard/_/date/20261201"
+  - name: "ESPN: Sixers 103-97 Grizzlies, Maxey 29, Embiid 11 reb 9 ast"
+    url: "https://www.espn.com/nba/"
+  - name: "ESPN Monday recap still stands: Rockets 110-105 Lakers, Pistons 112-99 Nuggets"
     url: "https://www.nba.com/games"
-  - name: "RealGM / Inquirer: Rockets 110-105 Lakers & Pistons 112-99 Nuggets"
-    url: "https://basketball.realgm.com/"
-  - name: "Washington Post / SI: Bucks 132-125 Spurs & Pelicans 113-105 Kings"
-    url: "https://www.si.com/nba"
 ---
 
-Tuesday, 1 December brings an eight-game NBA card headlined by East leader Philadelphia 76ers (16-5) hosting Memphis Grizzlies (15-6), alongside Pacers at Cavaliers, Hawks at Heat, Knicks at Bulls, Raptors at Rockets, Clippers at Suns, Jazz at Warriors, and Timberwolves at Trail Blazers.
+Philadelphia 76ers beat Memphis Grizzlies 103-97 on Tuesday, 1 December. Tyrese Maxey scored 29 points and Joel Embiid added 11 rebounds and 9 assists. Cedric Coward led Memphis with 24. The 76ers are 17-5; the Grizzlies are 15-7.
 
-The Tuesday tip arrives on the heels of an explosive seven-game Monday night. At Toyota Center, Alperen Sengun scored 13 of his 27 points in the fourth quarter to lift Houston past Luka Doncic (26 points, 9 assists) and the Lakers 110-105. In Detroit, playing without Cade Cunningham, John Collins poured in a season-high 33 points as the Pistons upset Jamal Murray-less Denver 112-99 despite Nikola Jokic 28 points, 18 rebounds, and 5 assists.
+The rest of the eight-game slate is final: Indiana 124-107 at Cleveland (Pascal Siakam 38, Donovan Mitchell 27); Miami 105-100 over Atlanta (Giannis Antetokounmpo 27); Chicago 123-117 over New York; Houston 119-114 over Toronto (Scottie Barnes 39, Kevin Durant 23); Clippers 104-94 at Phoenix; Utah 114-110 at Golden State; Minnesota 113-104 at Portland.
 
-Elsewhere Monday, Milwaukee outscored Wembanyama-less San Antonio 132-125, Charlotte topped Washington 115-103 behind Coby White 32 points, Oklahoma City beat Brooklyn 109-101 behind Shai Gilgeous-Alexander 31, Boston blitzed Dallas 125-101, and Zion Williamson fired 34 points with 12 boards in New Orleans 113-105 victory at Sacramento.
+Monday results still stand, including Houston 110-105 over the Lakers and Detroit 112-99 over Denver.

@@ -12,93 +12,93 @@ type LocMap = Partial<Record<Exclude<Locale, 'en'>, StoryI18n>>;
 export const STORY_I18N: Record<string, LocMap> = {
   "soccer-mw13-coventry-ipswich-first-pl-meeting-since-2001-2026": {
     "fr": {
-      "title": "J13 de Premier League : Coventry recoit Ipswich, premiere affiche depuis avril 2001",
-      "subtitle": "La 13e journee s'ouvre ce soir a 20h00 GMT entre deux clubs a 12 points apres le 0-0 entre Espanyol et Getafe.",
-      "excerpt": "Coventry City (Frank Lampard) accueille Ipswich Town (Gary O'Neil) mardi soir avant les huit matchs de mercredi.",
+      "title": "J13 : Coventry bat Ipswich 2-0, doublé de Thomas-Asante",
+      "subtitle": "Premier choc de Premier League depuis avril 2001, Coventry grimpe 14e a 15 points avant Arsenal a Brentford.",
+      "excerpt": "Thomas-Asante a marque aux 42e et 88e minutes. Arsenal reste a 29 points avant mercredi.",
       "body": [
-        "La 13e journee de Premier League s'ouvre mardi 1er decembre a 20h00 GMT quand Coventry City recoit Ipswich Town pour leur premier duel dans l'elite depuis avril 2001 (0-2).",
-        "Les deux clubs comptent 12 points juste au-dessus de la zone rouge. Coventry est 16e apres un revers 3-0 a Leeds, tandis qu'Ipswich (15e) a arrache le nul 2-2 contre Aston Villa et reste sur quatre succes de rang en championnat face a Coventry.",
-        "En tete, Arsenal mene avec 29 points devant Manchester City (23), Brighton (22), Liverpool (22) et Bournemouth (21) avant le choc Brentford-Arsenal mercredi et Barcelone-Atletico en Espagne apres le 0-0 Espanyol-Getafe."
+        "Coventry a battu Ipswich 2-0 le mardi 1er decembre a la Coventry Building Society Arena, premier duel de Premier League depuis avril 2001.",
+        "Brandon Thomas-Asante a inscrit les deux buts (42e, 88e). Coventry est 14e avec 15 points, Ipswich 16e avec 12.",
+        "La tete de tableau ne bouge pas : Arsenal 29, City 23, Brighton 22, Liverpool 22, Bournemouth 21. Mercredi : Brentford-Arsenal, City-Leeds, Liverpool-Sunderland."
       ]
     },
     "es": {
-      "title": "J13 de Premier League: Coventry recibe a Ipswich, primer duelo en elite desde abril de 2001",
-      "subtitle": "La jornada 13 arranca esta noche a las 20:00 GMT tras el empate 0-0 entre Espanyol y Getafe en LaLiga.",
-      "excerpt": "Coventry City y el Ipswich Town de Gary O'Neil se miden martes en un reencuentro historico antes del miercoles.",
+      "title": "J13: Coventry 2-0 Ipswich, doblete de Thomas-Asante",
+      "subtitle": "Primer duelo de Premier League desde abril de 2001; Coventry sube al 14o con 15 puntos.",
+      "excerpt": "Thomas-Asante marco en el 42 y el 88. Arsenal sigue con 29 puntos rumbo al Brentford.",
       "body": [
-        "La jornada 13 de la Premier League abre el martes 1 de diciembre a las 20:00 GMT con el duelo Coventry City ante Ipswich Town, el primero en maxima categoria desde abril de 2001.",
-        "Ambos llegan igualados con 12 puntos tras la J12. El Coventry de Frank Lampard marcha 16o tras caer 3-0 en Leeds, mientras Ipswich (15o) igualo 2-2 con Aston Villa y enlaza cuatro triunfos ligueros ante Coventry.",
-        "Arriba, Arsenal manda con 29 puntos sobre Manchester City (23), Brighton (22), Liverpool (22) y Bournemouth (21) antes del Brentford-Arsenal y del Barcelona-Atletico del miercoles tras el 0-0 Espanyol-Getafe."
+        "Coventry gano 2-0 al Ipswich el martes 1 de diciembre en el Coventry Building Society Arena, primer choque de Premier desde abril de 2001.",
+        "Brandon Thomas-Asante firmo ambos goles (42 y 88). Coventry es 14o con 15 puntos; Ipswich, 16o con 12.",
+        "La cima no se mueve: Arsenal 29, City 23, Brighton 22, Liverpool 22, Bournemouth 21. Miercoles: Brentford-Arsenal, City-Leeds, Liverpool-Sunderland."
       ]
     },
     "de": {
-      "title": "13. Premier-League-Spieltag: Coventry empfaengt Ipswich, erstes Top-Duell seit April 2001",
-      "subtitle": "Der Spieltag startet heute um 20:00 GMT nach dem 0:0 zwischen Espanyol und Getafe am Montag.",
-      "excerpt": "Frank Lampards Coventry trifft auf Gary O'Neils Ipswich, beide punktgleich bei 12 Zaehlern vor dem vollen Mittwoch.",
+      "title": "13. Spieltag: Coventry 2:0 Ipswich, Doppelpack Thomas-Asante",
+      "subtitle": "Erstes Premier-League-Duell seit April 2001; Coventry klettert auf Platz 14 mit 15 Punkten.",
+      "excerpt": "Thomas-Asante traf in der 42. und 88. Minute. Arsenal bleibt bei 29 Punkten vor Brentford.",
       "body": [
-        "Am Dienstag, 1. Dezember um 20:00 GMT eroeffnen Coventry City und Ipswich Town den 13. Spieltag der Premier League im ersten Duell seit April 2001.",
-        "Beide Teams stehen bei 12 Punkten knapp vor der Abstiegszone: Coventry verlor 0:3 in Leeds, Ipswich holte nach zweimaligem Rueckstand ein 2:2 gegen Aston Villa und gewann die letzten vier Ligaduelle gegen Coventry.",
-        "An der Spitze fuehrt Arsenal mit 29 Punkten vor Manchester City (23), Brighton (22), Liverpool (22) und Bournemouth (21) vor dem Mittwoch mit Brentford gegen Arsenal sowie Barcelona gegen Atletico."
+        "Coventry schlug Ipswich am Dienstag, 1. Dezember, 2:0 in der Coventry Building Society Arena, erstes PL-Duell seit April 2001.",
+        "Brandon Thomas-Asante erzielte beide Tore (42., 88.). Coventry ist 14. mit 15 Punkten, Ipswich 16. mit 12.",
+        "Die Spitze bleibt: Arsenal 29, City 23, Brighton 22, Liverpool 22, Bournemouth 21. Mittwoch: Brentford-Arsenal, City-Leeds, Liverpool-Sunderland."
       ]
     },
     "it": {
-      "title": "13a di Premier League: Coventry ospita Ipswich, prima sfida di vertice dall'aprile 2001",
-      "subtitle": "Si parte stasera alle 20:00 GMT tra due squadre appaiate a 12 punti dopo lo 0-0 tra Espanyol e Getafe.",
-      "excerpt": "Il Coventry di Frank Lampard sfida l'Ipswich di Gary O'Neil nell'anticipo del martedi prima della grande serata di mercoledi.",
+      "title": "13a giornata: Coventry 2-0 Ipswich, doppietta di Thomas-Asante",
+      "subtitle": "Primo incontro di Premier League dall aprile 2001; Coventry 14o a 15 punti.",
+      "excerpt": "Thomas-Asante ha segnato al 42 e all 88. Arsenal resta a 29 punti verso Brentford.",
       "body": [
-        "La 13a giornata di Premier League scatta martedi 1 dicembre alle 20:00 GMT con Coventry City contro Ipswich Town, prima sfida nella massima serie dall'aprile 2001.",
-        "Entrambe hanno 12 punti sopra la zona calda: Coventry ha perso 3-0 a Leeds, mentre l'Ipswich ha pareggiato 2-2 con l'Aston Villa e vanta quattro successi consecutivi in campionato contro Coventry.",
-        "In vetta l'Arsenal comanda a quota 29 davanti a Manchester City (23), Brighton (22), Liverpool (22) e Bournemouth (21) prima di Brentford-Arsenal e Barcellona-Atletico."
+        "Il Coventry ha battuto l Ipswich 2-0 martedi 1 dicembre alla Coventry Building Society Arena, primo duello di Premier dall aprile 2001.",
+        "Brandon Thomas-Asante ha firmato entrambi i gol (42, 88). Coventry e 14o a 15 punti, Ipswich 16o a 12.",
+        "La vetta non si muove: Arsenal 29, City 23, Brighton 22, Liverpool 22, Bournemouth 21. Mercoledi: Brentford-Arsenal, City-Leeds, Liverpool-Sunderland."
       ]
     },
     "pl": {
-      "title": "13. kolejka Premier League: Coventry gosci Ipswich po raz pierwszy w elicie od kwietnia 2001",
-      "subtitle": "Kolejka startuje dzis o 20:00 GMT meczem druzyn z 12 punktami po poniedzialkowym remisie Espanyol 0-0 Getafe.",
-      "excerpt": "Coventry Franka Lamparda podejmuje Ipswich Gary'ego O'Neila na otwarcie kolejki przed srodowymi hitami.",
+      "title": "13. kolejka: Coventry 2:0 Ipswich, dublet Thomas-Asante",
+      "subtitle": "Pierwszy mecz Premier League od kwietnia 2001; Coventry 14. z 15 punktami.",
+      "excerpt": "Thomas-Asante strzelil w 42. i 88. minucie. Arsenal ma nadal 29 punktow przed Brentford.",
       "body": [
-        "13. kolejka Premier League rozpoczyna sie we wtorek 1 grudnia o 20:00 GMT meczem Coventry City z Ipswich Town, pierwszym w najwyzszej lidze od kwietnia 2001.",
-        "Oba zespoly maja po 12 punktow nad strefa spadkowa. Coventry przegralo 0-3 w Leeds, a Ipswich zremisowalo 2-2 z Aston Villa i wygralo cztery ostatnie starcia ligowe z Coventry.",
-        "Arsenal prowadzi w tabeli z 29 punktami przed Manchesterem City (23), Brighton (22), Liverpoolem (22) i Bournemouth (21) przed srodowym wyjazdem do Brentford i hitem Barcelona-Atletico."
+        "Coventry wygralo z Ipswich 2:0 we wtorek 1 grudnia na Coventry Building Society Arena, pierwszy mecz PL od kwietnia 2001.",
+        "Brandon Thomas-Asante zdobył obie bramki (42, 88). Coventry jest 14. z 15 punktami, Ipswich 16. z 12.",
+        "Szczyt tabeli bez zmian: Arsenal 29, City 23, Brighton 22, Liverpool 22, Bournemouth 21. Sroda: Brentford-Arsenal, City-Leeds, Liverpool-Sunderland."
       ]
     },
     "zh": {
-      "title": "英超第13轮揭幕战：考文垂主场迎战伊普斯维奇，2001年4月后首场顶级对决",
-      "subtitle": "两支同积12分的球队今晚20:00 GMT率先开球，周一西甲西班牙人0-0战平赫塔菲。",
-      "excerpt": "兰帕德执教的考文垂对阵加里·奥尼尔率领的伊普斯维奇，明日阿森纳将客战布伦特福德。",
+      "title": "英超第13轮：考文垂2-0伊普斯维奇，托马斯-阿桑特梅开二度",
+      "subtitle": "2001年4月后再会英超，考文垂升至第14、15分，阿森纳周三客战布伦特福德。",
+      "excerpt": "托马斯-阿桑特在42分钟与88分钟破门。阿森纳仍积29分。",
       "body": [
-        "英超第13轮于12月1日周二20:00 GMT在考文垂拉开帷幕，考文垂与伊普斯维奇自2001年4月以来首次在英超赛场重逢。",
-        "两队目前同积12分紧邻降级区。考文垂上轮0-3负于利兹联排第16，伊普斯维奇2-2战平维拉排第15且近4次联赛交锋全胜考文垂。",
-        "积分榜方面，阿森纳29分领跑，曼城23分、布莱顿与利物浦同积22分、伯恩茅斯21分，周三将迎来布伦特福德对阵阿森纳以及西甲巴萨战马竞。"
+        "12月1日周二，考文垂主场2-0击败伊普斯维奇，这是双方自2001年4月后再会英超。",
+        "托马斯-阿桑特包办两球（42、88）。考文垂第14、15分，伊普斯维奇第16、12分。",
+        "榜首不变：阿森纳29、曼城23、布莱顿22、利物浦22、伯恩茅斯21。周三：布伦特福德对阿森纳、曼城对利兹、利物浦对桑德兰。"
       ]
     },
     "ja": {
-      "title": "プレミア第13節開幕：コヴェントリー対イプスウィッチ、2001年4月以来のトップ対決",
-      "subtitle": "月曜ラ・リーガのエスパニョール0-0ヘタフェに続き、勝点12同士が今夜20:00 GMTに対戦する。",
-      "excerpt": "ランパード率いるコヴェントリーとオニール率いるイプスウィッチが激突。水曜はアーセナルがブレントフォードへ。",
+      "title": "プレミア第13節：コヴェントリー2-0イプスウィッチ、トーマス-アサンテ2得点",
+      "subtitle": "2001年4月以来のPL対戦を制し、コヴェントリーは15ポイントで14位。アーセナルは水曜ブレントフォードへ。",
+      "excerpt": "トーマス-アサンテが42分と88分に得点。アーセナルは29ポイントのまま。",
       "body": [
-        "プレミアリーグ第13節は12月1日火曜20:00 GMT、コヴェントリー対イプスウィッチという2001年4月以来の1部顔合わせで幕を開ける。",
-        "両チームとも勝点12で残留圏すぐ上に並ぶ。コヴェントリーはリーズ戦0-3敗戦の16位、イプスウィッチはアストン・ヴィラと2-2で引き分け15位につけ、コヴェントリー戦リーグ4連勝中だ。",
-        "首位アーセナルは勝点29、マンチェスターCが23、ブライトンとリヴァプールが22で追走し、水曜にはブレントフォード対アーセナルやバルセロナ対アトレティコが控える。"
+        "12月1日火曜、コヴェントリーが本拠地でイプスウィッチに2-0勝利。2001年4月以来のプレミア対戦だった。",
+        "トーマス-アサンテが2得点（42分、88分）。コヴェントリーは15ポイントで14位、イプスウィッチは12ポイントで16位。",
+        "首位は不変：アーセナル29、シティ23、ブライトン22、リヴァプール22、ボーンマス21。水曜はブレントフォード対アーセナルなど。"
       ]
     },
     "ko": {
-      "title": "EPL 13라운드 개막: 코번트리 vs 입스위치, 2001년 4월 이후 첫 1부 맞대결",
-      "subtitle": "월요일 라리가 에스파뇰-헤타페 0-0 무승부 뒤 승점 12점 두 팀이 오늘 밤 20:00 GMT 격돌한다.",
-      "excerpt": "프랭크 램파드의 코번트리가 게리 오닐의 입스위치를 안방으로 불러들이며 수요일 8경기 일정의 문을 연다.",
+      "title": "프리미어리그 13R: 코번트리 2-0 입스위치, 토마스-아산테 멀티골",
+      "subtitle": "2001년 4월 이후 첫 PL 대결에서 코번트리가 승점 15점 14위로 도약. 아스널은 수요일 브렌트퍼드로.",
+      "excerpt": "토마스-아산테가 42분과 88분에 골. 아스널은 29점 유지.",
       "body": [
-        "잉글랜드 프리미어리그 13라운드가 12월 1일 화요일 20:00 GMT 코번트리 시티와 입스위치 타운의 2001년 4월 이후 첫 1부 리그 맞대결로 시작된다.",
-        "두 팀 모두 12라운드까지 승점 12점으로 강등권 바로 위에 자리해 있다. 코번트리는 리즈전 0-3 패배로 16위, 입스위치는 애스턴 빌라와 2-2로 비기며 15위에 올라 있으며 코번트리 상대 리그 4연승 중이다.",
-        "선두 아스널은 승점 29점으로 맨시티(23), 브라이튼·리버풀(22), 본머스(21)에 앞서 수요일 브렌트퍼드 원정을 준비한다."
+        "12월 1일 화요일 코번트리가 홈에서 입스위치를 2-0으로 꺾었다. 2001년 4월 이후 첫 프리미어리그 맞대결이었다.",
+        "토마스-아산테가 두 골(42, 88)을 넣었다. 코번트리는 승점 15점 14위, 입스위치는 12점 16위.",
+        "선두권은 그대로다: 아스널 29, 시티 23, 브라이튼 22, 리버풀 22, 본머스 21. 수요일: 브렌트퍼드-아스널, 시티-리즈, 리버풀-선덜랜드."
       ]
     },
     "ar": {
-      "title": "افتتاح الجولة 13 من البريميرليغ: كوفنتري يستضيف ايبسويتش لاول مرة منذ ابريل 2001",
-      "subtitle": "تنطلق الجولة الليلة 20:00 GMT بين فريقين برصيد 12 نقطة عقب تعادل اسبانيول وخيتافي 0-0 الاثنين.",
-      "excerpt": "كوفنتري بقيادة فرانك لامبارد يستقبل ايبسويتش بقيادة غاري اونيل قبل قمم الاربعاء.",
+      "title": "الجولة 13: كوفنتري 2-0 ايبسويتش، ثنائية توماس-اسانتي",
+      "subtitle": "اول لقاء في البريميرليغ منذ ابريل 2001؛ كوفنتري يرتقي للمركز 14 بـ15 نقطة.",
+      "excerpt": "سجل توماس-اسانتي في الدقيقتين 42 و88. ارسنال يبقى على 29 نقطة قبل برينتفورد.",
       "body": [
-        "تفتتح الجولة الثالثة عشرة للدوري الانجليزي الثلاثاء 1 ديسمبر الساعة 20:00 بتوقيت غرينتش بمواجهة كوفنتري سيتي وايبسويتش تاون للمرة الاولى في الدرجة الممتازة منذ ابريل 2001.",
-        "يتساوى الفريقان برصيد 12 نقطة فوق منطقة الهبوط؛ كوفنتري في المركز السادس عشر بعد الخسارة 3-0 امام ليدز، وايبسويتش خامس عشر بعد تعادله 2-2 مع استون فيلا مع اربعة انتصارات متتالية على كوفنتري.",
-        "يتصدر ارسنال برصيد 29 نقطة امام مانشستر سيتي (23) وبرايتون وليفربول (22) وبورنموث (21) قبل مواجهة برينتفورد وارسنال الاربعاء الى جانب برشلونة واتلتيكو مدريد."
+        "فاز كوفنتري على ايبسويتش 2-0 الثلاثاء 1 ديسمبر في كوفنتري بيلدينغ سوسايتي ارينا، اول صدام بالبريميرليغ منذ ابريل 2001.",
+        "سجل براندون توماس-اسانتي الهدفين (42 و88). كوفنتري 14 بـ15 نقطة، ايبسويتش 16 بـ12.",
+        "القمة ثابتة: ارسنال 29، سيتي 23، برايتون 22، ليفربول 22، بورنموث 21. الاربعاء: برينتفورد-ارسنال، سيتي-ليدز، ليفربول-سندرلاند."
       ]
     }
   },
@@ -196,93 +196,93 @@ export const STORY_I18N: Record<string, LocMap> = {
   },
   "nba-tuesday-grizzlies-at-sixers-pistons-rockets-monday-finals-2026": {
     "fr": {
-      "title": "NBA mardi : les Sixers (16-5) recoivent Memphis apres les victoires de Houston et Detroit",
-      "subtitle": "Sengun a inscrit 27 pts contre les Lakers (110-105) et John Collins 33 pts pour Detroit (112-99) avant huit matchs mardi.",
-      "excerpt": "Philadelphie, leader a l'Est, affronte Memphis apres un lundi marque par sept finales animes.",
+      "title": "NBA mardi : Sixers 103-97 Grizzlies, Maxey 29 pts, Siakam 38 pts a Cleveland",
+      "subtitle": "Les huit matches du 1er decembre sont termines, Barnes 39 pts a Houston et Giannis 27 pts a Miami.",
+      "excerpt": "Philadelphie bat Memphis 103-97. Indiana gagne 124-107 a Cleveland. Heat 105-100 Hawks. Rockets 119-114 Raptors.",
       "body": [
-        "Huit rencontres sont au menu NBA ce mardi 1er decembre avec en tete d'affiche les Philadelphia 76ers (16-5) face aux Memphis Grizzlies (15-6), ainsi que Pacers-Cavs, Hawks-Heat, Knicks-Bulls et Raptors-Rockets.",
-        "Lundi soir a reserve de gros chocs : Alperen Sengun a marque 13 de ses 27 points dans le dernier quart pour offrir a Houston un succes 110-105 face aux Lakers (Doncic 26 pts, 9 ast), tandis que Detroit sans Cade Cunningham battait Denver 112-99 grace aux 33 pts de John Collins malgré Jokic (28 pts, 18 reb).",
-        "Milwaukee a domine San Antonio sans Wembanyama 132-125, Charlotte a battu Washington 115-103 (Coby White 32), OKC a gagne 109-101 a Brooklyn (SGA 31), Boston a surclasse Dallas 125-101 et New Orleans s'est impose 113-105 a Sacramento (Zion 34)."
+        "Les Sixers ont battu Memphis 103-97 mardi 1er decembre. Tyrese Maxey a marque 29 points, Joel Embiid 11 rebonds et 9 passes. Cedric Coward a mene Memphis avec 24. Philadelphie est 17-5.",
+        "Ailleurs : Indiana 124-107 a Cleveland (Siakam 38, Mitchell 27) ; Miami 105-100 Atlanta (Giannis 27) ; Chicago 123-117 New York ; Houston 119-114 Toronto (Barnes 39, Durant 23) ; Clippers 104-94 a Phoenix ; Utah 114-110 a Golden State ; Minnesota 113-104 a Portland.",
+        "Les resultats de lundi tiennent, dont Houston 110-105 face aux Lakers et Detroit 112-99 face a Denver."
       ]
     },
     "es": {
-      "title": "NBA martes: 76ers (16-5) reciben a Grizzlies tras caer Lakers ante Rockets y Nuggets en Detroit",
-      "subtitle": "Sengun anoto 27 puntos en el 110-105 de Houston y John Collins brillo con 33 en el 112-99 de Pistons antes de ocho duelos hoy.",
-      "excerpt": "El lider del Este recibe a Memphis tras una intensa jornada de lunes con siete partidos cerrados.",
+      "title": "NBA martes: Sixers 103-97 Grizzlies, Maxey 29, Siakam 38 en Cleveland",
+      "subtitle": "Los ocho partidos del 1 de diciembre estan cerrados, Barnes 39 en Houston y Giannis 27 en Miami.",
+      "excerpt": "Filadelfia gana 103-97 a Memphis. Indiana 124-107 en Cleveland. Heat 105-100 Hawks. Rockets 119-114 Raptors.",
       "body": [
-        "La jornada NBA del martes 1 de diciembre ofrece ocho duelos encabezados por Philadelphia 76ers (16-5) ante Memphis Grizzlies (15-6), ademas de Pacers-Cavaliers, Hawks-Heat, Knicks-Bulls y Jazz-Warriors.",
-        "El lunes dejo grandes marcadores: Alperen Sengun firmo 27 puntos (13 en el ultimo cuarto) en el 110-105 de Houston ante los Lakers de Doncic (26 pts, 9 ast), y unos Pistons sin Cunningham derrotaron 112-99 a Denver con 33 tantos de John Collins pese al 28-18-5 de Jokic.",
-        "Ademas, Milwaukee supero 132-125 a San Antonio sin Wembanyama, Charlotte vencio 115-103 a Washington (Coby White 32), Oklahoma City gano 109-101 en Brooklyn (SGA 31), Boston arrollo 125-101 a Dallas y Zion Williamson guio con 34 puntos el 113-105 de New Orleans."
+        "Los 76ers ganaron 103-97 a Memphis el martes 1 de diciembre. Tyrese Maxey anoto 29, Joel Embiid 11 rebotes y 9 asistencias. Cedric Coward lidero a Memphis con 24. Filadelfia esta 17-5.",
+        "Resto: Indiana 124-107 en Cleveland (Siakam 38, Mitchell 27); Miami 105-100 Atlanta (Giannis 27); Chicago 123-117 New York; Houston 119-114 Toronto (Barnes 39, Durant 23); Clippers 104-94 en Phoenix; Utah 114-110 en Golden State; Minnesota 113-104 en Portland.",
+        "El lunes se mantiene, con Houston 110-105 ante Lakers y Detroit 112-99 ante Denver."
       ]
     },
     "de": {
-      "title": "NBA Dienstag: 16-5 76ers empfangen Grizzlies nach Siegen von Houston ueber LA und Detroit ueber Denver",
-      "subtitle": "Alperen Sengun (27) bezwingt die Lakers (110:105) und John Collins (33) fuehrt die Pistons zum 112:99 vor acht Dienstags-Spielen.",
-      "excerpt": "Ost-Spitzenreiter Philadelphia trifft auf Memphis nach einem dramatischen Montagabend mit sieben NBA-Resultaten.",
+      "title": "NBA Dienstag: Sixers 103:97 Grizzlies, Maxey 29, Siakam 38 in Cleveland",
+      "subtitle": "Alle acht Spiele vom 1. Dezember sind vorbei, Barnes 39 in Houston und Giannis 27 in Miami.",
+      "excerpt": "Philadelphia gewinnt 103:97 gegen Memphis. Indiana 124:107 in Cleveland. Heat 105:100 Hawks. Rockets 119:114 Raptors.",
       "body": [
-        "Am Dienstag, 1. Dezember stehen acht NBA-Partien an, angefuehrt vom Ost-Ersten Philadelphia 76ers (16-5) gegen die Memphis Grizzlies (15-6) sowie Pacers in Cleveland, Hawks in Miami und Knicks in Chicago.",
-        "Der Montagabend brachte dicke Ueberraschungen: Alperen Sengun erzielte 13 seiner 27 Punkte im Schlussviertel bei Houstons 110:105 gegen die Lakers (Doncic 26/9), und Detroit bezwang ohne Cade Cunningham auch ohne Jamal Murray spielende Nuggets mit 112:99 durch 33 Punkte von John Collins trotz Jokics 28/18/5.",
-        "Weiterhin schlug Milwaukee ersatzgeschwaechte Spurs 132:125, Charlotte bezwang Washington 115:103 (Coby White 32), OKC gewann 109:101 in Brooklyn (SGA 31), Boston dominierte Dallas 125:101 und Zion Williamson trug die Pelicans mit 34/12 zum 113:105 in Sacramento."
+        "Die 76ers schlugen Memphis am Dienstag, 1. Dezember, 103:97. Tyrese Maxey erzielte 29 Punkte, Joel Embiid 11 Rebounds und 9 Assists. Cedric Coward fuehrte Memphis mit 24 an. Philadelphia steht 17-5.",
+        "Weitere Finals: Indiana 124:107 in Cleveland (Siakam 38, Mitchell 27); Miami 105:100 Atlanta (Giannis 27); Chicago 123:117 New York; Houston 119:114 Toronto (Barnes 39, Durant 23); Clippers 104:94 in Phoenix; Utah 114:110 in Golden State; Minnesota 113:104 in Portland.",
+        "Montag bleibt: Houston 110:105 gegen die Lakers, Detroit 112:99 gegen Denver."
       ]
     },
     "it": {
-      "title": "NBA martedi: i 76ers (16-5) ospitano Memphis dopo i colpi di Houston sui Lakers e Detroit su Denver",
-      "subtitle": "Sengun da 27 punti spinge i Rockets (110-105) e John Collins ne mette 33 per i Pistons (112-99) prima di otto partite oggi.",
-      "excerpt": "La capolista dell'Est affronta i Grizzlies dopo tutte e sette le gare giocate lunedi sera.",
+      "title": "NBA martedi: Sixers 103-97 Grizzlies, Maxey 29, Siakam 38 a Cleveland",
+      "subtitle": "Le otto gare del 1 dicembre sono chiuse, Barnes 39 a Houston e Giannis 27 a Miami.",
+      "excerpt": "Philadelphia vince 103-97 su Memphis. Indiana 124-107 a Cleveland. Heat 105-100 Hawks. Rockets 119-114 Raptors.",
       "body": [
-        "Otto sfide compongono il programma NBA di martedi 1 dicembre con Philadelphia 76ers (16-5) contro Memphis Grizzlies (15-6), oltre a Pacers-Cavs, Hawks-Heat e Knicks-Bulls.",
-        "Nella notte di lunedi Alperen Sengun ha firmato 27 punti (13 nell'ultimo quarto) nel successo Houston 110-105 sui Lakers di Doncic (26 e 9 assist), mentre Detroit senza Cunningham ha piegato Denver 112-99 con 33 punti di John Collins nonostante i 28 e 18 rimbalzi di Jokic.",
-        "Negli altri finali Milwaukee ha superato San Antonio senza Wembanyama 132-125, Charlotte ha battuto Washington 115-103 (White 32), OKC ha vinto 109-101 a Brooklyn (SGA 31), Boston ha travolto Dallas 125-101 e New Orleans ha superato Sacramento 113-105 con 34 di Zion."
+        "I 76ers hanno battuto Memphis 103-97 martedi 1 dicembre. Tyrese Maxey ha segnato 29 punti, Joel Embiid 11 rimbalzi e 9 assist. Cedric Coward ha guidato Memphis con 24. Philadelphia e 17-5.",
+        "Altre finali: Indiana 124-107 a Cleveland (Siakam 38, Mitchell 27); Miami 105-100 Atlanta (Giannis 27); Chicago 123-117 New York; Houston 119-114 Toronto (Barnes 39, Durant 23); Clippers 104-94 a Phoenix; Utah 114-110 a Golden State; Minnesota 113-104 a Portland.",
+        "Il lunedi resta, con Houston 110-105 sui Lakers e Detroit 112-99 su Denver."
       ]
     },
     "pl": {
-      "title": "NBA wtorek: 76ers (16-5) podejmuja Grizzlies po zwyciestwach Rockets i Pistons",
-      "subtitle": "Sengun rzucil 27 punktow przeciw Lakers (110-105), a John Collins 33 dla Detroit (112-99) przed osmoma meczami we wtorek.",
-      "excerpt": "Lider Wschodu z Filadelfii gra z Memphis po poniedzialku pelnym niespodzianek i wszystkich siedmiu rozstrzygnietych spotkaniach.",
+      "title": "NBA wtorek: Sixers 103:97 Grizzlies, Maxey 29 pkt, Siakam 38 w Cleveland",
+      "subtitle": "Wszystkie osiem meczow 1 grudnia zakonczone, Barnes 39 w Houston i Giannis 27 w Miami.",
+      "excerpt": "Filadelfia wygrywa 103:97 z Memphis. Indiana 124:107 w Cleveland. Heat 105:100 Hawks. Rockets 119:114 Raptors.",
       "body": [
-        "Osiem spotkan NBA zaplanowano na wtorek 1 grudnia na czele z liderem Wschodu Philadelphia 76ers (16-5) przeciwko Memphis Grizzlies (15-6) oraz Pacers-Cavs i Knicks-Bulls.",
-        "Poniedzialek przyniosl glosne wyniki: Alperen Sengun zdobyl 13 ze swoich 27 pkt w 4. kwarcie w wygranej Houston 110-105 nad Lakers (Doncic 26 pkt, 9 as.), a oslabione Detroit pokonalo Denver 112-99 po 33 punktach Johna Collinsa mimo 28-18-5 Jokicia.",
-        "W pozostalych grach Milwaukee pokonalo San Antonio bez Wembanyamy 132-125, Charlotte wygralo 115-103 z Washingtonem, Thunder pokonali Nets 109-101 (SGA 31), Boston rozbil Dallas 125-101, a Zion Williamson (34/12) poprowadzil Pelicans (113-105)."
+        "76ers pokonali Memphis 103:97 we wtorek 1 grudnia. Tyrese Maxey zdobyl 29 punktow, Joel Embiid 11 zbiorek i 9 asyst. Cedric Coward mial 24 dla Memphis. Filadelfia ma 17-5.",
+        "Pozostale: Indiana 124:107 w Cleveland (Siakam 38, Mitchell 27); Miami 105:100 Atlanta (Giannis 27); Chicago 123:117 New York; Houston 119:114 Toronto (Barnes 39, Durant 23); Clippers 104:94 w Phoenix; Utah 114:110 w Golden State; Minnesota 113:104 w Portland.",
+        "Poniedzialek stoi: Houston 110:105 z Lakers, Detroit 112:99 z Denver."
       ]
     },
     "zh": {
-      "title": "NBA周二前瞻：火箭胜湖人、活塞爆冷克掘金后，16胜5负76人今战灰熊",
-      "subtitle": "周一申京末节13分助火箭110-105险胜湖人，约翰·柯林斯33分率活塞112-99击败掘金，周二八场大战接踵而来。",
-      "excerpt": "东部榜首费城主场迎战孟菲斯，周一七场常规赛悉数分出胜负。",
+      "title": "NBA周二：76人103-97灰熊，马克西29分，西亚卡姆克利夫兰砍38分",
+      "subtitle": "12月1日八场全部结束，巴恩斯休斯顿39分，字母哥迈阿密27分。",
+      "excerpt": "费城103-97胜孟菲斯。步行者客场124-107骑士。热火105-100老鹰。火箭119-114猛龙。",
       "body": [
-        "12月1日周二NBA迎来八场较量，东部第一费城76人（16胜5负）坐镇主场迎战孟菲斯灰熊（15胜6负），此外还有步行者战骑士、老鹰战热火、尼克斯战公牛等好戏。",
-        "周一七场比赛高潮迭起：火箭主场110-105击败湖人，申京砍下27分其中末节独取13分，东契奇空砍26分9助；缺少坎宁安的活塞凭约翰·柯林斯赛季新高33分，以112-99掀翻约基奇（28分18板5助）领衔的掘金。",
-        "其余场次：雄鹿132-125力克缺席文班的马刺，黄蜂115-103胜奇才（科比·怀特32分），雷霆109-101克篮网（亚历山大31分），凯尔特人125-101大胜独行侠，鹈鹕凭借锡安34分12板113-105擒下国王。"
+        "12月1日周二，76人主场103-97击败灰熊。马克西29分，恩比德11篮板9助攻。考沃德24分领衔孟菲斯。费城17胜5负。",
+        "其余终场：步行者客场124-107骑士（西亚卡姆38分、米切尔27分）；热火105-100老鹰（字母哥27分）；公牛123-117尼克斯；火箭119-114猛龙（巴恩斯39分、杜兰特23分）；快船客场104-94太阳；爵士客场114-110勇士；森林狼客场113-104开拓者。",
+        "周一战绩仍在：火箭110-105湖人，活塞112-99掘金。"
       ]
     },
     "ja": {
-      "title": "NBA火曜展望：ロケッツがレイカーズ撃破・ピストンズがナゲッツ撃破の翌日、16勝5敗76ersがグリズリーズ戦へ",
-      "subtitle": "月曜はシェングン27得点（110-105）、コリンズ33得点（112-99）と波乱続出。火曜は全8試合が開催される。",
-      "excerpt": "東首位フィラデルフィアがメンフィスを迎える大一番。月曜開催の全7試合で熱い決着がついた。",
+      "title": "NBA火曜：シクサーズ103-97グリズリーズ、マクシー29点、シアカムがクリーブランドで38点",
+      "subtitle": "12月1日の8試合が全て終了。バーンズがヒューストンで39点、ヤニスがマイアミで27点。",
+      "excerpt": "フィラデルフィアがメンフィスに103-97。ペイサーズがキャブスに124-107。ヒート105-100ホークス。ロケッツ119-114ラプターズ。",
       "body": [
-        "12月1日火曜日のNBAは全8試合を実施。東首位のフィラデルフィア・76ers（16勝5敗）がメンフィス・グリズリーズ（15勝6敗）を迎え撃つほか、ペイサーズ対キャブズやニックス対ブルズなどが組まれている。",
-        "月曜日の7試合は激闘となった。ヒューストンはアルペレン・シェングンが第4Qだけで13得点、計27得点の活躍でドンチッチ（26得点9アシスト）擁するレイカーズを110-105で撃破。デトロイトはカニンガム不在ながらジョン・コリンズの33得点で、ヨキッチ（28得点18リバウンド）のナゲッツを112-99で下した。",
-        "そのほかバックスがウェンバンヤマ欠場のスパーズに132-125、ホーネッツが115-103（ホワイト32点）、サンダーが109-101（SGA 31点）、セルティックスが125-101、ペリカンズがザイオン34得点12リバウンドで113-105と勝利を収めた。"
+        "12月1日火曜、76ersがグリズリーズに103-97勝利。マクシー29点、エンビード11リバウンド9アシスト。カウワードがメンフィスで24点。フィラデルフィアは17勝5敗。",
+        "他の終了試合：ペイサーズ124-107キャブス（シアカム38点、ミッチェル27点）；ヒート105-100ホークス（ヤニス27点）；ブルズ123-117ニックス；ロケッツ119-114ラプターズ（バーンズ39点、デュラント23点）；クリッパーズ104-94サンズ；ジャズ114-110ウォリアーズ；ウルブズ113-104ブレイザーズ。",
+        "月曜は維持：ロケッツ110-105レイカーズ、ピストンズ112-99ナゲッツ。"
       ]
     },
     "ko": {
-      "title": "NBA 화요 프리뷰: 로켓츠·피스톤즈 월요일 승리에 이어 16승 5패 식서스 vs 그리즐리스",
-      "subtitle": "센군 27득점(110-105), 존 콜린스 33득점(112-99) 등 월요일 7경기 혈투 뒤 화요일 8경기가 팁오프한다.",
-      "excerpt": "동부 선두 필라델피아와 멤피스의 빅매치로 12월 첫 NBA 화요 일정이 열린다.",
+      "title": "NBA 화요일: 식서스 103-97 그리즐리스, 맥시 29점, 시아캄 클리블랜드 38점",
+      "subtitle": "12월 1일 8경기가 모두 끝났다. 반스가 휴스턴에서 39점, 야니스가 마이애미에서 27점.",
+      "excerpt": "필라델피아 103-97 멤피스. 인디애나 124-107 클리블랜드. 히트 105-100 호크스. 로케츠 119-114 랩터스.",
       "body": [
-        "12월 1일 화요일 NBA 8경기 일정이 펼쳐지며 동부 1위 필라델피아 세븐티식서스(16승 5패)가 멤피스 그리즐리스(15승 6패)를 안방으로 불러들인다.",
-        "월요일 7경기에서는 이변이 이어졌다. 휴스턴은 4쿼터 13점을 몰아친 알페렌 센군(27점)의 활약으로 돈치치(26점 9어시스트)의 레이커스를 110-105로 꺾었고, 디트로이트는 커닝햄 공백에도 존 콜린스의 33득점으로 요키치(28점 18리바운드)의 덴버를 112-99로 잡았다.",
-        "또한 밀워키는 웸반야마가 빠진 샌안토니오에 132-125로 승리했고, 샬럿(115-103, 코비 화이트 32점), OKC(109-101, SGA 31점), 보스턴(125-101), 뉴올리언스(113-105, 자이언 34점 12리바운드)도 각각 승리를 챙겼다."
+        "12월 1일 화요일 식서스가 그리즐리스를 103-97로 꺾었다. 타이어리스 맥시 29점, 조엘 엠비드 11리바운드 9어시스트. 세드릭 카워드가 멤피스 24점. 필라델피아는 17승 5패.",
+        "나머지: 인디애나 124-107 클리블랜드(시아캄 38점, 미첼 27점); 마이애미 105-100 애틀랜타(야니스 27점); 시카고 123-117 뉴욕; 휴스턴 119-114 토론토(반스 39점, 듀란트 23점); 클리퍼스 104-94 피닉스; 유타 114-110 골든스테이트; 미네소타 113-104 포틀랜드.",
+        "월요일은 그대로다: 휴스턴 110-105 레이커스, 디트로이트 112-99 덴버."
       ]
     },
     "ar": {
-      "title": "NBA الثلاثاء: سيكسرز (16-5) يستضيف غريزليز بعد فوز روكتس على ليكرز وبيستونز على ناغتس",
-      "subtitle": "تالق شينغون بـ 27 نقطة وكولينز بـ 33 نقطة الاثنين قبل ثماني مواجهات حافلة الثلاثاء.",
-      "excerpt": "متصدر الشرق يلاقي ممفيس في قمة الثلاثاء عقب انتهاء جميع مباريات الاثنين السبع.",
+      "title": "NBA الثلاثاء: سيكسرز 103-97 غريزليز، ماكسي 29 نقطة، سياكام 38 في كليفلاند",
+      "subtitle": "المباريات الثماني في 1 ديسمبر اكتملت، بارنز 39 في هيوستن ويانيس 27 في ميامي.",
+      "excerpt": "فيلادلفيا يفوز 103-97 على ممفيس. انديانا 124-107 في كليفلاند. هيت 105-100 هوكس. روكتس 119-114 رابتورز.",
       "body": [
-        "تشهد الثلاثاء 1 ديسمبر ثماني مباريات NBA تتصدرها قمة فيلادلفيا سفنتي سيكسرز (16-5) وممفيس غريزليز (15-6) الى جانب كافاليرز وهيت وبولز.",
-        "شهدت ليلة الاثنين اثارة كبيرة؛ قاد البيرين شينغون بـ 27 نقطة (13 في الربع الاخير) روكتس للفوز على ليكرز 110-105 رغم 26 نقطة لدونتشيتش، فيما اسقط بيستونز دنفر 112-99 بفضل 33 نقطة من جون كولينز رغم ارقام يوكيتش (28 نقطة و18 متابعة).",
-        "وفي بقية النتائج فاز ميلووكي على سان انطونيو بغياب ويمبانياما 132-125، وتفوقت تشارلوت 115-103 (كوبي وايت 32) واوكلاهوما 109-101 (شاي 31) وبوسطن 125-101 ونيو اورليانز 113-105."
+        "فاز سيكسرز على ممفيس 103-97 الثلاثاء 1 ديسمبر. تايريس ماكسي سجل 29 نقطة، جويل امبيد 11 ارتدادا و9 صناعة. سيدريك كاوارد قاد ممفيس بـ24. فيلادلفيا 17-5.",
+        "البقية: انديانا 124-107 في كليفلاند (سياكام 38، ميتشل 27)؛ ميامي 105-100 اتلانتا (يانيس 27)؛ شيكاغو 123-117 نيويورك؛ هيوستن 119-114 تورونتو (بارنز 39، دورانت 23)؛ كليبرز 104-94 في فينيكس؛ يوتا 114-110 في غولدن ستيت؛ مينيسوتا 113-104 في بورتلاند.",
+        "نتائج الاثنين قائمة: هيوستن 110-105 ليكرز، ديترويت 112-99 دنفر."
       ]
     }
   },

@@ -1,8 +1,8 @@
 ---
-title: "Premier League MW13 opener: Coventry host Ipswich in first top-flight meeting since April 2001"
-subtitle: "Matchweek 13 kicks off tonight at 20:00 GMT between 12-point clubs after Espanyol 0-0 Getafe closed Monday La Liga action."
+title: "Premier League MW13: Coventry beat Ipswich 2-0 as Thomas-Asante scores twice"
+subtitle: "The first top-flight meeting since April 2001 goes to Frank Lampard Coventry, 15 points and 14th, before Arsenal visit Brentford."
 category: "soccer"
-excerpt: "Frank Lampard Coventry City welcome Gary O'Neil Ipswich Town tonight in a historic Premier League reunion ahead of Wednesday eight-game slate."
+excerpt: "Brandon Thomas-Asante scored at 42 and 88 minutes as Coventry won 2-0. Arsenal remain on 29 points heading to Wednesday at Brentford."
 image: "https://images.pexels.com/photos/399187/pexels-photo-399187.jpeg"
 readingTime: 5
 pubDate: 2026-12-01
@@ -10,16 +10,16 @@ sport: "soccer"
 competition: "premier-league-2026-27"
 relatedSlug: "coventry-vs-ipswich-mw13-2026"
 sources:
-  - name: "Premier League Official / Sports Mole: MW13 Coventry vs Ipswich 1 Dec 20:00 GMT"
-    url: "https://www.premierleague.com/fixtures"
-  - name: "Destino Sport / Premier League: Leeds 3-0 Coventry & Ipswich 2-2 Aston Villa"
-    url: "https://www.premierleague.com/tables"
-  - name: "beIN SPORTS / La Liga: Espanyol 0-0 Getafe Monday Draw"
+  - name: "ESPN Premier League: Coventry 2-0 Ipswich, Thomas-Asante 42 and 88"
+    url: "https://www.espn.com/soccer/"
+  - name: "ESPN standings: Coventry 14th 15 pts, Ipswich 16th 12 pts"
+    url: "https://www.espn.com/soccer/standings/_/league/eng.1"
+  - name: "La Liga: Espanyol 0-0 Getafe 30 Nov"
     url: "https://www.laliga.com/"
 ---
 
-Premier League Matchweek 13 opens Tuesday night, 1 December, at 20:00 GMT as Coventry City host Ipswich Town at the Coventry Building Society Arena in their first Premier League clash since April 2001, when Ipswich won 2-0.
+Coventry City beat Ipswich Town 2-0 at the Coventry Building Society Arena on Tuesday, 1 December, in the first Premier League meeting of the clubs since April 2001.
 
-Both sides stand level on 12 points just above the bottom three after Matchweek 12. Frank Lampard Coventry arrive 16th following a 3-0 defeat at Leeds United where Dominic Calvert-Lewin and Sean Longstaff (two) scored, while Gary O'Neil 15th-placed Ipswich rallied twice with goals from Emersonn and Leif Davis for a 2-2 draw against Aston Villa.
+Brandon Thomas-Asante scored both goals, at 42 minutes and 88 minutes. Ipswich collected yellow cards for Fatawu Issahaku and Jack Clarke. Coventry sit 14th on 15 points from 13 games. Ipswich sit 16th on 12 points from 13.
 
-Ipswich carry a four-match league winning streak against Coventry despite taking just two wins from their past 17 top-flight away outings. At the summit entering MW13, Arsenal hold 29 points (+10 GD) over Manchester City (23), Brighton (22), Liverpool (22), Bournemouth (21), and Brentford (20) ahead of Wednesday round featuring Brentford vs Arsenal alongside FC Barcelona vs Atletico Madrid in Spain following Monday 0-0 stalemate between Espanyol and Getafe.
+The top of the table is unchanged: Arsenal 29, Manchester City 23, Brighton 22, Liverpool 22, Bournemouth 21. Wednesday still has Brentford vs Arsenal, Manchester City vs Leeds, and Liverpool vs Sunderland. Monday La Liga finished Espanyol 0-0 Getafe.
