@@ -3,7 +3,7 @@ title: "Historic NFL Week 12: Last-second Thanksgiving classics turn attention t
 subtitle: "Bears (39-35), Eagles (39-38), and Bills (13-10) all win in the dying seconds before Pittsburgh black-out of Denver sets up Week 12 Sunday slate."
 category: "football"
 excerpt: "Caleb Williams hits Rome Odunze with 3 seconds left as all three Thanksgiving winners trail by razor-thin margins, turning focus to Seahawks at 9-1 49ers and SNF."
-image: "https://images.pexels.com/photos/209954/pexels-photo-209954.jpeg"
+image: "https://images.pexels.com/photos/1618201/pexels-photo-1618201.jpeg"
 readingTime: 5
 pubDate: 2026-11-29
 sport: "football"

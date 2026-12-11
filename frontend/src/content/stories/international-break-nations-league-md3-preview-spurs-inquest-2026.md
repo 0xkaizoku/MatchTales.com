@@ -3,7 +3,7 @@ title: "International Break: UEFA Nations League MD3 brings Italy vs Belgium blo
 subtitle: "Azzurri look to maintain perfect League A record while Tottenham stew over Brighton collapse during a two-week domestic hiatus."
 category: "Desk"
 excerpt: "With club football paused and Manchester City sitting clear with 21 points, the spotlight shifts to national teams as Italy host Belgium in Rome and England prepare for Wembley duty."
-image: "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/46798/the-ball-stadion-football-the-pitch-46798.jpeg"
 readingTime: 4
 pubDate: 2026-10-03
 sport: soccer

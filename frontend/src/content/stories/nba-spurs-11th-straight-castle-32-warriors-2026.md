@@ -3,7 +3,7 @@ title: "Castle scores 32 as Spurs blow out Warriors 123-85 for an 11th straight 
 subtitle: "San Antonio is 11-2 without allowing Golden State a foothold, a night after Cade Cunningham's 52-point double-overtime classic in Washington."
 category: "Match Report"
 excerpt: "Spurs 123, Warriors 85. Castle 32, Wembanyama 12/12/6. Curry out at least two weeks (oblique). Thursday: Cunningham 52, Pistons 144-140 2OT. Saturday: five NBA games upcoming."
-image: "https://images.pexels.com/photos/248547/pexels-photo-248547.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1546519638-68e109498ffc"
 readingTime: 4
 pubDate: 2026-11-14
 sport: basketball

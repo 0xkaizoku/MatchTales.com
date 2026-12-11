@@ -3,7 +3,7 @@ title: "F1 Americas Triple-Header: Red Bull finalizes Austin floor upgrade as La
 subtitle: "Milton Keynes delivers a make-or-break aerodynamic package while Liam Lawson begins a high-stakes audition."
 category: "Desk"
 excerpt: "As Formula 1 readies for the United States Grand Prix at Circuit of the Americas, Red Bull readies a defining aerodynamic update while Liam Lawson navigates a steep grid penalty in Texas."
-image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/12795/pexels-photo-12795.jpeg"
 readingTime: 4
 pubDate: 2026-10-03
 sport: f1

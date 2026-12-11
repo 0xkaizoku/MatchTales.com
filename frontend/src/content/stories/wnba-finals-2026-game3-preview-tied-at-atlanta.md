@@ -3,7 +3,7 @@ title: "WNBA Finals Game 3 tonight: series tied 1-1 in Atlanta"
 subtitle: "Angel Reese carried Atlanta in Game 2. Tip is 8:00 p.m. ET at State Farm Arena."
 category: "Desk"
 excerpt: "The WNBA Finals move to State Farm Arena on Wednesday night. Golden State and Atlanta are tied 1-1. The winner claims a 2-1 series lead."
-image: "https://images.pexels.com/photos/1462638/pexels-photo-1462638.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1521412644187-c49fa049e84d"
 readingTime: 5
 pubDate: 2026-10-21
 sport: basketball

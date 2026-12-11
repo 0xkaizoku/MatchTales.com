@@ -3,7 +3,7 @@ title: "Matchweek 4: Arsenal and City on 12, Hull still unbeaten, Leeds-Newcastl
 subtitle: "Saturday and Sunday are in the book. Monday night at Elland Road is not."
 category: "Mini blog"
 excerpt: "Sunderland 0-2 Arsenal. United 0-1 City. Chelsea 2-2 Hull. Coventry 0-5 Brighton. Leeds vs Newcastle, Monday 8 p.m."
-image: "https://images.unsplash.com/photo-1522778119026-d647f0596c07?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/114296/pexels-photo-114296.jpeg"
 readingTime: 6
 pubDate: 2026-09-13
 sport: soccer

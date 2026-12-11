@@ -3,7 +3,7 @@ title: "Qatar Grand Prix Final: Kimi Antonelli captures 10th victory in Mercedes
 subtitle: "George Russell rescues P2 despite opening-lap floor damage while Oscar Piastri podium pulls McLaren even ahead of the Abu Dhabi finale."
 category: "f1"
 excerpt: "Kimi Antonelli storms to his 10th win of 2026 ahead of George Russell (+31.4s) and Oscar Piastri at Lusail, leaving McLaren and Red Bull deadlocked at 456 points."
-image: "https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg"
+image: "https://images.pexels.com/photos/12801/pexels-photo-12801.jpeg"
 readingTime: 5
 pubDate: 2026-11-29
 sport: "f1"

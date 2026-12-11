@@ -3,7 +3,7 @@ title: "NFL Week 5: Vikings and Chiefs stand as lone unbeatens as Lions surge in
 subtitle: "Quarter-mark power rankings shake up the league while Atlanta and Tampa Bay prepare for Thursday Night Football kickoff."
 category: "Desk"
 excerpt: "With Minnesota and Kansas City standing as the NFL's only 4-0 squads and Detroit riding historic offensive momentum, Week 5 gets underway with a redefined championship landscape."
-image: "https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/1618269/pexels-photo-1618269.jpeg"
 readingTime: 4
 pubDate: 2026-10-03
 sport: football

@@ -3,7 +3,7 @@ title: "Singapore GP preview: Marina Bay night crucible awaits Antonelli and Rus
 subtitle: "Tropical humidity, 19 corners, and 1,600 floodlights test Mercedes championship leaders in Formula 1 toughest endurance race."
 category: "Desk"
 excerpt: "Formula 1 heads to Marina Bay for the Singapore Grand Prix night race as Kimi Antonelli looks to protect his 88-point championship lead."
-image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1750019485484-4c5481f6021b"
 readingTime: 4
 pubDate: 2026-09-29
 sport: f1

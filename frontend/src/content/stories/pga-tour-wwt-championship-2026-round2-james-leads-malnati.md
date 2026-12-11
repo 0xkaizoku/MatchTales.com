@@ -3,7 +3,7 @@ title: "WWT Championship Round 2: Ben James shoots 64 to lead at 15 under at El 
 subtitle: "James 65-64=129 leads Peter Malnati by one. Chris Kirk follows 63 with 72. Round 3 unpublished as final."
 category: "Desk"
 excerpt: "Ben James posted a 64 on Friday to reach 15-under 129 and lead the World Wide Technology Championship after 36 holes in Los Cabos."
-image: "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1535131749006-b7f58c99034b"
 readingTime: 5
 pubDate: 2026-11-07
 sport: golf

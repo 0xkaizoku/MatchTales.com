@@ -3,7 +3,7 @@ title: "Premier League: City hold three-point cushion as Matchweek 7 nears"
 subtitle: "Thursday press conferences frame the weekend restart with Manchester City perfect on 18 points and Arsenal chasing."
 category: "Desk"
 excerpt: "Premier League clubs hold Thursday media briefings ahead of Matchweek 7. Manchester City lead at 6-0-0, while Coventry celebrate their 4-1 triumph over Newcastle."
-image: "https://images.pexels.com/photos/3621168/pexels-photo-3621168.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1536122985607-4fe00b283652"
 readingTime: 5
 pubDate: 2026-10-15
 sport: soccer

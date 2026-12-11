@@ -3,7 +3,7 @@ title: "WNBA semifinals: Dream and Valkyries lead 2-0 as Liberty and Aces face e
 subtitle: "Game 2 thrillers leave top seeds on the brink before Friday night double-header in New York and Las Vegas."
 category: "Desk"
 excerpt: "Atlanta won 101-98 in overtime while Golden State claimed an 83-81 finish. Game 3 double-header brings elimination Friday."
-image: "https://images.pexels.com/photos/2385479/pexels-photo-2385479.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1521412644187-c49fa049e84d"
 readingTime: 5
 pubDate: 2026-10-09
 sport: basketball

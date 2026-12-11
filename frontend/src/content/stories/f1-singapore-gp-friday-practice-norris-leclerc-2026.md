@@ -3,7 +3,7 @@ title: "Singapore GP: Lando Norris edges Charles Leclerc by 0.058s under Marina 
 subtitle: "McLaren and Ferrari trade fastest laps in scorching FP2 as qualifying simulations set up titanic street fight"
 category: "Desk"
 excerpt: "Under the glare of 1,600 floodlights, Lando Norris clocked 1:30.727 in FP2 to edge Charles Leclerc by 0.058 seconds, setting the stage for an explosive qualifying battle in Singapore."
-image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/12801/pexels-photo-12801.jpeg"
 readingTime: 4
 pubDate: 2026-10-02
 sport: f1

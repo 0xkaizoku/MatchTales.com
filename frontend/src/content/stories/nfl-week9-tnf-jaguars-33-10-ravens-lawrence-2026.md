@@ -3,7 +3,7 @@ title: "NFL Week 9 TNF: Jaguars thrash depleted Ravens 33-10 behind Lawrence and
 subtitle: "Jacksonville forces three turnovers on Prime Video in Baltimore rain as Joe Fagnano starts with Jackson and Huntley out."
 category: "Desk"
 excerpt: "Trevor Lawrence threw for 242 yards and a 50-yard touchdown as the Jacksonville Jaguars beat the Baltimore Ravens 33-10 on Thursday Night Football."
-image: "https://images.pexels.com/photos/257822/pexels-photo-257822.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1618200/pexels-photo-1618200.jpeg"
 readingTime: 5
 pubDate: 2026-11-06
 sport: football

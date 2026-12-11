@@ -3,7 +3,7 @@ title: "Antonelli wins Baku GP from pole: Mercedes takes dominant 1-2 street tri
 subtitle: "Rookie sensation converts pole for ninth victory of 2026. Russell P2, Leclerc P3. Championship lead widens to 88 points."
 category: "Mini blog"
 excerpt: "Formula 1 championship leader Kimi Antonelli captures the Azerbaijan Grand Prix from pole position, leading teammate George Russell for a commanding Mercedes 1-2 finish in Baku."
-image: "https://images.pexels.com/photos/3608542/pexels-photo-3608542.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1752884991193-f40e0018e483"
 readingTime: 4
 pubDate: 2026-09-27
 sport: f1

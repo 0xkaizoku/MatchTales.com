@@ -3,7 +3,7 @@ title: "WNBA Finals: Valkyries and Dream gather for Media Day at Chase Center"
 subtitle: "San Francisco prepares for Game 1 as both finalists come off decisive 3-0 semifinal sweeps."
 category: "Desk"
 excerpt: "Media Day at Chase Center sets the stage for the 2026 WNBA Finals between the Golden State Valkyries and the Atlanta Dream. Game 1 tips off Saturday on NBC."
-image: "https://images.pexels.com/photos/2385479/pexels-photo-2385479.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1332237/pexels-photo-1332237.jpeg"
 readingTime: 5
 pubDate: 2026-10-15
 sport: basketball

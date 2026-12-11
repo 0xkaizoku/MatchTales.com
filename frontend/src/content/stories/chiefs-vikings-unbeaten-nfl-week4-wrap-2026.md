@@ -3,7 +3,7 @@ title: "Chiefs and Vikings stand 4-0 as NFL Week 4 closes"
 subtitle: "Kansas City rallies past Raiders 30-27. Minnesota tops Dolphins 15-10. Panthers stun Lions 32-26 on Sunday night."
 category: "Desk"
 excerpt: "The NFL Week 4 board is complete. Kansas City and Minnesota remain the only undefeated teams at 4-0. Panthers edge Lions 32-26 on SNF."
-image: "https://images.pexels.com/photos/1884578/pexels-photo-1884578.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1618268/pexels-photo-1618268.jpeg"
 readingTime: 5
 pubDate: 2026-10-06
 sport: football

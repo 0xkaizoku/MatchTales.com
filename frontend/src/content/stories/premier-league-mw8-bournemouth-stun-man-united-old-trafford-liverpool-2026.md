@@ -3,7 +3,7 @@ title: "Bournemouth storm Old Trafford with 3-0 rout: Liverpool down Brighton as
 subtitle: "Cherries punish sluggish United with clinical finishing. Liverpool advance to third with 2-0 win over Seagulls."
 category: "Desk"
 excerpt: "AFC Bournemouth stunned Manchester United 3-0 at Old Trafford on Sunday while Liverpool dispatched Brighton 2-0 to cap a dramatic Matchweek 8 in the Premier League."
-image: "https://images.pexels.com/photos/8007514/pexels-photo-8007514.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1430232324554-8f4aebd06683"
 readingTime: 5
 pubDate: 2026-10-26
 sport: soccer

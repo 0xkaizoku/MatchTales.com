@@ -3,7 +3,7 @@ title: "Bermuda Round 2: Blanchet leads after opening 62 with two eagles"
 subtitle: "Chandler Blanchet shot a career-low 9 under at Port Royal. Corey Conners and Ben Kohles chase at 63."
 category: "Desk"
 excerpt: "Chandler Blanchet opened the Butterfield Bermuda Championship with an extraordinary 62 (-9). Round 2 is underway along the Atlantic coast."
-image: "https://images.pexels.com/photos/114973/pexels-photo-114973.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1325659/pexels-photo-1325659.jpeg"
 readingTime: 4
 pubDate: 2026-10-23
 sport: golf

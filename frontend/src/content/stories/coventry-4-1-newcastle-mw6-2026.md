@@ -3,7 +3,7 @@ title: "Coventry 4-1 Newcastle: a first home Premier League win in 25 years"
 subtitle: "Rudoni, Cherif, Botman, Simms and Mfuni scored at the Coventry Building Society Arena. Newcastle stay 11th on 8 points."
 category: "Desk"
 excerpt: "Sky Sports and the FIFA match centre list a 4-1 final. Coventry climb to 14th on 6 points. Manchester City still lead with 18."
-image: "https://images.pexels.com/photos/3621168/pexels-photo-3621168.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1171084/pexels-photo-1171084.jpeg"
 readingTime: 5
 pubDate: 2026-10-13
 sport: soccer

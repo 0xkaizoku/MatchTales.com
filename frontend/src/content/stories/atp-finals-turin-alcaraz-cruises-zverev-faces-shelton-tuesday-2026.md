@@ -3,7 +3,7 @@ title: "Turin masterclass: Alcaraz cruises past Tiafoe as Zverev prepares for Sh
 subtitle: "Carlos Alcaraz drops only four games in his opening Lendl Group match, setting up a titanic Tuesday McEnroe Group duel."
 category: "tennis"
 excerpt: "Carlos Alcaraz opens his Nitto ATP Finals campaign with a 6-2, 6-2 rout of Frances Tiafoe in 69 minutes, while Daniil Medvedev tops Flavio Cobolli and Alexander Zverev meets Ben Shelton."
-image: "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg"
+image: "https://images.pexels.com/photos/1405355/pexels-photo-1405355.jpeg"
 readingTime: 5
 pubDate: 2026-11-17
 sport: "tennis"

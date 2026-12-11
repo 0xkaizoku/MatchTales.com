@@ -3,7 +3,7 @@ title: "NFL SNF: Derrick Henry runs wild as Ravens dismantle previously unbeaten
 subtitle: "Veteran running back rushes for 199 yards and two scores, including an 87-yard opening touchdown run."
 category: "Desk"
 excerpt: "Derrick Henry rushed for 199 yards and two touchdowns while Lamar Jackson accounted for three scores as the Baltimore Ravens handed the Buffalo Bills their first defeat with a 35-10 blowout."
-image: "https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/1618201/pexels-photo-1618201.jpeg"
 readingTime: 4
 pubDate: 2026-10-04
 sport: football

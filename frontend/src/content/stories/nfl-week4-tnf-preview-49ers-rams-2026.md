@@ -3,7 +3,7 @@ title: "NFL Week 4 preview: 49ers and Rams reignite rivalry on Thursday Night Fo
 subtitle: "NFC West battle at Levi's Stadium tests short-week recovery after Philadelphia closes Week 3 on Monday night."
 category: "Desk"
 excerpt: "Brock Purdy and the 49ers host Matthew Stafford and the Rams to open NFL Week 4 in a high-stakes divisional duel under the prime-time lights."
-image: "https://images.unsplash.com/photo-1566577739112-5184e6ac4a4e?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/1618268/pexels-photo-1618268.jpeg"
 readingTime: 4
 pubDate: 2026-09-30
 sport: football

@@ -3,7 +3,7 @@ title: "Austin media day: one day remains until Friday practice"
 subtitle: "Drivers face the press at COTA. Kimi Antonelli leads George Russell by 102 points."
 category: "Desk"
 excerpt: "Formula 1 teams staged media briefings in Austin on Thursday. Practice begins Friday ahead of Sunday's United States Grand Prix."
-image: "https://images.pexels.com/photos/6325229/pexels-photo-6325229.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1773142181818-5842662aea51"
 readingTime: 4
 pubDate: 2026-10-22
 sport: f1

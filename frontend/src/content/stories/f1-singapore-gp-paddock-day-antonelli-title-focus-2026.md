@@ -3,7 +3,7 @@ title: "Singapore Grand Prix: Marina Bay paddock comes alive as Antonelli embrac
 subtitle: "Championship leader commands 88-point cushion under tropical heat as Ferrari and McLaren bring downforce updates."
 category: "Desk"
 excerpt: "Formula 1 sets up at Marina Bay for the Singapore Grand Prix night race, with 19-year-old Kimi Antonelli commanding an 88-point title lead."
-image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1752884991193-f40e0018e483"
 readingTime: 4
 pubDate: 2026-09-30
 sport: f1

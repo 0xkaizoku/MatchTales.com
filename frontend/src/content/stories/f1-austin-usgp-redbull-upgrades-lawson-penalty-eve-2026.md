@@ -3,7 +3,7 @@ title: "COTA Floor Upgrades and Lawson Penalty Set Stage for Austin US Grand Pri
 subtitle: "Antonelli holds 84-point lead over Russell. Red Bull readies aerodynamic updates for Verstappen."
 category: "Desk"
 excerpt: "Formula 1 heads to Austin with Kimi Antonelli commanding an 84-point lead as Red Bull prepares major aerodynamic updates."
-image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/12801/pexels-photo-12801.jpeg"
 readingTime: 5
 pubDate: 2026-10-07
 sport: f1

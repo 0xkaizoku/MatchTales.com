@@ -4,7 +4,7 @@ subtitle: "World No. 1 Alexander Zverev sweeps past debutant Rafael Jodar 6-4, 6
 pubDate: 2026-11-15
 sport: "tennis"
 category: "tennis"
-image: "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg"
+image: "https://images.unsplash.com/photo-1520641147456-f78b3e1d83b6"
 excerpt: "Turin opens Sunday: Zverev defeats Jodar 6-4, 6-4 in 87 minutes; Shelton vs Fils tonight. In Stockholm, Fritz captures the title 6-2, 4-6, 7-6 (3) over Tirante."
 relatedSlug: "atp-nitto-finals-2026-turin-draw"
 sources:

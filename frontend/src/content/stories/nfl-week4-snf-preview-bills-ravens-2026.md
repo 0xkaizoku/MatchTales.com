@@ -3,7 +3,7 @@ title: "NFL Week 4 Sunday Night Football preview: Unbeaten Bills collide with La
 subtitle: "Josh Allen looks to steer Buffalo to 4-0 as Derrick Henry and Baltimore look to defend M&T Bank Stadium."
 category: "Desk"
 excerpt: "The premier matchup of NFL Week 4 arrives on Sunday night in Baltimore, pitting Josh Allen's high-scoring Bills against Lamar Jackson's physical ground machine."
-image: "https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/1618200/pexels-photo-1618200.jpeg"
 readingTime: 4
 pubDate: 2026-10-03
 sport: football

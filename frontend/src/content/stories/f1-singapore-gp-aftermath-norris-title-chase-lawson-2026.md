@@ -3,7 +3,7 @@ title: "F1 Americas Countdown: Norris Singapore masterclass trims Verstappen gap
 subtitle: "McLaren builds 41-point Constructors lead while Red Bull confirms 22-year-old Liam Lawson for the final six races starting in Austin."
 category: "Desk"
 excerpt: "Lando Norris's dominant 20-second victory at Marina Bay has blown the 2026 Formula 1 championship wide open as teams prepare for the Americas triple-header and Liam Lawson steps into the RB seat."
-image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/12795/pexels-photo-12795.jpeg"
 readingTime: 4
 pubDate: 2026-10-03
 sport: f1

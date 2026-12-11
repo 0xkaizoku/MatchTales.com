@@ -13,12 +13,30 @@
     "Newcastle: 6 played, 2-2-2, 10 for, 13 against, 8 points, 11th."
   ],
   "keyPlayers": [
-    {"name": "Jack Rudoni", "team": "Coventry City", "hook": "Opened the scoring from the penalty spot in the 6th minute."},
-    {"name": "Ellis Simms", "team": "Coventry City", "hook": "Scored the fourth in the 81st minute."},
-    {"name": "Sven Botman", "team": "Newcastle United", "hook": "Scored Newcastle's goal in the 70th minute."}
+    {
+      "name": "Jack Rudoni",
+      "team": "Coventry City",
+      "hook": "Opened the scoring from the penalty spot in the 6th minute."
+    },
+    {
+      "name": "Ellis Simms",
+      "team": "Coventry City",
+      "hook": "Scored the fourth in the 81st minute."
+    },
+    {
+      "name": "Sven Botman",
+      "team": "Newcastle United",
+      "hook": "Scored Newcastle's goal in the 70th minute."
+    }
   ],
   "headToHead": "Coventry 4-1 Newcastle on 12 October 2026 at the Coventry Building Society Arena.",
-  "tags": ["premier-league", "coventry", "newcastle", "matchweek-6", "lampard"],
+  "tags": [
+    "premier-league",
+    "coventry",
+    "newcastle",
+    "matchweek-6",
+    "lampard"
+  ],
   "home": "Coventry City",
   "away": "Newcastle United",
   "homeCode": "COV",
@@ -36,7 +54,7 @@
   "awayScore": 1,
   "marquee": true,
   "liveMinute": null,
-  "image": "https://images.pexels.com/photos/3621168/pexels-photo-3621168.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop",
+  "image": "https://images.unsplash.com/photo-1430232324554-8f4aebd06683",
   "decidedBy": null,
   "homePen": null,
   "awayPen": null,
@@ -49,8 +67,17 @@
   "leaderboard": [],
   "tennisSets": [],
   "sources": [
-    {"name": "Sky Sports lineups", "url": "https://www.skysports.com/football/coventry-vs-newcastle/teams/6150385348226459232"},
-    {"name": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/articles/c893z47ylklwo"},
-    {"name": "FIFA match centre", "url": "https://www.fifa.com/en/match-centre/match/2000000000/6pdwluctev9iebv00r4qqukno/6qer7wlpw2n77kwgbp7t06bys/4egq70v53sjh7a2ll4qw3vz10"}
+    {
+      "name": "Sky Sports lineups",
+      "url": "https://www.skysports.com/football/coventry-vs-newcastle/teams/6150385348226459232"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c893z47ylklwo"
+    },
+    {
+      "name": "FIFA match centre",
+      "url": "https://www.fifa.com/en/match-centre/match/2000000000/6pdwluctev9iebv00r4qqukno/6qer7wlpw2n77kwgbp7t06bys/4egq70v53sjh7a2ll4qw3vz10"
+    }
   ]
 }

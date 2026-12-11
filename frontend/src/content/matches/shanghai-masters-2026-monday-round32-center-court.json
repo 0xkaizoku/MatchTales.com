@@ -13,12 +13,32 @@
     "Sunday: Zverev d. Halys 6-4, 6-7 (8), 6-3. De Minaur d. Sakamoto 7-6 (6), 6-4."
   ],
   "keyPlayers": [
-    {"name": "Zizou Bergs", "team": "Belgium", "hook": "Beat Alcaraz 7-5, 7-6 (4)."},
-    {"name": "Carlos Alcaraz", "team": "Spain", "hook": "Second seed, out in the round of 32."},
-    {"name": "Alexander Zverev", "team": "Germany", "hook": "Year-end No. 1. Beat Halys on Sunday. Plays Bublik next."}
+    {
+      "name": "Zizou Bergs",
+      "team": "Belgium",
+      "hook": "Beat Alcaraz 7-5, 7-6 (4)."
+    },
+    {
+      "name": "Carlos Alcaraz",
+      "team": "Spain",
+      "hook": "Second seed, out in the round of 32."
+    },
+    {
+      "name": "Alexander Zverev",
+      "team": "Germany",
+      "hook": "Year-end No. 1. Beat Halys on Sunday. Plays Bublik next."
+    }
   ],
   "headToHead": "Bergs won in straight sets. Reuters says their only previous meeting went to Alcaraz at last year's Japan Open.",
-  "tags": ["tennis", "atp", "shanghai-masters", "bergs", "alcaraz", "zverev", "qizhong"],
+  "tags": [
+    "tennis",
+    "atp",
+    "shanghai-masters",
+    "bergs",
+    "alcaraz",
+    "zverev",
+    "qizhong"
+  ],
   "home": "Zizou Bergs",
   "away": "Carlos Alcaraz",
   "homeCode": null,
@@ -36,7 +56,7 @@
   "awayScore": 0,
   "marquee": true,
   "liveMinute": null,
-  "image": "https://images.pexels.com/photos/209905/pexels-photo-209905.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop",
+  "image": "https://images.pexels.com/photos/1405355/pexels-photo-1405355.jpeg",
   "decidedBy": null,
   "homePen": null,
   "awayPen": null,
@@ -47,21 +67,73 @@
   "roundLabel": "Shanghai Masters · Round of 32",
   "resultSummary": "FINAL: Bergs d. Alcaraz 7-5, 7-6 (4). Zverev is year-end No. 1. Sinner is not in the draw.",
   "leaderboard": [
-    {"pos": "R32", "name": "Zizou Bergs", "score": "7-5, 7-6 (4)", "note": "d. Carlos Alcaraz (2)"},
-    {"pos": "R32", "name": "Felix Auger-Aliassime", "score": "6-3, 4-6, 6-1", "note": "d. Pablo Carreno Busta"},
-    {"pos": "R32", "name": "Daniil Medvedev", "score": "6-2, 6-3", "note": "d. Dalibor Svrcina"},
-    {"pos": "R32", "name": "Botic van de Zandschulp", "score": "7-5, 6-4", "note": "d. Arthur Fils"},
-    {"pos": "R32", "name": "Stefanos Tsitsipas", "score": "3-6, 7-5, 6-3", "note": "d. Taylor Fritz"},
-    {"pos": "R32", "name": "Rafael Jodar", "score": "4-6, 7-6 (2), 6-4", "note": "d. Jiri Lehecka"},
-    {"pos": "R32", "name": "Casper Ruud", "score": "6-4, 7-6 (3)", "note": "d. Learner Tien"},
-    {"pos": "R32", "name": "Tommy Paul", "score": "6-4, 6-2", "note": "d. Valentin Vacherot"}
+    {
+      "pos": "R32",
+      "name": "Zizou Bergs",
+      "score": "7-5, 7-6 (4)",
+      "note": "d. Carlos Alcaraz (2)"
+    },
+    {
+      "pos": "R32",
+      "name": "Felix Auger-Aliassime",
+      "score": "6-3, 4-6, 6-1",
+      "note": "d. Pablo Carreno Busta"
+    },
+    {
+      "pos": "R32",
+      "name": "Daniil Medvedev",
+      "score": "6-2, 6-3",
+      "note": "d. Dalibor Svrcina"
+    },
+    {
+      "pos": "R32",
+      "name": "Botic van de Zandschulp",
+      "score": "7-5, 6-4",
+      "note": "d. Arthur Fils"
+    },
+    {
+      "pos": "R32",
+      "name": "Stefanos Tsitsipas",
+      "score": "3-6, 7-5, 6-3",
+      "note": "d. Taylor Fritz"
+    },
+    {
+      "pos": "R32",
+      "name": "Rafael Jodar",
+      "score": "4-6, 7-6 (2), 6-4",
+      "note": "d. Jiri Lehecka"
+    },
+    {
+      "pos": "R32",
+      "name": "Casper Ruud",
+      "score": "6-4, 7-6 (3)",
+      "note": "d. Learner Tien"
+    },
+    {
+      "pos": "R32",
+      "name": "Tommy Paul",
+      "score": "6-4, 6-2",
+      "note": "d. Valentin Vacherot"
+    }
   ],
   "tennisSets": [
-    {"p1": "7", "p2": "5"},
-    {"p1": "7", "p2": "6 (4)"}
+    {
+      "p1": "7",
+      "p2": "5"
+    },
+    {
+      "p1": "7",
+      "p2": "6 (4)"
+    }
   ],
   "sources": [
-    {"name": "ATP Tour Shanghai results", "url": "https://www.atptour.com/en/news/shanghai-2026-results"},
-    {"name": "Reuters", "url": "https://www.reuters.com/sports/tennis/bergs-shocks-alcaraz-shanghai-zverev-claims-year-end-top-ranking-2026-10-12/"}
+    {
+      "name": "ATP Tour Shanghai results",
+      "url": "https://www.atptour.com/en/news/shanghai-2026-results"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/sports/tennis/bergs-shocks-alcaraz-shanghai-zverev-claims-year-end-top-ranking-2026-10-12/"
+    }
   ]
 }

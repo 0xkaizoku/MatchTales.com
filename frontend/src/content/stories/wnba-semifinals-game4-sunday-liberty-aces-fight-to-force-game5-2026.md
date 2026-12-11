@@ -3,7 +3,7 @@ title: "WNBA Semifinals Game 4: Liberty and Aces fight to force winner-take-all 
 subtitle: "After staving off elimination on Friday night, reigning finalists face another must-win Sunday double-header."
 category: "Desk"
 excerpt: "WNBA.com confirms Sunday's Game 4 schedule. Dream visit Liberty at 3:00 p.m. ET on ABC, followed by Valkyries at Aces at 5:30 p.m. ET on ESPN."
-image: "https://images.pexels.com/photos/2385479/pexels-photo-2385479.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1546519638-68e109498ffc"
 readingTime: 5
 pubDate: 2026-10-11
 sport: basketball

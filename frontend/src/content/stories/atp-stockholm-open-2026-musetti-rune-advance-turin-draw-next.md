@@ -3,7 +3,7 @@ title: "ATP Desk: Musetti and Rune glide in Stockholm before Thursday's Nitto AT
 subtitle: "Lorenzo Musetti drops only five games against Toby Samuel while eight Turin qualifiers await group placement at 12:00 p.m. CET."
 category: "Desk"
 excerpt: "Lorenzo Musetti beat Toby Samuel 6-1, 6-4 and Holger Rune downed Zizou Bergs in Stockholm as men's tennis counts down to Thursday's Turin Finals draw."
-image: "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1780663694325-185fb7bd5df4"
 readingTime: 4
 pubDate: 2026-11-11
 sport: tennis

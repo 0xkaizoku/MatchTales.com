@@ -3,7 +3,7 @@ title: "Valkyries fight off elimination in Atlanta: WNBA Finals head to Game 5"
 subtitle: "Golden State stifle the Dream 67-62 to level the series 2-2. Championship showdown set for San Francisco."
 category: "Desk"
 excerpt: "The Golden State Valkyries survived on the road with a 67-62 victory in Game 4, sending the WNBA Finals back to Chase Center for a decisive Game 5."
-image: "https://images.pexels.com/photos/976874/pexels-photo-976874.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1080882/pexels-photo-1080882.jpeg"
 readingTime: 5
 pubDate: 2026-10-25
 sport: basketball

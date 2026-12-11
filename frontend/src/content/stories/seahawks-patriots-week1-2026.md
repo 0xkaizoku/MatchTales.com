@@ -3,7 +3,7 @@ title: "Seahawks 13, Patriots 10: the rematch stayed ugly and Seattle still won"
 subtitle: "Maye three interceptions. Darnold left injured. The first result of 2026 is 13-10."
 category: "Mini blog"
 excerpt: "Super Bowl LX was 29-13. Week 1 was 13-10. New England led 10-0. Seattle scored the last 13."
-image: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=1600&h=900&q=80"
+image: "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg"
 readingTime: 5
 pubDate: 2026-09-10
 sport: football

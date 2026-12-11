@@ -3,7 +3,7 @@ title: "Grant Thornton Invitational Round 1 Today: 16 mixed duos tee off after S
 subtitle: "Nelly Korda teams with Albany breakout Michael Brennan against defending champs Andrew Novak and Lauren Coughlin across a $4.1M Tiburon weekend."
 category: "golf"
 excerpt: "Scottie Scheffler fired a bogey-free 64 at Albany to win his third Hero World Challenge (-22) while Joaquin Niemann captured the 122nd Australian Open playoff in Melbourne."
-image: "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg"
+image: "https://images.unsplash.com/photo-1752661497402-5b3b6743d66a"
 readingTime: 5
 pubDate: 2026-12-11
 sport: "golf"

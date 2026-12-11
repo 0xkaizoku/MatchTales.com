@@ -3,7 +3,7 @@ title: "Spurs beat Coventry 3-1 and leave the bottom"
 subtitle: "Maddison, Marmoush and Davies scored. Tottenham have a first league win. City still lead on 21."
 category: "Desk"
 excerpt: "Tottenham won 3-1 at home on Monday. They are 16th on 6 points. Coventry are 17th on 6. There is no Premier League match on Tuesday."
-image: "https://images.pexels.com/photos/8007514/pexels-photo-8007514.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1527871369852-eb58cb2b54e2"
 readingTime: 5
 pubDate: 2026-10-20
 sport: soccer

@@ -3,7 +3,7 @@ title: "Rolex Paris Masters Final: Carlos Alcaraz battles past Ben Shelton 7-6(5
 subtitle: "Spaniard avenges US Open defeat, survives 14 aces from Shelton, and claims his 9th career ATP Masters 1000 trophy."
 category: "Desk"
 excerpt: "Carlos Alcaraz edged Ben Shelton 7-6(5), 7-5 in a thrilling Paris Masters final to win his first title at Bercy and his ninth Masters 1000 crown."
-image: "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1432039/pexels-photo-1432039.jpeg"
 readingTime: 5
 pubDate: 2026-11-10
 sport: tennis

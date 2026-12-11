@@ -3,7 +3,7 @@ title: "Sea Island showdown: The RSM Classic decides 2027 PGA Tour cards and Sig
 subtitle: "Practice rounds commence in Georgia for the FedExCup Fall finale as bubble players face career-defining stakes."
 category: "golf"
 excerpt: "The PGA Tour season reaches its dramatic conclusion at Sea Island Golf Club, where the final top-125 full tour cards and top-60 Signature Event exemptions are on the line."
-image: "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg"
+image: "https://images.pexels.com/photos/54123/pexels-photo-54123.jpeg"
 readingTime: 5
 pubDate: 2026-11-17
 sport: "golf"

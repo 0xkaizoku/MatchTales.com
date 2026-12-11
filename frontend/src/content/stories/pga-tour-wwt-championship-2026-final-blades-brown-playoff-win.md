@@ -3,7 +3,7 @@ title: "WWT Championship: 19-year-old Blades Brown edges Ben James in playoff fo
 subtitle: "Brown fires closing 64 and birdies second extra hole at El Cardonal to become the youngest PGA Tour winner in 95 years."
 category: "Desk"
 excerpt: "Blades Brown shot a final-round 64 and beat Ben James on the second playoff hole at Diamante to become the youngest PGA Tour winner in 95 years."
-image: "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1793249095200-b5ec8e8f0b3a"
 readingTime: 5
 pubDate: 2026-11-10
 sport: golf

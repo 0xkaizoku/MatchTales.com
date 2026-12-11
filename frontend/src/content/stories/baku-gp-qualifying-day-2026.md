@@ -3,7 +3,7 @@ title: "Baku Qualifying Day: Antonelli and Russell chase pole at Baku City Circu
 subtitle: "Rare Friday qualifying locks grid for Saturday's 51-lap Grand Prix. Mercedes leads constructors with 503 points."
 category: "Mini blog"
 excerpt: "Formula 1 stages qualifying on Friday at the Baku City Circuit. Championship leader Kimi Antonelli and Mercedes teammate George Russell battle Ferrari and McLaren for pole position."
-image: "https://images.pexels.com/photos/3608542/pexels-photo-3608542.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1773142181818-5842662aea51"
 readingTime: 4
 pubDate: 2026-09-25
 sport: f1

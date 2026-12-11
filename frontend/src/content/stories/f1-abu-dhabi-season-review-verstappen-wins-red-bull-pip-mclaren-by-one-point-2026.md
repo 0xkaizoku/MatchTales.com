@@ -3,7 +3,7 @@ title: "2026 F1 Season Archive: Verstappen wins Abu Dhabi finale as Red Bull bea
 subtitle: "Lando Norris 5-second track-limits penalty in P5 proves decisive at Yas Marina while George Russell clinches P3 overall behind Champion Kimi Antonelli."
 category: "f1"
 excerpt: "Max Verstappen crossed the line 1.672s clear of Oscar Piastri and newly crowned champion Kimi Antonelli on 6 December to close an unforgettable 23-round year."
-image: "https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg"
+image: "https://images.pexels.com/photos/35219022/pexels-photo-35219022.jpeg"
 readingTime: 5
 pubDate: 2026-12-11
 sport: "f1"

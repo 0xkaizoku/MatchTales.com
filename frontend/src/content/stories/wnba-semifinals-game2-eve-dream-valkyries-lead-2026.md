@@ -3,7 +3,7 @@ title: "WNBA Semifinals Game 2 eve: Dream and Valkyries protect home court"
 subtitle: "Atlanta and Golden State lead 1-0. Liberty and Aces seek road answers on Wednesday 7 October."
 category: "Desk"
 excerpt: "With Atlanta Dream leading New York 1-0 and Golden State Valkyries up 1-0 on Las Vegas, defending finalists face must-win Game 2 adjustments on Wednesday."
-image: "https://images.pexels.com/photos/2385479/pexels-photo-2385479.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4"
 readingTime: 5
 pubDate: 2026-10-06
 sport: basketball

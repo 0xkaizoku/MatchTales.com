@@ -3,7 +3,7 @@ title: "Singapore GP: Lando Norris storms to sensational pole position ahead of 
 subtitle: "McLaren star clocks 1:29.525 under the Marina Bay lights as Carlos Sainz crash disrupts Q3."
 category: "Desk"
 excerpt: "Lando Norris produced an extraordinary qualifying lap in Singapore to edge Max Verstappen by two tenths, setting up a heavyweight front-row start for Sunday's night race."
-image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1773142181818-5842662aea51"
 readingTime: 4
 pubDate: 2026-10-03
 sport: f1

@@ -3,7 +3,7 @@ title: "Davis Cup Dynasty: Musetti and Vavassori down Alcaraz in doubles as Ital
 subtitle: "Even without injured star Jannik Sinner, Italy rally past Spain 2-1 in Bologna to become the first nation since 1972 USA to claim four consecutive Davis Cups."
 category: "tennis"
 excerpt: "Lorenzo Musetti wins both his opening singles marathon (6-7, 6-2, 6-1) and deciding doubles beside Andrea Vavassori (6-2, 7-5) against Carlos Alcaraz and Marcel Granollers."
-image: "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg"
+image: "https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0"
 readingTime: 5
 pubDate: 2026-11-30
 sport: "tennis"

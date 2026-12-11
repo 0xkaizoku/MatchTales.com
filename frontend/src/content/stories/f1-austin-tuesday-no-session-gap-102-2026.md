@@ -3,7 +3,7 @@ title: "No session on Tuesday: Antonelli's lead is still 102"
 subtitle: "The United States Grand Prix weekend starts Friday. The race is Sunday at 15:00 local. No winner is posted."
 category: "Desk"
 excerpt: "Formula 1 does not run on 20 October. ESPN still has Kimi Antonelli on 340 points and George Russell on 238. Mercedes have 578."
-image: "https://images.pexels.com/photos/6325229/pexels-photo-6325229.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1789123472411-8dfd5c149bf0"
 readingTime: 4
 pubDate: 2026-10-20
 sport: f1

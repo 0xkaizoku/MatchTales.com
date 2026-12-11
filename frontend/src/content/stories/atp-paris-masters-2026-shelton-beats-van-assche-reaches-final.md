@@ -3,7 +3,7 @@ title: "Rolex Paris Masters SF: Ben Shelton beats Luca Van Assche 5-7, 6-3, 6-4 
 subtitle: "First American Bercy finalist since Jack Sock in 2017. Alcaraz vs Ruud is unpublished."
 category: "Desk"
 excerpt: "Ben Shelton rallied from a break down in the third set to beat Luca Van Assche 5-7, 6-3, 6-4 and reach the Rolex Paris Masters final."
-image: "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1405355/pexels-photo-1405355.jpeg"
 readingTime: 5
 pubDate: 2026-11-07
 sport: tennis

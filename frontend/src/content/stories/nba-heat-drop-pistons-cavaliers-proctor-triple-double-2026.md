@@ -4,7 +4,7 @@ subtitle: "Miami pulls away behind Giannis Antetokounmpo and Klay Thompson's 26 
 pubDate: 2026-11-15
 sport: "basketball"
 category: "basketball"
-image: "https://images.pexels.com/photos/248547/pexels-photo-248547.jpeg"
+image: "https://images.unsplash.com/photo-1521412644187-c49fa049e84d"
 excerpt: "NBA Saturday scores: Heat rout Pistons 137-117 despite Cunningham's 33. Depleted Cavaliers defeat Mavericks 127-117 behind Proctor's maiden triple-double."
 relatedSlug: "nba-heat-vs-pistons-nov14-2026"
 sources:

@@ -3,7 +3,7 @@ title: "Singapore Grand Prix: Max Verstappen takes Sprint pole ahead of George R
 subtitle: "Red Bull edges Mercedes by 0.120 seconds under the Marina Bay lights while Antonelli qualifies seventh."
 category: "Desk"
 excerpt: "Formula1.com confirms Verstappen's 1:31.156 pole time for Saturday's Sprint. Russell second, Leclerc third, Antonelli seventh."
-image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/12795/pexels-photo-12795.jpeg"
 readingTime: 4
 pubDate: 2026-10-09
 sport: f1

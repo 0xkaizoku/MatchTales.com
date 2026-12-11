@@ -3,7 +3,7 @@ title: "Bermuda Pro-Am wraps: Port Royal tees off Thursday"
 subtitle: "Adam Schenk defends his title in Southampton. Michael Brennan's 16-under win stands."
 category: "Desk"
 excerpt: "The official Pro-Am completed Wednesday in Bermuda. Round 1 opens Thursday for a field of 120 chasing 500 FedExCup points."
-image: "https://images.pexels.com/photos/114973/pexels-photo-114973.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1758069983119-54560843c96c"
 readingTime: 4
 pubDate: 2026-10-21
 sport: golf

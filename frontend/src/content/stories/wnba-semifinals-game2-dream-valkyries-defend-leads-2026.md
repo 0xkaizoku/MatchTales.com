@@ -3,7 +3,7 @@ title: "WNBA Semifinals Game 2: Dream and Valkyries Seek 2-0 Stranglehold Over G
 subtitle: "Atlanta and Golden State defend home court tonight. Liberty and Aces face vital road tests."
 category: "Desk"
 excerpt: "Following opening-game shocks, Atlanta Dream and Golden State Valkyries look to take commanding 2-0 leads in Wednesday night's Semifinals double-header."
-image: "https://images.pexels.com/photos/2385479/pexels-photo-2385479.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/flagged/photo-1765445139662-4690416e951c"
 readingTime: 5
 pubDate: 2026-10-07
 sport: basketball

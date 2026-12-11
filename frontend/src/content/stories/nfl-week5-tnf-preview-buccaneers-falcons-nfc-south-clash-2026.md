@@ -3,7 +3,7 @@ title: "Thursday Night Football: Buccaneers and Falcons clash for NFC South supr
 subtitle: "Baker Mayfield leads a scorching Tampa offense into Atlanta as Kirk Cousins aims to seize first place."
 category: "Desk"
 excerpt: "The NFC South takes center stage on Thursday night as Baker Mayfield's 3-1 Buccaneers visit Kirk Cousins and the 2-2 Falcons with first place in the division on the line."
-image: "https://images.unsplash.com/photo-1566577739112-5184e6ac4a4e?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/186076/pexels-photo-186076.jpeg"
 readingTime: 4
 pubDate: 2026-10-03
 sport: football

@@ -3,7 +3,7 @@ title: "Cowboys at Eagles on Monday Night Football: NFC East supremacy on the li
 subtitle: "Hurts and Prescott renew fierce divisional rivalry at Lincoln Financial Field as both teams pursue 2-1 start."
 category: "Mini blog"
 excerpt: "Monday Night Football closes Week 3 with a classic NFC East clash between the Philadelphia Eagles and Dallas Cowboys at Lincoln Financial Field."
-image: "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1600&h=900&q=80"
+image: "https://images.pexels.com/photos/1618269/pexels-photo-1618269.jpeg"
 readingTime: 4
 pubDate: 2026-09-28
 sport: football

@@ -3,7 +3,7 @@ title: "WNBA Finals Game 4: Dream look to seal historic title in Atlanta"
 subtitle: "Atlanta holds a 2-1 series lead with championship point at State Farm Arena. Golden State battle to force Game 5."
 category: "Desk"
 excerpt: "The Atlanta Dream can capture their first WNBA championship today in Game 4. Angel Reese enters on a historic double-double streak."
-image: "https://images.pexels.com/photos/976874/pexels-photo-976874.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1546519638-68e109498ffc"
 readingTime: 5
 pubDate: 2026-10-24
 sport: basketball

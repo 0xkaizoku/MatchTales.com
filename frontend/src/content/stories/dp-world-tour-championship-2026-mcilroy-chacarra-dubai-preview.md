@@ -3,7 +3,7 @@ title: "DP World Tour Championship: Rory McIlroy and leader Eugenio Chacarra pai
 subtitle: "Separating by 533.93 Race to Dubai points, the top two tee off together Thursday at 12:40 GST for $3 million and the Harry Vardon Trophy."
 category: "Preview"
 excerpt: "Eugenio Chacarra leads Rory McIlroy by 533.93 points entering Thursday's season finale at Jumeirah Golf Estates, where victory guarantees Chacarra the crown."
-image: "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1325659/pexels-photo-1325659.jpeg"
 readingTime: 4
 pubDate: 2026-11-11
 sport: golf

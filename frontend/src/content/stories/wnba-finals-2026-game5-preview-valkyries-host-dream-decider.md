@@ -3,7 +3,7 @@ title: "WNBA Finals Game 5 arrives in the Bay: Valkyries and Dream clash for the
 subtitle: "Series deadlocked 2-2 as Chase Center hosts winner-take-all showdown. Expansion Valkyries chase historic championship."
 category: "Desk"
 excerpt: "The 2026 WNBA Finals reach their decisive climax on Monday night in San Francisco as the Golden State Valkyries host the Atlanta Dream in Game 5."
-image: "https://images.pexels.com/photos/976874/pexels-photo-976874.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/358042/pexels-photo-358042.jpeg"
 readingTime: 5
 pubDate: 2026-10-26
 sport: basketball

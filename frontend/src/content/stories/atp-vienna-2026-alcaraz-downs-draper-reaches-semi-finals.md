@@ -3,7 +3,7 @@ title: "ATP Vienna quarter-finals: Carlos Alcaraz sweeps Jack Draper to surge in
 subtitle: "World No. 2 dominates baseline exchanges in 6-4, 6-4 masterclass; Alexander Zverev outlasts Andrey Rublev."
 category: "Desk"
 excerpt: "Carlos Alcaraz produced another masterclass in indoor tennis on Friday, defeating Jack Draper in straight sets to set up a semi-final clash with Alexander Zverev."
-image: "https://images.pexels.com/photos/209841/pexels-photo-209841.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1554068865-24cecd4e34b8"
 readingTime: 5
 pubDate: 2026-10-30
 sport: tennis

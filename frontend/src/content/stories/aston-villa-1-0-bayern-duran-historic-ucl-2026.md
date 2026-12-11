@@ -3,7 +3,7 @@ title: "Aston Villa 1-0 Bayern Munich: Duran wonder strike repeats 1982 glory on
 subtitle: "Colombian super-sub catches Manuel Neuer off his line with 79th-minute lob as Villa Park erupts"
 category: "Desk"
 excerpt: "Forty-two years after their Rotterdam triumph, Aston Villa stunned Bayern Munich 1-0 as Jhon Duran lofted a sensational 30-yard winner over Manuel Neuer."
-image: "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/1884574/pexels-photo-1884574.jpeg"
 readingTime: 4
 pubDate: 2026-10-02
 sport: soccer

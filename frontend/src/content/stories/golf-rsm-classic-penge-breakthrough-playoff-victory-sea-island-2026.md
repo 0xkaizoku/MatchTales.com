@@ -3,7 +3,7 @@ title: "Marco Penge breaks through in four-way Sea Island playoff to lift The RS
 subtitle: "Englishman claims his maiden PGA Tour title in a Monday sudden-death finale after ending regulation deadlocked at 16-under 266."
 category: "golf"
 excerpt: "Marco Penge birdies the first playoff hole on the Seaside Course to edge Haotong Li, Michael Thorbjornsen, and Max Greyserman for his first PGA Tour victory."
-image: "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg"
+image: "https://images.pexels.com/photos/114972/pexels-photo-114972.jpeg"
 readingTime: 5
 pubDate: 2026-11-26
 sport: "golf"

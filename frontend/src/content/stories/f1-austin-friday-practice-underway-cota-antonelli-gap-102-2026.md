@@ -3,7 +3,7 @@ title: "Austin practice underway: Antonelli leads field onto COTA track"
 subtitle: "Free Practice begins in Texas. Kimi Antonelli defends a 102-point championship lead over George Russell."
 category: "Desk"
 excerpt: "Formula 1 cars took to the track at Circuit of the Americas on Friday for practice. Championship leader Kimi Antonelli has his first shot at the world title."
-image: "https://images.pexels.com/photos/6325229/pexels-photo-6325229.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1789123472411-8dfd5c149bf0"
 readingTime: 4
 pubDate: 2026-10-23
 sport: f1

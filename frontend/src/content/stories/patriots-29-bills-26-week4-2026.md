@@ -3,7 +3,7 @@ title: "Patriots 29, Bills 26: the unbeaten start is gone"
 subtitle: "NFL Week 4, Sunday 4 October. London is also final. The late window, Sunday night and Monday night are not."
 category: "Desk"
 excerpt: "New England beat Buffalo 29-26. Drake Maye threw for 269 yards and 3 touchdowns. Colts 30, Commanders 13 in London is also final. Late-window scores are not printed."
-image: "https://images.pexels.com/photos/1884578/pexels-photo-1884578.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1618201/pexels-photo-1618201.jpeg"
 readingTime: 5
 pubDate: 2026-10-05
 sport: football

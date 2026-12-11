@@ -12,7 +12,7 @@ title: "NBA Cup Championship Tonight: Wembanyama Spurs face Tatum Celtics at Hin
 subtitle: "League-leading San Antonio (20-5) meet Boston (16-8) at 8:00 PM ET on Prime Video with more than $604,000 per winning player on the line."
 category: "basketball"
 excerpt: "Victor Wembanyama erupted for 35 points and 14 rebounds against Memphis while Jayson Tatum hit 33 with seven threes past Atlanta to book tonight showdown in Indianapolis."
-image: "https://images.pexels.com/photos/1752757/pexels-photo-1752757.jpeg"
+image: "https://images.unsplash.com/photo-1752166673058-e996dd86c74c"
 readingTime: 5
 pubDate: 2026-12-11
 sport: "basketball"
@@ -39,7 +39,7 @@ title: "NFL Week 14: Vikings nip Patriots 10-9 on TNF before Sunday sends 10-2 B
 subtitle: "Jordan Mason 3-yard TD run and Jacob Thomas final-minute pick push Minnesota to 10-3 after a Week 13 stretch topped by Chiefs 17-10, 49ers 11-1, and Seahawks 36-10."
 category: "football"
 excerpt: "Thursday Night Football opened Week 14 in Foxborough with a snowy defensive grind ahead of Sunday 8:20 PM ET showdown at Lambeau Field."
-image: "https://images.pexels.com/photos/209954/pexels-photo-209954.jpeg"
+image: "https://images.unsplash.com/photo-1537882111161-c3379a777c8b"
 readingTime: 5
 pubDate: 2026-12-11
 sport: "football"
@@ -66,7 +66,7 @@ title: "UCL MD6 & PL MW15: Real Madrid strike Arsenal 4-2 as Barca beat City 2-1
 subtitle: "Kylian Mbappe brace keeps Madrid perfect on 18 points while Slavia Prague stun Bayern 5-3 and Chelsea storm into Man City after trumping Liverpool 3-0."
 category: "soccer"
 excerpt: "Top-eight Champions League contenders suffered seismic December turbulence right before Manchester City (27 pts) host Chelsea (22) and Liverpool (25) face Leeds on Saturday."
-image: "https://images.pexels.com/photos/1171084/pexels-photo-1171084.jpeg"
+image: "https://images.unsplash.com/photo-1570498839593-e565b39455fc"
 readingTime: 5
 pubDate: 2026-12-11
 sport: "soccer"
@@ -93,7 +93,7 @@ title: "Next Gen ATP Finals Day 3: Kumstat (3-0, 0 sets lost) and Landaluce (3-0
 subtitle: "Czech sixth seed Jan Kumstat dropped only eight games across three Blue Group matches while top seed Martin Landaluce swept Red Group by beating Federico Cina 4-1, 4-2, 4-2."
 category: "tennis"
 excerpt: "Rei Sakamoto joins Kumstat out of Blue Group at 2-1 while Darwin Blanch defeated Joel Schwaerzler at 2-1 on Friday to set Saturday semifinals: Landaluce vs Sakamoto and Kumstat vs Blanch."
-image: "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg"
+image: "https://images.unsplash.com/photo-1751275061697-0f3aede33696"
 readingTime: 5
 pubDate: 2026-12-11
 sport: "tennis"
@@ -120,7 +120,7 @@ title: "Grant Thornton Invitational Round 1 Today: 16 mixed duos tee off after S
 subtitle: "Nelly Korda teams with Albany breakout Michael Brennan against defending champs Andrew Novak and Lauren Coughlin across a $4.1M Tiburon weekend."
 category: "golf"
 excerpt: "Scottie Scheffler fired a bogey-free 64 at Albany to win his third Hero World Challenge (-22) while Joaquin Niemann captured the 122nd Australian Open playoff in Melbourne."
-image: "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg"
+image: "https://images.unsplash.com/photo-1752661497402-5b3b6743d66a"
 readingTime: 5
 pubDate: 2026-12-11
 sport: "golf"
@@ -147,7 +147,7 @@ title: "2026 F1 Season Archive: Verstappen wins Abu Dhabi finale as Red Bull bea
 subtitle: "Lando Norris 5-second track-limits penalty in P5 proves decisive at Yas Marina while George Russell clinches P3 overall behind Champion Kimi Antonelli."
 category: "f1"
 excerpt: "Max Verstappen crossed the line 1.672s clear of Oscar Piastri and newly crowned champion Kimi Antonelli on 6 December to close an unforgettable 23-round year."
-image: "https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg"
+image: "https://images.pexels.com/photos/35219022/pexels-photo-35219022.jpeg"
 readingTime: 5
 pubDate: 2026-12-11
 sport: "f1"

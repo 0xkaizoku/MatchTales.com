@@ -3,7 +3,7 @@ title: "Shanghai's first round is not finished. Ten Wednesday scores are."
 subtitle: "Djokovic beat de Minaur in Beijing. Alcaraz beat Lehecka in Tokyo. The Shanghai seeds are still on a bye."
 category: "Desk"
 excerpt: "TennisDB lists Wednesday's Rolex Shanghai Masters first-round scores. Zverev, Alcaraz and Djokovic have not played a match there."
-image: "https://images.pexels.com/photos/209905/pexels-photo-209905.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1780663694325-185fb7bd5df4"
 readingTime: 5
 pubDate: 2026-10-08
 sport: tennis

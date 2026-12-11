@@ -3,7 +3,7 @@ title: "UCL MD6 & PL MW15: Real Madrid strike Arsenal 4-2 as Barca beat City 2-1
 subtitle: "Kylian Mbappe brace keeps Madrid perfect on 18 points while Slavia Prague stun Bayern 5-3 and Chelsea storm into Man City after trumping Liverpool 3-0."
 category: "soccer"
 excerpt: "Top-eight Champions League contenders suffered seismic December turbulence right before Manchester City (27 pts) host Chelsea (22) and Liverpool (25) face Leeds on Saturday."
-image: "https://images.pexels.com/photos/1171084/pexels-photo-1171084.jpeg"
+image: "https://images.unsplash.com/photo-1570498839593-e565b39455fc"
 readingTime: 5
 pubDate: 2026-12-11
 sport: "soccer"

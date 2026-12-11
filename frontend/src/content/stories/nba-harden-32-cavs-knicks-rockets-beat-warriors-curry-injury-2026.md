@@ -3,7 +3,7 @@ title: "NBA: Harden scores 32 at MSG as Cavs beat Knicks; Rockets down Warriors 
 subtitle: "Sengun, Smith Jr. and Sheppard lift Houston 115-108 after Stephen Curry exits Q1, while Boston rallies from 22 down to edge Toronto 98-93."
 category: "Match Report"
 excerpt: "Cleveland tops New York 115-107 behind James Harden's 32 points while Golden State loses Stephen Curry in the first quarter of a 115-108 loss at Houston."
-image: "https://images.pexels.com/photos/248547/pexels-photo-248547.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1518063319789-7217e6706b04"
 readingTime: 4
 pubDate: 2026-11-12
 sport: basketball

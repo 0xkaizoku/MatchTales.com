@@ -3,7 +3,7 @@ title: "Austin paddock opens: Antonelli holds 102-point lead"
 subtitle: "Two days remain until Friday practice at COTA. Race is Sunday 25 October at 15:00 local."
 category: "Desk"
 excerpt: "Formula 1 teams complete track walks in Austin. Kimi Antonelli leads George Russell 340 to 238. Mercedes lead Ferrari by 134."
-image: "https://images.pexels.com/photos/6325229/pexels-photo-6325229.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1773142181818-5842662aea51"
 readingTime: 4
 pubDate: 2026-10-21
 sport: f1

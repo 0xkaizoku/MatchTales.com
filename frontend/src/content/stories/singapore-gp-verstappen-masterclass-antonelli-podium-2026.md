@@ -3,7 +3,7 @@ title: "Singapore GP: Verstappen wins from pole as Antonelli's lead grows to 102
 subtitle: "Official classification: Leclerc second by 7.335 seconds, Antonelli third by 24.573. Russell ninth from 19th."
 category: "Desk"
 excerpt: "Formula1.com lists Max Verstappen first in the 62-lap Singapore Grand Prix. Kimi Antonelli has 340 points, 102 ahead of George Russell."
-image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1773142181818-5842662aea51"
 readingTime: 5
 pubDate: 2026-10-12
 sport: f1

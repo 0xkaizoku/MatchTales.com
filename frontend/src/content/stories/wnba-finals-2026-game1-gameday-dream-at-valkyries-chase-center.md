@@ -3,7 +3,7 @@ title: "WNBA Finals Game 1 Gameday: Valkyries host Dream at Chase Center"
 subtitle: "The best-of-seven championship series opens today at 3:30 p.m. ET on NBC and Peacock. Both teams arrive after 3-0 semifinal sweeps."
 category: "Desk"
 excerpt: "Game 1 of the 2026 WNBA Finals tips off today in San Francisco. Golden State and Atlanta seek their first title in franchise history."
-image: "https://images.pexels.com/photos/260352/pexels-photo-260352.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1504450758481-7338eba7524a"
 readingTime: 5
 pubDate: 2026-10-17
 sport: basketball

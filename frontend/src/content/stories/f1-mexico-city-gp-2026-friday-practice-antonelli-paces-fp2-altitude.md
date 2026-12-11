@@ -3,7 +3,7 @@ title: "Mexico City GP Friday practice: Kimi Antonelli sets blistering FP2 pace 
 subtitle: "Championship leader clocks 1:17.342 at 2,285 meters in Mexico City; needs only ninth place on Sunday for maiden world title."
 category: "Desk"
 excerpt: "Kimi Antonelli underlined his championship credentials on Friday at Autodromo Hermanos Rodriguez, topping second practice ahead of Charles Leclerc and Max Verstappen."
-image: "https://images.pexels.com/photos/2365457/pexels-photo-2365457.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1789123472411-8dfd5c149bf0"
 readingTime: 5
 pubDate: 2026-10-30
 sport: f1

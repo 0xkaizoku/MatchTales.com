@@ -3,7 +3,7 @@ title: "Celli and Elvira 13 under after 54 holes. Sunday has no champion."
 subtitle: "AP: both 203. Gerard shot 75. McIlroy eagled 18. Round 4 is today. Do not invent a winner."
 category: "Mini blog"
 excerpt: "Filippo Celli and Manuel Elvira share the BMW PGA lead at 13 under after three rounds. AP prints 203. Gerard, the 36-hole leader, is 207. Round 4 is 20 September."
-image: "https://images.pexels.com/photos/274422/pexels-photo-274422.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1325653/pexels-photo-1325653.jpeg"
 readingTime: 4
 pubDate: 2026-09-20
 sport: golf

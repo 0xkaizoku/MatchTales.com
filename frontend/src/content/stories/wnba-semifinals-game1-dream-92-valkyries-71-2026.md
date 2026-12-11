@@ -3,7 +3,7 @@ title: "Dream 92, Liberty 82. Valkyries 71, Aces 60. Both series 1-0."
 subtitle: "WNBA semifinals, Game 1, Sunday 4 October. Game 2 is not final."
 category: "Desk"
 excerpt: "Atlanta beat New York 92-82 and lead 1-0. Golden State beat Las Vegas 71-60 and lead 1-0. Jordin Canada scored 25. Gabby Williams scored 25."
-image: "https://images.pexels.com/photos/2385479/pexels-photo-2385479.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1570587031956-6b6d5694ea11"
 readingTime: 5
 pubDate: 2026-10-05
 sport: basketball

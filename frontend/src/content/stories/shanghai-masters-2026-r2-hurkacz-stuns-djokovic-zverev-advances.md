@@ -3,7 +3,7 @@ title: "Shanghai Masters Round 2: Hubert Hurkacz shocks Novak Djokovic in straig
 subtitle: "Polish star snaps eight-match losing streak with 6-4, 6-3 victory as Zverev and Shelton reach round of 32."
 category: "Desk"
 excerpt: "Rolex Shanghai Masters official draw confirms Hurkacz's first career win over Djokovic. Zverev beats Wu 6-4, 7-6 while Shelton advances."
-image: "https://images.pexels.com/photos/209905/pexels-photo-209905.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1520641147456-f78b3e1d83b6"
 readingTime: 5
 pubDate: 2026-10-09
 sport: tennis

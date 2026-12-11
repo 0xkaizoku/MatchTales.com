@@ -3,7 +3,7 @@ title: McIlroy reflects on historic 8th Race to Dubai title as PGA Tour heads to
 subtitle: Rory McIlroy ties Colin Montgomerie's all-time European record following Tyrrell Hatton's Dubai victory, while PGA Tour players head to Sea Island for FedExCup Fall finale.
 category: golf
 excerpt: Rory McIlroy savors his eighth European Tour Order of Merit after edging Eugenio Chacarra by 125 points in Dubai, as attention shifts to Sea Island's RSM Classic.
-image: https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg
+image: "https://images.unsplash.com/photo-1535131749006-b7f58c99034b"
 readingTime: 5
 pubDate: 2026-11-16
 sport: golf

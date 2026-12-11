@@ -3,7 +3,7 @@ title: "Dream beat the Valkyries 79-65 and tie the Finals"
 subtitle: "Angel Reese had 30 points and 16 rebounds. Game 3 is Wednesday in Atlanta, with no score posted."
 category: "Desk"
 excerpt: "Atlanta won Game 2 at Chase Center. The series is 1-1. Golden State scored 9 points in the third quarter. Wednesday's tip is 8:00 p.m. ET at State Farm Arena."
-image: "https://images.pexels.com/photos/1462638/pexels-photo-1462638.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/flagged/photo-1765445139662-4690416e951c"
 readingTime: 5
 pubDate: 2026-10-20
 sport: basketball

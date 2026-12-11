@@ -3,7 +3,7 @@ title: "F1 Americas Countdown: Liam Lawson begins intense RB audition as Red Bul
 subtitle: "Red Bull manufactures aggressive floor revisions at Milton Keynes while Lawson prepares for six-race shootout starting at COTA."
 category: "Desk"
 excerpt: "With McLaren commanding a 41-point Constructors lead, Red Bull readies critical technical upgrades for Austin while Liam Lawson steps into Daniel Ricciardo's RB seat for a high-stakes audition."
-image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/12801/pexels-photo-12801.jpeg"
 readingTime: 4
 pubDate: 2026-10-03
 sport: f1

@@ -3,7 +3,7 @@ title: Shelton outlasts Fils in Turin night thriller as Alcaraz and Tiafoe launc
 subtitle: Ben Shelton fires 16 aces to edge Arthur Fils 6-2, 3-6, 6-3 in McEnroe Group opener; Carlos Alcaraz opens his campaign against Frances Tiafoe on Monday.
 category: tennis
 excerpt: Day 1 in Turin wraps up with Ben Shelton's three-set victory over Arthur Fils following Alexander Zverev's opening sweep, setting the stage for Carlos Alcaraz on Monday.
-image: https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg
+image: "https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0"
 readingTime: 5
 pubDate: 2026-11-16
 sport: tennis

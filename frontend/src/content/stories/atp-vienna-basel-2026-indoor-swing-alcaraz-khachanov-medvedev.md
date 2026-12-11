@@ -3,7 +3,7 @@ title: "ATP 500 indoor swing opens in Vienna and Basel: Alcaraz faces tricky Kha
 subtitle: "Fresh off Almaty title defense, Medvedev arrives in Austria. Zverev and Alcaraz headline deep Erste Bank Open draw."
 category: "Desk"
 excerpt: "The European indoor swing shifts into top gear on Monday as the ATP 500 events in Vienna and Basel begin, highlighted by Carlos Alcaraz opening against Karen Khachanov."
-image: "https://images.pexels.com/photos/209841/pexels-photo-209841.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1405355/pexels-photo-1405355.jpeg"
 readingTime: 5
 pubDate: 2026-10-26
 sport: tennis

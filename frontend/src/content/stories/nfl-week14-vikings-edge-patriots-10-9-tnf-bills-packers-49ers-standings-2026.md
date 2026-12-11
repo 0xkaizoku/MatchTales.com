@@ -3,7 +3,7 @@ title: "NFL Week 14: Vikings nip Patriots 10-9 on TNF before Sunday sends 10-2 B
 subtitle: "Jordan Mason 3-yard TD run and Jacob Thomas final-minute pick push Minnesota to 10-3 after a Week 13 stretch topped by Chiefs 17-10, 49ers 11-1, and Seahawks 36-10."
 category: "football"
 excerpt: "Thursday Night Football opened Week 14 in Foxborough with a snowy defensive grind ahead of Sunday 8:20 PM ET showdown at Lambeau Field."
-image: "https://images.pexels.com/photos/209954/pexels-photo-209954.jpeg"
+image: "https://images.unsplash.com/photo-1537882111161-c3379a777c8b"
 readingTime: 5
 pubDate: 2026-12-11
 sport: "football"

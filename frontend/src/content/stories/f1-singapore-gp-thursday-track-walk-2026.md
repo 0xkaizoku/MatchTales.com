@@ -3,7 +3,7 @@ title: "Singapore GP: Marina Bay floodlights shine as Antonelli and rivals compl
 subtitle: "Drivers inspect the demanding 19-corner street circuit ahead of Friday practice with high-downforce aero packages on display."
 category: "Desk"
 excerpt: "Kimi Antonelli leads Mercedes into Thursday media sessions and track walks at Marina Bay as teams prepare for Friday free practice in Singapore."
-image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1750019485484-4c5481f6021b"
 readingTime: 4
 pubDate: 2026-10-01
 sport: f1

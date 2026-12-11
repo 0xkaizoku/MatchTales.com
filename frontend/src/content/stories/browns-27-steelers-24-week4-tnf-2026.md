@@ -3,7 +3,7 @@ title: "Browns 27, Steelers 24: the only Week 4 final on this desk"
 subtitle: "ESPN and CBS print Friday night. Sunday 4 October, including London, is still unscored here."
 category: "Desk"
 excerpt: "Cleveland beat Pittsburgh 27-24. The Browns are 3-1 and the Steelers are 2-2. No Sunday score is a final on this page."
-image: "https://images.pexels.com/photos/1884574/pexels-photo-1884574.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1618201/pexels-photo-1618201.jpeg"
 readingTime: 5
 pubDate: 2026-10-04
 sport: football

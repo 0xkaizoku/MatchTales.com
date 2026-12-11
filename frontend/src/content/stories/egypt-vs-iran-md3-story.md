@@ -3,7 +3,7 @@ title: "Egypt vs Iran 1-1 Match Report"
 subtitle: "A thrilling match in Dallas concludes with Egypt and Iran leaving everything on the pitch. Read the full post-match analysis."
 category: "Match Report"
 excerpt: "A crucial group stage result in Group G that leaves standing tables dramatically altered."
-image: "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/2291006/pexels-photo-2291006.jpeg"
 readingTime: 4
 pubDate: 2026-06-24
 ---

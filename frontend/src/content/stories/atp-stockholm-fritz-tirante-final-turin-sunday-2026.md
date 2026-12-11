@@ -3,7 +3,7 @@ title: "Fritz reaches Stockholm final after Musetti; Tirante debuts in an ATP fi
 subtitle: "A Rune walkover and a 6-4, 6-2 semifinal put Taylor Fritz across from Thiago Agustin Tirante. Turin group play starts Sunday with Zverev vs Jodar."
 category: "Desk"
 excerpt: "Stockholm final today: Fritz vs Tirante. Friday: Fritz d Musetti 6-4, 6-2; Tirante d Tabilo 7-5, 7-6 (1). Turin opens Sunday. No final score and no Turin score."
-image: "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0"
 readingTime: 4
 pubDate: 2026-11-14
 sport: tennis

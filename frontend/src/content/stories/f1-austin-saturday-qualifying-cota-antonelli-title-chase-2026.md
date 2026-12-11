@@ -3,7 +3,7 @@ title: "Austin qualifying showdown: Leclerc paces practice as Antonelli chases p
 subtitle: "Ferrari topped Friday sessions at COTA with Antonelli just 0.042 seconds back. Saturday qualifying sets the grid."
 category: "Desk"
 excerpt: "Saturday qualifying at Circuit of the Americas arrives with Antonelli holding a 102-point lead. Leclerc paced practice for Ferrari."
-image: "https://images.pexels.com/photos/2365457/pexels-photo-2365457.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/12801/pexels-photo-12801.jpeg"
 readingTime: 4
 pubDate: 2026-10-24
 sport: f1

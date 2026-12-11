@@ -3,7 +3,7 @@ title: "Abu Dhabi FP1 Friday: Red Bull hold 456-456 countback edge over McLaren 
 subtitle: "Practice one starts Friday 13:30 local (09:30 GMT) over a standard no-sprint weekend; Kimi Antonelli already leads as 2026 Champion on 427."
 category: "f1"
 excerpt: "McLaren must outscore Red Bull outright during the 4-6 December Abu Dhabi finale while eight points divide Russell, Hamilton, and Norris for third."
-image: "https://images.pexels.com/photos/12801/pexels-photo-12801.jpeg"
+image: "https://images.unsplash.com/photo-1770471956155-0964f9f20c35"
 readingTime: 5
 pubDate: 2026-12-01
 sport: "f1"

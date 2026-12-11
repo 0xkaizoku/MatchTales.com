@@ -3,7 +3,7 @@ title: "Vienna indoor drama: Alcaraz downs Khachanov in straight sets as Zverev 
 subtitle: "World No. 2 Carlos Alcaraz battles into Round of 16; top seed Zverev saves match points in three-hour marathon against Landaluce."
 category: "Desk"
 excerpt: "Carlos Alcaraz and Alexander Zverev advanced through thrilling first-round tests at the Erste Bank Open in Vienna on Tuesday."
-image: "https://images.pexels.com/photos/209841/pexels-photo-209841.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1432039/pexels-photo-1432039.jpeg"
 readingTime: 5
 pubDate: 2026-10-28
 sport: tennis

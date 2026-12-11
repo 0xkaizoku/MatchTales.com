@@ -3,7 +3,7 @@ title: "NBA: Stephen Curry passes DeRozan for 16th all-time as Warriors crush Pe
 subtitle: "Golden State wins eighth straight game behind Curry's 25 points, Podziemski's 25, and Lendeborg's 23 off the bench."
 category: "Desk"
 excerpt: "Stephen Curry scored 25 points in 21 minutes to pass DeMar DeRozan on the NBA all-time scoring list as Golden State blasted New Orleans 138-87."
-image: "https://images.pexels.com/photos/248547/pexels-photo-248547.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1080882/pexels-photo-1080882.jpeg"
 readingTime: 5
 pubDate: 2026-11-10
 sport: basketball

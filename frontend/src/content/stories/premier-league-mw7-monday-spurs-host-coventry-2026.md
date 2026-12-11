@@ -3,7 +3,7 @@ title: "Premier League Monday: Tottenham host Coventry off the bottom"
 subtitle: "Kickoff is 20:00 UK at Tottenham Hotspur Stadium. No score is posted. City lead on 21 points. Arsenal have 18 after a 1-0 win at Forest."
 category: "Desk"
 excerpt: "Tottenham, 20th on 3 points, meet Frank Lampard's Coventry, 16th on 6. Sunday's verified finals include Arsenal 1-0 at Forest and Brighton 5-0 against Palace."
-image: "https://images.pexels.com/photos/8007513/pexels-photo-8007513.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/274422/pexels-photo-274422.jpeg"
 readingTime: 5
 pubDate: 2026-10-19
 sport: soccer

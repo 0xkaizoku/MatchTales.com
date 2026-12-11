@@ -3,7 +3,7 @@ title: "Djokovic reaches Beijing final after Medvedev default. Alcaraz into Toky
 subtitle: "ATP 500 semifinals, Monday 5 October. Tuesday finals: Djokovic vs De Minaur, Alcaraz vs Lehecka."
 category: "Desk"
 excerpt: "Novak Djokovic was up 7-5, 5-3 when Daniil Medvedev was disqualified for hitting a spectator. Carlos Alcaraz beat Jaume Munar 5-7, 6-3, 6-1 in Tokyo."
-image: "https://images.pexels.com/photos/209905/pexels-photo-209905.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff"
 readingTime: 5
 pubDate: 2026-10-06
 sport: tennis

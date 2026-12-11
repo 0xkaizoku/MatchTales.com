@@ -3,7 +3,7 @@ title: "One week to Austin: Mercedes eye Constructors crown at Circuit of the Am
 subtitle: "Andrea Kimi Antonelli holds a 102-point lead over George Russell. The United States GP sprint weekend begins Friday 23 October."
 category: "Desk"
 excerpt: "Formula 1 teams finalize preparations for the United States Grand Prix at COTA. Mercedes lead Ferrari by 134 points with the constructors title in sight."
-image: "https://images.pexels.com/photos/210182/pexels-photo-210182.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1773142181818-5842662aea51"
 readingTime: 4
 pubDate: 2026-10-17
 sport: f1

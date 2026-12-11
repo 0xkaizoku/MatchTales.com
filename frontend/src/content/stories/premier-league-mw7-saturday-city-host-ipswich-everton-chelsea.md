@@ -3,7 +3,7 @@ title: "Premier League Matchweek 7: Manchester City host Ipswich as Everton meet
 subtitle: "City target seven wins from seven at the Etihad. Five fixtures open the weekend slate across England."
 category: "Desk"
 excerpt: "The Premier League returns today with five matches. Manchester City lead Arsenal by three points at the summit, while Everton and Chelsea kick off the action at 12:30 BST."
-image: "https://images.pexels.com/photos/60778/pexels-photo-60778.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1543195113-69fa486a957b"
 readingTime: 5
 pubDate: 2026-10-17
 sport: soccer

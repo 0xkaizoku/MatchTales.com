@@ -3,7 +3,7 @@ title: "Basilashvili stuns Tsitsipas in Almaty: Medvedev advances to final"
 subtitle: "Nikoloz Basilashvili claimed a three-set semifinal upset. Daniil Medvedev moves into Sunday final after Bublik retires."
 category: "Desk"
 excerpt: "Qualifier Basilashvili shocked Stefanos Tsitsipas 6-4, 6-7, 6-3 to reach the Almaty final. Top seed Medvedev advanced when Bublik retired."
-image: "https://images.pexels.com/photos/209841/pexels-photo-209841.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/226587/pexels-photo-226587.jpeg"
 readingTime: 5
 pubDate: 2026-10-24
 sport: tennis

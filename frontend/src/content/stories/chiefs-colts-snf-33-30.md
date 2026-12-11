@@ -3,7 +3,7 @@ title: "Chiefs 33-30 Colts: Butker nails 40-yard winner in overtime thriller"
 subtitle: "CBS and Sky: 30-30 in regulation, Harrison Butker from 40 yards in extra time. Kansas City 2-0."
 category: "Mini blog"
 excerpt: "Kansas City edged Indianapolis 33-30 in overtime on Sunday Night Football. Harrison Butker kicked a 40-yard winner after a 30-30 tie in regulation. Sky Sports and CBS confirm the final."
-image: "https://images.pexels.com/photos/257013/pexels-photo-257013.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg"
 readingTime: 4
 pubDate: 2026-09-22
 sport: football

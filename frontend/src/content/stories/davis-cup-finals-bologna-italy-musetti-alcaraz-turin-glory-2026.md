@@ -3,7 +3,7 @@ title: "Davis Cup Bologna: Italy 2-1 Korea and Great Britain 2-1 Germany reach t
 subtitle: "Berrettini and Vavassori close Italy title defense; Patten and Skupski send Great Britain to a first semifinal since 2019."
 category: "tennis"
 excerpt: "Italy beat South Korea 2-1 on Wednesday and Great Britain beat Germany 2-1 on Thursday in Bologna. Austria vs Spain at 17:00 CET is unpublished."
-image: "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg"
+image: "https://images.unsplash.com/photo-1520641147456-f78b3e1d83b6"
 readingTime: 5
 pubDate: 2026-11-26
 sport: "tennis"

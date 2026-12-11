@@ -3,7 +3,7 @@ title: "49ers 24-20 Rams: Goal-line stand seals Thursday Night Football thriller
 subtitle: "Brock Purdy fires two touchdown passes before defense halts Matthew Stafford inside the 10-yard line"
 category: "Desk"
 excerpt: "San Francisco claimed sole possession of first place in the NFC West as Christian McCaffrey scored the winning touchdown and the defense preserved a 24-20 win over the Rams."
-image: "https://images.unsplash.com/photo-1566577739112-5184e6ac4a4e?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/1618203/pexels-photo-1618203.jpeg"
 readingTime: 4
 pubDate: 2026-10-02
 sport: football

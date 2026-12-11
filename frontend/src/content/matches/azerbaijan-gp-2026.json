@@ -17,7 +17,11 @@
     }
   ],
   "headToHead": "",
-  "tags": ["f1", "baku", "azerbaijan"],
+  "tags": [
+    "f1",
+    "baku",
+    "azerbaijan"
+  ],
   "homeCode": null,
   "awayCode": null,
   "homeFlag": "",
@@ -25,7 +29,7 @@
   "matchday": 0,
   "marquee": true,
   "liveMinute": null,
-  "image": "https://images.pexels.com/photos/3608542/pexels-photo-3608542.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop",
+  "image": "https://images.unsplash.com/photo-1752884991193-f40e0018e483",
   "decidedBy": null,
   "homePen": null,
   "awayPen": null,

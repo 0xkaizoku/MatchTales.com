@@ -3,7 +3,7 @@ title: "NBA Thanksgiving pause: Tatum erupts for 41 in Celtics win and Cooper Fl
 subtitle: "Jayson Tatum and Paul George drop 69 combined points in Washington while Dallas rout Denver 120-101 ahead of Thursday holiday rest."
 category: "basketball"
 excerpt: "Boston overwhelm Washington 131-116 behind Tatum 41 and George 28 while Cooper Flagg records 24 points and 12 assists in Dallas 120-101 rout of Denver before the Thanksgiving break."
-image: "https://images.pexels.com/photos/248547/pexels-photo-248547.jpeg"
+image: "https://images.pexels.com/photos/1752757/pexels-photo-1752757.jpeg"
 readingTime: 5
 pubDate: 2026-11-26
 sport: "basketball"

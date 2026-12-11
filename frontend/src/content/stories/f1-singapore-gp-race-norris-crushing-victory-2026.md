@@ -3,7 +3,7 @@ title: "Singapore GP: Lando Norris delivers crushing 20-second victory over Vers
 subtitle: "McLaren star leads all 62 laps under the floodlights to secure his third win of the campaign."
 category: "Desk"
 excerpt: "Lando Norris converted pole position into a commanding Singapore Grand Prix victory, beating Max Verstappen by 20.945 seconds as McLaren strengthened their Constructors lead."
-image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1789123472411-8dfd5c149bf0"
 readingTime: 4
 pubDate: 2026-10-04
 sport: f1

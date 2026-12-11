@@ -3,7 +3,7 @@ title: "RSM Classic Moving Day live: Three share 9-under lead at Sea Island as c
 subtitle: "Michael Thorbjornsen, Marco Penge, and Rasmus Neergaard-Petersen set the pace while players on the top-125 card bubble battle through the weekend."
 category: "golf"
 excerpt: "Round 3 Moving Day is underway at Sea Island Seaside Course, with three co-leaders at 9 under (131) and bubble hopefuls fighting for their PGA Tour status."
-image: "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg"
+image: "https://images.pexels.com/photos/914682/pexels-photo-914682.jpeg"
 readingTime: 5
 pubDate: 2026-11-21
 sport: "golf"

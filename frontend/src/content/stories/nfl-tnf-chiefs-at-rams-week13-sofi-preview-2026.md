@@ -3,7 +3,7 @@ title: "Thursday Night Football: 8-3 Chiefs visit 7-4 Rams at SoFi after Panther
 subtitle: "Chuba Hubbard ran for 198 yards and three TDs to put 6-5 Carolina three games clear in the NFC South before Week 13 shifts west."
 category: "football"
 excerpt: "Kansas City (8-3) face Los Angeles (7-4) Thursday 8:15 PM ET on Prime Video following Carolina 38-20 MNF blowout over Tampa Bay."
-image: "https://images.pexels.com/photos/1884574/pexels-photo-1884574.jpeg"
+image: "https://images.unsplash.com/photo-1508354486999-d33bd3cecc4c"
 readingTime: 5
 pubDate: 2026-12-01
 sport: "football"

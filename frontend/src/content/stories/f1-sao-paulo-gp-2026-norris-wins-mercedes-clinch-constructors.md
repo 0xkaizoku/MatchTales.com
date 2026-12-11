@@ -3,7 +3,7 @@ title: "Sao Paulo GP: Lando Norris wins wet Interlagos race as Mercedes clinches
 subtitle: "Norris commands shifting rain from pole; Max Verstappen charges from 21st to second; Mercedes seals crown on 652 points."
 category: "Desk"
 excerpt: "Lando Norris handled wet-dry conditions to win the Sao Paulo GP by 14.6s from Max Verstappen, while Mercedes sealed the 2026 Constructors Championship."
-image: "https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1750019485484-4c5481f6021b"
 readingTime: 5
 pubDate: 2026-11-10
 sport: f1

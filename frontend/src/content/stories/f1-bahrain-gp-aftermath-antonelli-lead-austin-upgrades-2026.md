@@ -3,7 +3,7 @@ title: "Verstappen win tightens paddock focus on Austin floor upgrades"
 subtitle: "Bahrain GP in Malaysia fallout. Antonelli holds 84-point lead over Russell. Red Bull readies COTA package."
 category: "Desk"
 excerpt: "Following Max Verstappen's breakthrough win at Sepang, F1 heads towards Circuit of the Americas. Kimi Antonelli leads the championship with 320 points after George Russell's late engine failure."
-image: "https://images.pexels.com/photos/12802/pexels-photo-12802.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1789123472411-8dfd5c149bf0"
 readingTime: 5
 pubDate: 2026-10-06
 sport: f1

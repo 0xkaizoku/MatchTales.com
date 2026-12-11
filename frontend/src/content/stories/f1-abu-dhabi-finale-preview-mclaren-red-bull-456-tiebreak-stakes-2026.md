@@ -3,7 +3,7 @@ title: "Abu Dhabi Finale Week: Red Bull hold narrow 456-456 countback edge over 
 subtitle: "Following Kimi Antonelli 10th win of 2026 in Qatar, millions in Constructors prize money and an eight-point Drivers P3 scrap await December 4-6."
 category: "f1"
 excerpt: "McLaren must outright outscore Red Bull in Abu Dhabi after tying on 456 Constructors points at Lusail, while Russell (282), Hamilton (275), and Norris (274) sprint for P3."
-image: "https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg"
+image: "https://images.pexels.com/photos/12795/pexels-photo-12795.jpeg"
 readingTime: 5
 pubDate: 2026-11-30
 sport: "f1"

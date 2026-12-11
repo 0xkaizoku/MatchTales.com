@@ -3,7 +3,7 @@ title: "Premier League MW7 Washup: Tottenham reel from Brighton collapse as Man 
 subtitle: "Spurs drop 10th point from winning positions after 18-minute second-half capitulation at the Amex while Guardiola champions remain flawless."
 category: "Desk"
 excerpt: "Brighton's stunning 3-2 comeback over Tottenham highlighted an extraordinary Matchweek 7 that left Spurs in crisis and Manchester City alone at the Premier League summit entering the international break."
-image: "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/270085/pexels-photo-270085.jpeg"
 readingTime: 4
 pubDate: 2026-10-03
 sport: soccer

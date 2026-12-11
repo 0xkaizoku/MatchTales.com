@@ -3,7 +3,7 @@ title: "Mexico City GP preview: Kimi Antonelli on threshold of historic Formula 
 subtitle: "Mercedes prodigy needs ninth place at Hermanos Rodriguez to seal maiden title; Antonelli confirms he will keep car #12."
 category: "Desk"
 excerpt: "Holding a 123-point advantage after his Austin triumph, Kimi Antonelli arrives at the high-altitude Mexico City Grand Prix needing just two points to become F1's youngest champion."
-image: "https://images.pexels.com/photos/2365457/pexels-photo-2365457.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/12795/pexels-photo-12795.jpeg"
 readingTime: 5
 pubDate: 2026-10-28
 sport: f1

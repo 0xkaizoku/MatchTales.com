@@ -3,7 +3,7 @@ title: "Antonelli crowned Formula 1 World Champion at COTA: Maiden title secured
 subtitle: "Mercedes sensation wins from pole while Russell finishes eighth. Antonelli becomes youngest champion in modern era."
 category: "Desk"
 excerpt: "Kimi Antonelli converted pole into a dominant victory at the United States Grand Prix on Sunday, mathematically sealing the 2026 Formula 1 World Championship."
-image: "https://images.pexels.com/photos/2365457/pexels-photo-2365457.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1752884991193-f40e0018e483"
 readingTime: 5
 pubDate: 2026-10-26
 sport: f1

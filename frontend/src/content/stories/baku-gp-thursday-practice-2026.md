@@ -3,7 +3,7 @@ title: "Baku Thursday practice: Antonelli and Russell take Mercedes to street ci
 subtitle: "Rare Thursday start at Baku City Circuit. Mercedes defends 503-point constructors lead. Qualifying Friday, race Saturday."
 category: "Mini blog"
 excerpt: "Formula 1 takes to the Baku City Circuit for Thursday practice sessions. Mercedes teammates Kimi Antonelli and George Russell pace the field ahead of Friday qualifying and Saturday's Grand Prix."
-image: "https://images.pexels.com/photos/3608542/pexels-photo-3608542.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1750019485484-4c5481f6021b"
 readingTime: 4
 pubDate: 2026-09-24
 sport: f1

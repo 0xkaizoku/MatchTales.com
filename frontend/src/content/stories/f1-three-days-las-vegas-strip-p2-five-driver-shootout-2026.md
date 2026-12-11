@@ -3,7 +3,7 @@ title: Three days to Las Vegas Strip shootout as five drivers battle for Champio
 subtitle: With Kimi Antonelli and Mercedes crowned World Champions, 33 points cover Verstappen, Russell, Hamilton, Leclerc, and Norris ahead of Round 21.
 category: f1
 excerpt: Formula 1 descends on Nevada with three days until opening practice on the 6.201 km Strip Circuit, featuring a five-way war for second place in the drivers' standings.
-image: https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg
+image: "https://images.pexels.com/photos/12795/pexels-photo-12795.jpeg"
 readingTime: 5
 pubDate: 2026-11-16
 sport: f1

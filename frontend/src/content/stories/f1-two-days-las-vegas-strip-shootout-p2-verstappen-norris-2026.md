@@ -3,7 +3,7 @@ title: "Two days to Vegas: Strip circuit ready as five-way battle for championsh
 subtitle: "Paddock setup concludes in Nevada with Max Verstappen and Lando Norris separated by just 33 points with three races to go."
 category: "f1"
 excerpt: "Formula 1 arrives in Las Vegas for Round 21 with Kimi Antonelli already champion, but an intense five-driver shootout for second place in the drivers' championship on the line."
-image: "https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg"
+image: "https://images.pexels.com/photos/12801/pexels-photo-12801.jpeg"
 readingTime: 5
 pubDate: 2026-11-17
 sport: "f1"

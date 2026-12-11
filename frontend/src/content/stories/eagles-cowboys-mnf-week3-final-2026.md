@@ -3,7 +3,7 @@ title: "Eagles 24-20 Cowboys: Hurts and Barkley seal Monday Night thriller as We
 subtitle: "Philadelphia defense stops Dallas on fourth down late to secure 2-1 record and second place in NFC East."
 category: "Desk"
 excerpt: "Monday Night Football closes Week 3 with Philadelphia outlasting Dallas 24-20 behind Jalen Hurts, Saquon Barkley, and a late defensive stand."
-image: "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1600&h=900&q=80"
+image: "https://images.pexels.com/photos/186076/pexels-photo-186076.jpeg"
 readingTime: 4
 pubDate: 2026-09-29
 sport: football

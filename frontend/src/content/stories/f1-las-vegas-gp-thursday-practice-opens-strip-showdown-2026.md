@@ -3,7 +3,7 @@ title: "Las Vegas Strip roars to life: Formula 1 opens Round 21 with Thursday ni
 subtitle: "Engines fire on Las Vegas Boulevard as Max Verstappen and Lando Norris lead the five-driver shootout for championship runner-up."
 category: "f1"
 excerpt: "The neon lights of Las Vegas take center stage for Round 21 practice sessions, where 33 points cover five contenders fighting for second place in the world championship."
-image: "https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg"
+image: "https://images.unsplash.com/photo-1773142181818-5842662aea51"
 readingTime: 5
 pubDate: 2026-11-19
 sport: "f1"

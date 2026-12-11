@@ -3,7 +3,7 @@ title: "One Week to Round 21 in Las Vegas: Five F1 drivers packed within 33 poin
 subtitle: "With Mercedes (652) and Antonelli (390) crowned, Verstappen (279) leads Russell, Hamilton, Leclerc and Norris along the 6.201 km Strip."
 category: "Desk"
 excerpt: "Next week's Round 21 Las Vegas GP carries fierce top-six stakes: just 33 points divide Verstappen (279) from Norris (246), while Red Bull holds a 17-point edge over McLaren."
-image: "https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1750019485484-4c5481f6021b"
 readingTime: 4
 pubDate: 2026-11-12
 sport: f1

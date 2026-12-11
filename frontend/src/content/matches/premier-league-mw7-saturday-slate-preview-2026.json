@@ -13,12 +13,31 @@
     "Matchweek 7 fixtures resume Saturday 17 October 2026 across England."
   ],
   "keyPlayers": [
-    {"name": "Erling Haaland", "team": "Manchester City", "hook": "Leads the Premier League Golden Boot race as City stay perfect at 6-0-0."},
-    {"name": "Bukayo Saka", "team": "Arsenal", "hook": "Chasing City from second place with 15 points from six matches."},
-    {"name": "Frank Lampard", "team": "Coventry City", "hook": "Delivered Coventry's first home top-flight victory in 25 years with the 4-1 win over Newcastle."}
+    {
+      "name": "Erling Haaland",
+      "team": "Manchester City",
+      "hook": "Leads the Premier League Golden Boot race as City stay perfect at 6-0-0."
+    },
+    {
+      "name": "Bukayo Saka",
+      "team": "Arsenal",
+      "hook": "Chasing City from second place with 15 points from six matches."
+    },
+    {
+      "name": "Frank Lampard",
+      "team": "Coventry City",
+      "hook": "Delivered Coventry's first home top-flight victory in 25 years with the 4-1 win over Newcastle."
+    }
   ],
   "headToHead": "Man City lead table by three points entering Matchweek 7.",
-  "tags": ["premier-league", "manchester-city", "arsenal", "brighton", "matchweek-7", "preview"],
+  "tags": [
+    "premier-league",
+    "manchester-city",
+    "arsenal",
+    "brighton",
+    "matchweek-7",
+    "preview"
+  ],
   "home": "Manchester City",
   "away": "Brentford",
   "homeCode": "MCI",
@@ -36,7 +55,7 @@
   "awayScore": null,
   "marquee": true,
   "liveMinute": null,
-  "image": "https://images.pexels.com/photos/3621168/pexels-photo-3621168.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop",
+  "image": "https://images.unsplash.com/photo-1551958219-acbc608c6377",
   "decidedBy": null,
   "homePen": null,
   "awayPen": null,
@@ -49,8 +68,17 @@
   "leaderboard": [],
   "tennisSets": [],
   "sources": [
-    {"name": "Premier League official table", "url": "https://www.premierleague.com/tables"},
-    {"name": "Sky Sports Premier League", "url": "https://www.skysports.com/premier-league-table"},
-    {"name": "BBC Sport football", "url": "https://www.bbc.co.uk/sport/football"}
+    {
+      "name": "Premier League official table",
+      "url": "https://www.premierleague.com/tables"
+    },
+    {
+      "name": "Sky Sports Premier League",
+      "url": "https://www.skysports.com/premier-league-table"
+    },
+    {
+      "name": "BBC Sport football",
+      "url": "https://www.bbc.co.uk/sport/football"
+    }
   ]
 }

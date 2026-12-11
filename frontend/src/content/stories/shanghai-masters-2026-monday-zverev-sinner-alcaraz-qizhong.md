@@ -3,7 +3,7 @@ title: "Shanghai Masters: Bergs beats Alcaraz, and Zverev is year-end No. 1"
 subtitle: "Zizou Bergs won 7-5, 7-6 (4) on Monday. Jannik Sinner is not in the draw."
 category: "Desk"
 excerpt: "The ATP results list for 12 October 2026 has Bergs defeating second seed Carlos Alcaraz. Reuters reports that the loss confirms Alexander Zverev as year-end world No. 1."
-image: "https://images.pexels.com/photos/209905/pexels-photo-209905.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0"
 readingTime: 5
 pubDate: 2026-10-12
 sport: tennis

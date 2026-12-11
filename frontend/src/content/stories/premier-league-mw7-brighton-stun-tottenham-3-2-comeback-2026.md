@@ -3,7 +3,7 @@ title: "Premier League MW7: Brighton stun Tottenham 3-2 with sensational three-g
 subtitle: "Seagulls battle back from two goals down at the interval as Danny Welbeck heads the decisive 66th-minute winner."
 category: "Desk"
 excerpt: "Brighton & Hove Albion completed an extraordinary comeback at the Amex Stadium, scoring three unanswered second-half goals through Minteh, Rutter, and Welbeck to defeat Tottenham 3-2."
-image: "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/274506/pexels-photo-274506.jpeg"
 readingTime: 4
 pubDate: 2026-10-04
 sport: soccer

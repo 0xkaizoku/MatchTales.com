@@ -3,7 +3,7 @@ title: "WNBA Finals: Dream and Valkyries complete semifinal sweeps"
 subtitle: "Atlanta beat the Liberty 85-83. Golden State beat the Aces 87-77 in overtime. Both series ended 3-0. Game 1 is Saturday at Chase Center."
 category: "Desk"
 excerpt: "ESPN's playoff schedule has the Dream and the Valkyries in the Finals after two sweeps. Game 1 is Saturday 17 October at 3:30 p.m. ET on NBC and Peacock, with Golden State hosting."
-image: "https://images.pexels.com/photos/2385479/pexels-photo-2385479.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1504450758481-7338eba7524a"
 readingTime: 5
 pubDate: 2026-10-12
 sport: basketball

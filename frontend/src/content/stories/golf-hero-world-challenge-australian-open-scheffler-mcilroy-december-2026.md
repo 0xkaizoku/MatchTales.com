@@ -3,7 +3,7 @@ title: "Bicoastal December Golf Week: Tiger Woods hosts Scheffler in Bahamas as 
 subtitle: "Hero World Challenge at Albany and 122nd Australian Open at Kingston Heath share December 3-6 spotlight fresh off Nicolai von Dellingshausen Sydney win."
 category: "golf"
 excerpt: "World No. 1 Scottie Scheffler and defending champ Hideki Matsuyama headline 20 stars at Albany while Rory McIlroy and Cameron Smith chase Stonehaven Cup at Kingston Heath."
-image: "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg"
+image: "https://images.unsplash.com/photo-1793249095200-b5ec8e8f0b3a"
 readingTime: 5
 pubDate: 2026-11-30
 sport: "golf"

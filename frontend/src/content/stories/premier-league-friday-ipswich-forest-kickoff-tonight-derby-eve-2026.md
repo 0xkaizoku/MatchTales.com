@@ -3,7 +3,7 @@ title: "Matchweek 8 kicks off tonight: Ipswich host Forest at Portman Road"
 subtitle: "Friday night action opens the weekend before Chelsea face Spurs on Saturday. Manchester City lead on 21."
 category: "Desk"
 excerpt: "Premier League Matchweek 8 begins under the Friday floodlights as Ipswich face Nottingham Forest. Manchester City hold a three-point cushion over Arsenal."
-image: "https://images.pexels.com/photos/8007513/pexels-photo-8007513.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/47730/the-ball-stadion-football-the-pitch-47730.jpeg"
 readingTime: 5
 pubDate: 2026-10-23
 sport: soccer

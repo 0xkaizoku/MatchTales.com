@@ -3,7 +3,7 @@ title: "NBA Cup Championship Tonight: Wembanyama Spurs face Tatum Celtics at Hin
 subtitle: "League-leading San Antonio (20-5) meet Boston (16-8) at 8:00 PM ET on Prime Video with more than $604,000 per winning player on the line."
 category: "basketball"
 excerpt: "Victor Wembanyama erupted for 35 points and 14 rebounds against Memphis while Jayson Tatum hit 33 with seven threes past Atlanta to book tonight showdown in Indianapolis."
-image: "https://images.pexels.com/photos/1752757/pexels-photo-1752757.jpeg"
+image: "https://images.unsplash.com/photo-1752166673058-e996dd86c74c"
 readingTime: 5
 pubDate: 2026-12-11
 sport: "basketball"

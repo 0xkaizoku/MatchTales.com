@@ -3,7 +3,7 @@ title: "Turin semifinals: Alcaraz faces Shelton while Zverev clashes with Medved
 subtitle: "Undefeated group winners Carlos Alcaraz and Alexander Zverev look to book their championship clash at the Nitto ATP Finals in Turin."
 category: "tennis"
 excerpt: "Super Saturday at the 2026 Nitto ATP Finals features Carlos Alcaraz taking on Ben Shelton at 14:00 CET, followed by Alexander Zverev against Daniil Medvedev at 20:30 CET in Turin."
-image: "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg"
+image: "https://images.pexels.com/photos/226587/pexels-photo-226587.jpeg"
 readingTime: 5
 pubDate: 2026-11-21
 sport: "tennis"

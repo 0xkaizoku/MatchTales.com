@@ -3,7 +3,7 @@ title: "F1 Standings Entering Las Vegas: Five drivers within 33 points behind Ch
 subtitle: "Norris wins Interlagos and Mercedes clinch Constructors at 652, leaving Verstappen, Russell, Hamilton, Leclerc and Norris locked for P2."
 category: "Desk"
 excerpt: "Mercedes sealed the 2026 Constructors Championship in Brazil, yet Max Verstappen (279) through Lando Norris (246) remain separated by 33 points before Las Vegas."
-image: "https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1773142181818-5842662aea51"
 readingTime: 4
 pubDate: 2026-11-11
 sport: f1

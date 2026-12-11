@@ -3,7 +3,7 @@ title: "Djokovic and Alcaraz Claim Beijing and Tokyo Crowns as Shanghai Main Dra
 subtitle: "Djokovic secures 102nd title as De Minaur retires. Alcaraz tops Lehecka in Tokyo for 10th straight win."
 category: "Desk"
 excerpt: "Novak Djokovic captured his seventh China Open title in Beijing and Carlos Alcaraz defended his Japan Open crown in Tokyo as the Rolex Shanghai Masters gets underway."
-image: "https://images.pexels.com/photos/209905/pexels-photo-209905.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1554068865-24cecd4e34b8"
 readingTime: 5
 pubDate: 2026-10-07
 sport: tennis

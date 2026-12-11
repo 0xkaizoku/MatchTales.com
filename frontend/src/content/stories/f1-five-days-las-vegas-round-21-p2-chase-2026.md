@@ -3,7 +3,7 @@ title: "Five days to Las Vegas: Verstappen to Norris still packed inside 33 poin
 subtitle: "No 2026 Strip Grand Prix has been run. Antonelli (390) and Mercedes (652) remain champions after Sao Paulo."
 category: "Desk"
 excerpt: "Round 21 is 19-21 November on the 6.201 km Las Vegas Strip. Standings unchanged: Verstappen 279, Russell 262, Hamilton 261, Leclerc 249, Norris 246. No race result."
-image: "https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/12795/pexels-photo-12795.jpeg"
 readingTime: 4
 pubDate: 2026-11-14
 sport: f1

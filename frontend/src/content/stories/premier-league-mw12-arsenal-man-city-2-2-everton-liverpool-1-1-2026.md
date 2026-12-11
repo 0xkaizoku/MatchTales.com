@@ -3,7 +3,7 @@ title: "Premier League MW12 Sunday: Jurrien Timber denies Man City in 2-2 epic a
 subtitle: "Arsenal stay six points clear on 29 atop the table after late Emirates equalizer, while Bournemouth win at Fulham and Brentford crush Man United 4-0."
 category: "soccer"
 excerpt: "Jurrien Timber strikes in the 83rd minute to rescue a 2-2 draw for Arsenal against Manchester City on a chaotic Sunday that also saw Everton hold Liverpool 1-1."
-image: "https://images.pexels.com/photos/1171084/pexels-photo-1171084.jpeg"
+image: "https://images.unsplash.com/photo-1522778119026-d647f0596c20"
 readingTime: 5
 pubDate: 2026-11-29
 sport: "soccer"

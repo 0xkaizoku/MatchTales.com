@@ -3,7 +3,7 @@ title: "Moutet beats Humbert in Lyon, 6-2, 6-7(5), 7-6(4)"
 subtitle: "The two-time champion lost on Tuesday in 3 hours 21 minutes. Almaty's Tuesday card is also complete."
 category: "Desk"
 excerpt: "Corentin Moutet, ranked 94, beat No. 7 seed Ugo Humbert in Lyon. Shanghai still stands: Davidovich Fokina beat Jodar for the title."
-image: "https://images.pexels.com/photos/209841/pexels-photo-209841.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff"
 readingTime: 5
 pubDate: 2026-10-20
 sport: tennis

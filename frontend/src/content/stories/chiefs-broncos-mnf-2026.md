@@ -3,7 +3,7 @@ title: "Chiefs 31-10 Broncos: Walker 173 yards, Mahomes back, Week 1 closed"
 subtitle: "A 60-yard run, a 2-yard catch, three Mahomes touchdowns, and 176 yards for Denver."
 category: "Mini blog"
 excerpt: "Kansas City beat Denver 31-10 on Monday Night Football. Kenneth Walker III ran for 173 yards on his Chiefs debut. Patrick Mahomes returned from the knee."
-image: "https://images.unsplash.com/photo-1566577739112-5184e6ac4a4e?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/1618203/pexels-photo-1618203.jpeg"
 readingTime: 5
 pubDate: 2026-09-15
 sport: football

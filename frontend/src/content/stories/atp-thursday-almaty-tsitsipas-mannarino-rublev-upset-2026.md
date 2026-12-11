@@ -3,7 +3,7 @@ title: "Tsitsipas ends Kukushkin's career: Mannarino stuns Rublev"
 subtitle: "Mikhail Kukushkin played his farewell match in Almaty. Adrian Mannarino toppled the fourth seed in three sets."
 category: "Desk"
 excerpt: "Tsitsipas advanced to the Almaty quarterfinals with a 6-1, 6-2 win over retiring veteran Kukushkin. Mannarino shocked Rublev 6-4, 3-6, 6-3."
-image: "https://images.pexels.com/photos/209841/pexels-photo-209841.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1520641147456-f78b3e1d83b6"
 readingTime: 5
 pubDate: 2026-10-22
 sport: tennis

@@ -3,7 +3,7 @@ title: "Next Gen ATP Finals next: Reggio Calabria hosts December 9-13 showcase a
 subtitle: "Martin Landaluce, Federico Cina, Rei Sakamoto, and Darwin Blanch anchor next week PalaCalafiore field with Italy resting as Bologna champions."
 category: "tennis"
 excerpt: "Fresh from defeating Spain 2-1 in Bologna on 29 November, Italian tennis pivots toward the 9-13 December Next Gen ATP Finals in Reggio Calabria."
-image: "https://images.pexels.com/photos/209977/pexels-photo-209977.jpeg"
+image: "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6"
 readingTime: 5
 pubDate: 2026-12-01
 sport: "tennis"

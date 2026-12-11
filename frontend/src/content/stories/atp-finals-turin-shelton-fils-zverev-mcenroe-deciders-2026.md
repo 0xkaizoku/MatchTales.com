@@ -3,7 +3,7 @@ title: "Turin tension: Shelton and Fils fight for semifinal qualification in McE
 subtitle: "Alexander Zverev is already through at 2-0, leaving Ben Shelton and Arthur Fils to battle for the final semifinal ticket on Thursday."
 category: "tennis"
 excerpt: "With Carlos Alcaraz already booking his final four spot in the Lendl Group, John McEnroe Group round-robin play concludes in Turin with huge qualification stakes."
-image: "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg"
+image: "https://images.unsplash.com/photo-1780663694325-185fb7bd5df4"
 readingTime: 5
 pubDate: 2026-11-19
 sport: "tennis"

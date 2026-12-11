@@ -3,7 +3,7 @@ title: "Zverev beats de Minaur 6-4, 6-4. Friday quarterfinals have no score"
 subtitle: "ATP printed the Thursday win. Jodar-Ruud and Medvedev-Paul are on Friday's order of play, without a result."
 category: "Desk"
 excerpt: "Alexander Zverev beat Alex de Minaur 6-4, 6-4. Davidovich Fokina already advanced when Gea retired at 4-1. Friday's two quarterfinals are not on the results page."
-image: "https://images.pexels.com/photos/1103828/pexels-photo-1103828.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/226587/pexels-photo-226587.jpeg"
 readingTime: 5
 pubDate: 2026-10-16
 sport: tennis

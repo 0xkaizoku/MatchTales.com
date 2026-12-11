@@ -3,7 +3,7 @@ title: "Singapore Grand Prix Sunday: Verstappen and Russell hunt Marina Bay glor
 subtitle: "After sweeping the Sprint and pole, Verstappen leads the pack into 62 grueling night laps as Antonelli fights from fourth."
 category: "Desk"
 excerpt: "Formula1.com starting grid confirms Sunday's 20:00 local start under Marina Bay lights. Max Verstappen and George Russell share the front row."
-image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1752884991193-f40e0018e483"
 readingTime: 5
 pubDate: 2026-10-11
 sport: f1

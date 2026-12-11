@@ -3,7 +3,7 @@ title: "Saturday shockwaves in the Premier League: Spurs stun Chelsea, Villa top
 subtitle: "Tottenham win at Stamford Bridge for first time since 2018. Aston Villa end Manchester City's perfect run."
 category: "Desk"
 excerpt: "Tottenham defeated 10-man Chelsea 2-0 while Aston Villa stunned Manchester City 2-1 on a dramatic Saturday that left City and Arsenal tied on 21 points."
-image: "https://images.pexels.com/photos/8007514/pexels-photo-8007514.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1629217855633-79a6925d6c47"
 readingTime: 5
 pubDate: 2026-10-25
 sport: soccer

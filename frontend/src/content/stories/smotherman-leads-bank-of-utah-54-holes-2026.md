@@ -3,7 +3,7 @@ title: "Smotherman led by one at 23 under after 54 holes. No winner."
 subtitle: "Bank of Utah Championship, Black Desert, through 54 holes. Sunday's final round is under way."
 category: "Desk"
 excerpt: "Austin Smotherman shot 63-62-65 for 190, 23 under, a 54-hole scoring record. Doug Ghim is one back at 191. This desk does not crown a winner."
-image: "https://images.pexels.com/photos/1325756/pexels-photo-1325756.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/914682/pexels-photo-914682.jpeg"
 readingTime: 5
 pubDate: 2026-10-05
 sport: golf

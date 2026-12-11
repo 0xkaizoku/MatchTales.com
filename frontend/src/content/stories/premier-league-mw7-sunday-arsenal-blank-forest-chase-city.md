@@ -3,7 +3,7 @@ title: "Premier League MW7 Sunday: Madueke gives Arsenal a 1-0 win at Forest"
 subtitle: "The goal came in the 80th minute. City still lead on 21. Brighton beat Palace 5-0."
 category: "Desk"
 excerpt: "Arsenal stayed three points behind Manchester City with a 1-0 win at Nottingham Forest. Noni Madueke scored the only goal."
-image: "https://images.pexels.com/photos/60778/pexels-photo-60778.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1522778119026-d647f0596c20"
 readingTime: 5
 pubDate: 2026-10-18
 sport: soccer

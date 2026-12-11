@@ -3,7 +3,7 @@ title: "Mexico City GP media day: Kimi Antonelli confirms car 12 for 2027 on bri
 subtitle: "Italian phenom faces global press at 2,285 meters needing just a P9 finish on Sunday to make Formula 1 history."
 category: "Desk"
 excerpt: "Kimi Antonelli addressed the world on Thursday at Autodromo Hermanos Rodriguez, revealing he will retain car number 12 if he seals the world title."
-image: "https://images.pexels.com/photos/2365457/pexels-photo-2365457.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1750019485484-4c5481f6021b"
 readingTime: 5
 pubDate: 2026-10-29
 sport: f1

@@ -3,7 +3,7 @@ title: "Dream crush Valkyries 97-71 and take 2-1 Finals lead"
 subtitle: "Angel Reese made WNBA history with 21 points and 12 rebounds. Game 4 is Friday in Atlanta."
 category: "Desk"
 excerpt: "Atlanta routed Golden State by 26 points in Game 3 on Wednesday night. The Dream lead 2-1 and can clinch the WNBA title on Friday."
-image: "https://images.pexels.com/photos/1462638/pexels-photo-1462638.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1518063319789-7217e6706b04"
 readingTime: 5
 pubDate: 2026-10-22
 sport: basketball

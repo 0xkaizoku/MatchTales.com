@@ -3,7 +3,7 @@ title: "Derby day at the Bridge: Chelsea host Spurs in London showdown"
 subtitle: "Tottenham seek second straight win following Coventry comeback. Chelsea aim to protect top-four spot."
 category: "Desk"
 excerpt: "Premier League Matchweek 8 heats up Saturday as Chelsea take on Tottenham at Stamford Bridge. Friday saw Ipswich and Forest draw 1-1."
-image: "https://images.pexels.com/photos/8007514/pexels-photo-8007514.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1574629810360-7efbbe195018"
 readingTime: 5
 pubDate: 2026-10-24
 sport: soccer

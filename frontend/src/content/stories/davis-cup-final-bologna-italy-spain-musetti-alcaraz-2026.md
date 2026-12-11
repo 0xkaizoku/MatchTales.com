@@ -3,7 +3,7 @@ title: "Davis Cup Final in Bologna: Musetti rallies past Jodar to lift Italy 1-0
 subtitle: "Three-time defending champions open strong on championship Sunday at Unipol Arena after surviving Czechia in a deciding doubles tiebreak."
 category: "tennis"
 excerpt: "Lorenzo Musetti overcomes a set and a break deficit against Rafael Jodar (6-7, 6-2, 6-1) to give Italy a 1-0 lead over Spain in Sunday Davis Cup Final."
-image: "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg"
+image: "https://images.unsplash.com/photo-1780663694325-185fb7bd5df4"
 readingTime: 5
 pubDate: 2026-11-29
 sport: "tennis"

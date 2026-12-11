@@ -3,7 +3,7 @@ title: "Medvedev rallies past Basilashvili in Almaty: First career title defense
 subtitle: "Top seed drops opening tiebreak before dominating the final two sets. Medvedev lifts his 25th ATP trophy."
 category: "Desk"
 excerpt: "Daniil Medvedev overcame a stubborn test from qualifier Nikoloz Basilashvili 6-7(6), 6-1, 6-3 to defend his Almaty Open crown on Sunday."
-image: "https://images.pexels.com/photos/209841/pexels-photo-209841.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/209977/pexels-photo-209977.jpeg"
 readingTime: 5
 pubDate: 2026-10-25
 sport: tennis

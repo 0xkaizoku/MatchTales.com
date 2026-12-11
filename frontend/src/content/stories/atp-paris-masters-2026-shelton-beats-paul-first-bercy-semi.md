@@ -3,7 +3,7 @@ title: "Rolex Paris Masters QF: Ben Shelton beats Tommy Paul 6-4, 4-6, 6-3 to re
 subtitle: "Nineteen aces in 1 hour 46 minutes end Paul's Turin bid and lock Frances Tiafoe into the ATP Finals."
 category: "Desk"
 excerpt: "Third seed Ben Shelton outlasted Tommy Paul 6-4, 4-6, 6-3 on Friday at Accor Arena to reach his first Rolex Paris Masters semi-final."
-image: "https://images.pexels.com/photos/2291006/pexels-photo-2291006.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/209977/pexels-photo-209977.jpeg"
 readingTime: 5
 pubDate: 2026-11-06
 sport: tennis

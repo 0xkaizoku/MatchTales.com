@@ -3,7 +3,7 @@ title: "NBA Tuesday finals: Sixers 103-97 Grizzlies as Maxey scores 29 and Siaka
 subtitle: "All eight 1 December games are in the books, with Scottie Barnes 39 in Houston and Giannis 27 in Miami."
 category: "basketball"
 excerpt: "Philadelphia beat Memphis 103-97. Indiana won 124-107 at Cleveland. Heat 105-100 Hawks. Rockets 119-114 Raptors."
-image: "https://images.pexels.com/photos/1332237/pexels-photo-1332237.jpeg"
+image: "https://images.unsplash.com/photo-1795233646811-36d1eb684a56"
 readingTime: 5
 pubDate: 2026-12-01
 sport: "basketball"

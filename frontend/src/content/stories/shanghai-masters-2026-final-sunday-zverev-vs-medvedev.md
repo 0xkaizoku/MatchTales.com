@@ -3,7 +3,7 @@ title: "Shanghai Masters final: Davidovich Fokina beats Jodar, not a Zverev-Medv
 subtitle: "ATP final: Alejandro Davidovich Fokina d. Rafael Jodar 1-6, 7-6(5), 6-4. Zverev lost his semifinal."
 category: "Desk"
 excerpt: "The Rolex Shanghai Masters title went to Alejandro Davidovich Fokina. The final was an all-Spanish match after Zverev and Medvedev both lost on Saturday."
-image: "https://images.pexels.com/photos/1103828/pexels-photo-1103828.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1405355/pexels-photo-1405355.jpeg"
 readingTime: 5
 pubDate: 2026-10-18
 sport: tennis

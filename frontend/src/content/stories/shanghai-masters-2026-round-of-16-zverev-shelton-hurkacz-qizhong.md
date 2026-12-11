@@ -3,7 +3,7 @@ title: "Shanghai Masters Round of 16: Zverev battles Shelton as Hurkacz faces Sa
 subtitle: "A revitalized tournament bracket serves up Sunday heavyweight duels at Qizhong Tennis Center."
 category: "Desk"
 excerpt: "Rolex Shanghai Masters Order of Play confirms Sunday's fourth-round action. Second seed Alexander Zverev meets Ben Shelton on Center Court."
-image: "https://images.pexels.com/photos/209905/pexels-photo-209905.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff"
 readingTime: 5
 pubDate: 2026-10-11
 sport: tennis

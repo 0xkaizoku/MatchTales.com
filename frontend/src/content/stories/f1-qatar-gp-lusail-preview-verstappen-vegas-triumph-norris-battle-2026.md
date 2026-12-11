@@ -3,7 +3,7 @@ title: "Qatar Grand Prix preview: Verstappen brings Las Vegas win to Lusail with
 subtitle: "Formula 1 returns to a standard weekend in Qatar as Hamilton, Russell, and Norris chase third in the standings."
 category: "f1"
 excerpt: "Max Verstappen heads to Lusail International Circuit on 304 points following his Las Vegas GP triumph, while three points separate Hamilton (267) from Russell and Norris (264)."
-image: "https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg"
+image: "https://images.unsplash.com/photo-1752884991193-f40e0018e483"
 readingTime: 5
 pubDate: 2026-11-26
 sport: "f1"

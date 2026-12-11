@@ -3,7 +3,7 @@ title: "No round on Tuesday: Bermuda opens Thursday at Port Royal"
 subtitle: "The field is 120. Adam Schenk defends. Michael Brennan's 16-under Baycurrent win still stands."
 category: "Desk"
 excerpt: "The Butterfield Bermuda Championship has not started. First round Thursday, Golf Channel 1-4 p.m. ET. Purse $6 million."
-image: "https://images.pexels.com/photos/114973/pexels-photo-114973.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/2828723/pexels-photo-2828723.jpeg"
 readingTime: 4
 pubDate: 2026-10-20
 sport: golf

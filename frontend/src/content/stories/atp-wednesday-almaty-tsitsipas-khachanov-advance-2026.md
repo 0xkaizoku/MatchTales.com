@@ -3,7 +3,7 @@ title: "Tsitsipas edges Kovacevic in Almaty, Khachanov cruises"
 subtitle: "Stefanos Tsitsipas saved three set points in an 11-9 tiebreak. Karen Khachanov advanced in straight sets."
 category: "Desk"
 excerpt: "Tsitsipas beat Kovacevic 7-6(9), 3-6, 6-3 in two hours on Wednesday. Khachanov dismissed Sakamoto 6-2, 6-4. Duckworth upset second seed Darderi."
-image: "https://images.pexels.com/photos/209841/pexels-photo-209841.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/226587/pexels-photo-226587.jpeg"
 readingTime: 5
 pubDate: 2026-10-21
 sport: tennis

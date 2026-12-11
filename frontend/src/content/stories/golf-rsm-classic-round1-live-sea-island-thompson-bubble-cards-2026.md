@@ -3,7 +3,7 @@ title: "Sea Island drama underway: The RSM Classic Round 1 opens high-stakes fig
 subtitle: "Davis Thompson sets early pace at 5-under as bubble contenders battle coastal winds in the FedExCup Fall finale."
 category: "golf"
 excerpt: "Round 1 of The RSM Classic is officially live at Sea Island Golf Club, where players on the top-125 cutoff line fight for fully exempt status for the 2027 PGA Tour."
-image: "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg"
+image: "https://images.pexels.com/photos/1325653/pexels-photo-1325653.jpeg"
 readingTime: 5
 pubDate: 2026-11-19
 sport: "golf"

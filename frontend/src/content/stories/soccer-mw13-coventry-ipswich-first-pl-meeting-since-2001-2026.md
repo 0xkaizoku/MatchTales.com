@@ -3,7 +3,7 @@ title: "Premier League MW13: Coventry beat Ipswich 2-0 as Thomas-Asante scores t
 subtitle: "The first top-flight meeting since April 2001 goes to Frank Lampard Coventry, 15 points and 14th, before Arsenal visit Brentford."
 category: "soccer"
 excerpt: "Brandon Thomas-Asante scored at 42 and 88 minutes as Coventry won 2-0. Arsenal remain on 29 points heading to Wednesday at Brentford."
-image: "https://images.pexels.com/photos/399187/pexels-photo-399187.jpeg"
+image: "https://images.unsplash.com/photo-1550591927-391fccf9934b"
 readingTime: 5
 pubDate: 2026-12-01
 sport: "soccer"

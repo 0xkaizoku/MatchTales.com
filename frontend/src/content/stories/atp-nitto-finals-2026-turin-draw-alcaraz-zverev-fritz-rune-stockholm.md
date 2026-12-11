@@ -3,7 +3,7 @@ title: "Nitto ATP Finals Draw: Zverev heads McEnroe Group opposite Alcaraz as Fr
 subtitle: "Turin splits the final eight into two balanced groups ahead of Sunday while Fritz and Rune square off today on Center Court in Sweden."
 category: "Desk"
 excerpt: "Alexander Zverev draws Ben Shelton, Arthur Fils and Rafael Jodar in Turin while Carlos Alcaraz meets Daniil Medvedev, Flavio Cobolli and Frances Tiafoe."
-image: "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1554068865-24cecd4e34b8"
 readingTime: 4
 pubDate: 2026-11-12
 sport: tennis

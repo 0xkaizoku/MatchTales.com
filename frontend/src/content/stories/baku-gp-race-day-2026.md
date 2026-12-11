@@ -3,7 +3,7 @@ title: "Baku Race Day: Antonelli leads Mercedes front-row lockout for 51-lap str
 subtitle: "Rookie sensation takes pole alongside Russell. High-speed 51 laps through Old City fortress and Caspian straight."
 category: "Mini blog"
 excerpt: "Formula 1 takes to the streets on Saturday at the Baku City Circuit. Championship leader Kimi Antonelli starts from pole position with Mercedes teammate George Russell in second."
-image: "https://images.pexels.com/photos/3608542/pexels-photo-3608542.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1789123472411-8dfd5c149bf0"
 readingTime: 4
 pubDate: 2026-09-26
 sport: f1

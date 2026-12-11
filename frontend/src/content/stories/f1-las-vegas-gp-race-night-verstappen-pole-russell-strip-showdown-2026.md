@@ -3,7 +3,7 @@ title: "Las Vegas GP race night: Verstappen inherits pole position alongside Rus
 subtitle: "With Kimi Antonelli already crowned champion but facing a grid penalty, Max Verstappen starts from pole for tonight 50-lap neon showdown in Nevada."
 category: "f1"
 excerpt: "Under the brilliant lights of the Las Vegas Strip, Max Verstappen lines up on pole position ahead of George Russell for Round 21, with P2 in the championship on the line."
-image: "https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg"
+image: "https://images.unsplash.com/photo-1752884991193-f40e0018e483"
 readingTime: 5
 pubDate: 2026-11-21
 sport: "f1"

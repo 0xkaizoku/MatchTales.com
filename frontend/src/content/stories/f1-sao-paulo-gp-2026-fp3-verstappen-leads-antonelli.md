@@ -3,7 +3,7 @@ title: "Sao Paulo GP FP3: Max Verstappen leads Kimi Antonelli by 0.025s at Inter
 subtitle: "Final practice complete. Qualifying is unpublished. No Sprint this weekend. Mercedes 630, Ferrari 504."
 category: "Desk"
 excerpt: "Max Verstappen set 1:11.622 in Saturday FP3 at Interlagos, 0.025 seconds ahead of world champion Kimi Antonelli. Qualifying is unpublished."
-image: "https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1789123472411-8dfd5c149bf0"
 readingTime: 5
 pubDate: 2026-11-07
 sport: f1

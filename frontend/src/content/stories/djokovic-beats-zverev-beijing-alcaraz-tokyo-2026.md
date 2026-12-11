@@ -3,7 +3,7 @@ title: "Djokovic beats top seed Zverev in Beijing. Alcaraz reaches the Tokyo sem
 subtitle: "ATP quarterfinals, Sunday 4 October. Semifinals on Monday are not in the book."
 category: "Desk"
 excerpt: "Novak Djokovic beat Alexander Zverev 4-6, 6-4, 6-4 at the China Open. Carlos Alcaraz beat Denis Shapovalov 7-6 (3), 2-1 retired at the Japan Open."
-image: "https://images.pexels.com/photos/209905/pexels-photo-209905.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1432039/pexels-photo-1432039.jpeg"
 readingTime: 5
 pubDate: 2026-10-05
 sport: tennis

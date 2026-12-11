@@ -3,7 +3,7 @@ title: "Singapore Grand Prix: Max Verstappen and George Russell headline Saturda
 subtitle: "100-kilometer sprint begins under the Marina Bay lights before main Grand Prix qualifying tests Antonelli."
 category: "Desk"
 excerpt: "Formula1.com confirms Saturday's schedule in Singapore. Verstappen holds Sprint pole while championship leader Antonelli starts seventh."
-image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/12801/pexels-photo-12801.jpeg"
 readingTime: 4
 pubDate: 2026-10-10
 sport: f1

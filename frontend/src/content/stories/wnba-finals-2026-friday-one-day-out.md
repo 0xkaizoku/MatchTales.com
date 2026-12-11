@@ -3,7 +3,7 @@ title: "WNBA Finals, one day out. The series is 0-0"
 subtitle: "No game on Friday. Game 1 is Saturday at Chase Center, 3:30 p.m. ET, on NBC."
 category: "Desk"
 excerpt: "The WNBA schedule lists Finals Game 1 for Saturday 17 October. Atlanta at Golden State. Series tied 0-0. Friday is empty."
-image: "https://images.pexels.com/photos/260352/pexels-photo-260352.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1332237/pexels-photo-1332237.jpeg"
 readingTime: 4
 pubDate: 2026-10-16
 sport: basketball

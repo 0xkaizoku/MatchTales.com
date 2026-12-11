@@ -3,7 +3,7 @@ title: "F1 United States GP: Race week begins in Austin with Mercedes eyeing tit
 subtitle: "Circuit of the Americas hosts sprint weekend from 23 to 25 October. Antonelli holds a 102-point lead over Russell."
 category: "Desk"
 excerpt: "Formula 1 enters race week for the 2026 United States Grand Prix at Austin. Mercedes stand on the brink of securing the constructors' championship with five rounds remaining."
-image: "https://images.pexels.com/photos/2365457/pexels-photo-2365457.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/12795/pexels-photo-12795.jpeg"
 readingTime: 5
 pubDate: 2026-10-18
 sport: f1

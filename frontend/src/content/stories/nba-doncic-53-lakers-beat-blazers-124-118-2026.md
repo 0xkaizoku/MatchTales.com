@@ -3,7 +3,7 @@ title: "NBA: Luka Doncic scores 53 as Lakers rally past Trail Blazers 124-118"
 subtitle: "Eleventh career 50-point game, a 62-foot heave at the half, and a jumper with 28 seconds left. Lakers fourth straight win."
 category: "Desk"
 excerpt: "Luka Doncic scored 53 points as the Los Angeles Lakers beat the Portland Trail Blazers 124-118 on Friday night at Crypto.com Arena."
-image: "https://images.pexels.com/photos/248547/pexels-photo-248547.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4"
 readingTime: 5
 pubDate: 2026-11-07
 sport: basketball

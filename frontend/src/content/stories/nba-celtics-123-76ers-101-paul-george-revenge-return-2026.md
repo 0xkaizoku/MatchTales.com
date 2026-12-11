@@ -3,7 +3,7 @@ title: "NBA: Paul George pours in 36 in Philly return as Celtics rout 76ers 123-
 subtitle: "Tied 79-79 late in the third, Boston unleashes a 26-3 burst while Jaylen Brown battles foul trouble against Jayson Tatum."
 category: "Match Report"
 excerpt: "Paul George hit six three-pointers on his way to 36 points in Philadelphia as Boston beat the 76ers 123-101 to seize first place in the East at 9-2."
-image: "https://images.pexels.com/photos/248547/pexels-photo-248547.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/flagged/photo-1765445139662-4690416e951c"
 readingTime: 4
 pubDate: 2026-11-11
 sport: basketball

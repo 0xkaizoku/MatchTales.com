@@ -3,7 +3,7 @@ title: "Dubai R1: Joost Luiten leads with 67 as Rory McIlroy opens 69 to gain th
 subtitle: "Last man into the 50-player field shoots five-under at Jumeirah Golf Estates while McIlroy finishes strong on 18 against Race leader Chacarra (72)."
 category: "Match Report"
 excerpt: "Joost Luiten carded 67 (-5) to lead Jacob Skov Olesen (68) by one in Dubai, while Rory McIlroy shot 69 (-3, T3) to gain three strokes on Eugenio Chacarra (72, T28)."
-image: "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1325656/pexels-photo-1325656.jpeg"
 readingTime: 4
 pubDate: 2026-11-12
 sport: golf

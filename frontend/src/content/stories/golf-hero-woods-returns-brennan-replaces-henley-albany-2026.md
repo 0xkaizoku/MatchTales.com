@@ -3,7 +3,7 @@ title: "Hero World Challenge: Tiger Woods returns Thursday; Michael Brennan repl
 subtitle: "Woods makes his first competitive 72-hole PGA Tour start since the 2024 Open alongside World No. 1 Scottie Scheffler and champ Hideki Matsuyama."
 category: "golf"
 excerpt: "Brennan joins the 20-man $5M Albany field in place of Henley while Rory McIlroy, Cameron Smith, and Ryan Fox duel at Kingston Heath in Melbourne."
-image: "https://images.pexels.com/photos/54123/pexels-photo-54123.jpeg"
+image: "https://images.pexels.com/photos/1325681/pexels-photo-1325681.jpeg"
 readingTime: 5
 pubDate: 2026-12-01
 sport: "golf"

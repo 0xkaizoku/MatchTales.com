@@ -3,7 +3,7 @@ title: "Spurs digest first win: City hold three-point cushion"
 subtitle: "Tottenham prepare for Chelsea at Stamford Bridge. Manchester City lead on 21 points."
 category: "Desk"
 excerpt: "Spurs moved to 16th following Monday's 3-1 win over Coventry. Matchweek 8 opens Friday, with Chelsea hosting Tottenham on Saturday."
-image: "https://images.pexels.com/photos/8007514/pexels-photo-8007514.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1434648957308-5e6a859697e8"
 readingTime: 5
 pubDate: 2026-10-21
 sport: soccer

@@ -4,7 +4,7 @@ subtitle: "Tyrrell Hatton finishes 15 under to claim a five-shot victory at Jume
 pubDate: 2026-11-15
 sport: "golf"
 category: "golf"
-image: "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg"
+image: "https://images.pexels.com/photos/1325747/pexels-photo-1325747.jpeg"
 excerpt: "Hatton cards a closing 66 to reach 15 under (273) and win the DP World Tour Championship. McIlroy finishes solo second at 10 under (278), holding off Chacarra by 125 points for his eighth Harry Vardon Trophy."
 relatedSlug: "dp-world-tour-championship-dubai-2026"
 sources:

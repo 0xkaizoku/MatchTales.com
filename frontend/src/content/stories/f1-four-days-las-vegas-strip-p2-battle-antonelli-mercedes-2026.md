@@ -4,7 +4,7 @@ subtitle: "With Kimi Antonelli and Mercedes already crowned world champions, the
 pubDate: 2026-11-15
 sport: "f1"
 category: "f1"
-image: "https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg"
+image: "https://images.pexels.com/photos/12801/pexels-photo-12801.jpeg"
 excerpt: "Round 21 Las Vegas begins in four days (19-21 November). Max Verstappen (279) leads George Russell (262), Lewis Hamilton (261), Charles Leclerc (249), and Lando Norris (246). No race run yet."
 relatedSlug: "las-vegas-gp-strip-2026"
 sources:

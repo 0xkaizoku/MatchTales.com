@@ -3,7 +3,7 @@ title: "Singapore is next, not Austin. Antonelli leads Russell by 84 points."
 subtitle: "The official table ahead of Marina Bay: Antonelli 320, Russell 236, Hamilton 214, Leclerc 191, Norris 188, Verstappen 188."
 category: "Desk"
 excerpt: "Formula1.com and AFP agree on the top six before the Singapore sprint weekend. The race is Sunday 11 October. No result is printed."
-image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1752884991193-f40e0018e483"
 readingTime: 4
 pubDate: 2026-10-08
 sport: f1

@@ -3,7 +3,7 @@ title: "F1: One week to Austin as Mercedes eye Constructors title at COTA"
 subtitle: "Kimi Antonelli protects a 102-point cushion with Mercedes poised to seal the championship in Texas."
 category: "Desk"
 excerpt: "Formula 1 enters the one-week countdown to the United States Grand Prix at COTA. Kimi Antonelli leads George Russell by 102 points with Mercedes within reach of the team title."
-image: "https://images.pexels.com/photos/2365457/pexels-photo-2365457.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1752884991193-f40e0018e483"
 readingTime: 5
 pubDate: 2026-10-15
 sport: f1

@@ -3,7 +3,7 @@ title: "BMW Australian PGA Championship: Nicolai von Dellingshausen wins by two 
 subtitle: "German carded 16-under 272 in Sydney to capture his second DP World Tour title before spotlight shifts to Hero World Challenge and Australian Open."
 category: "golf"
 excerpt: "Nicolai von Dellingshausen maintains command from Friday through Sunday to beat Nicolai Hojgaard, Haydn Barron, and Kiradech Aphibarnrat by two strokes at -16."
-image: "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg"
+image: "https://images.unsplash.com/photo-1758069983119-54560843c96c"
 readingTime: 5
 pubDate: 2026-11-29
 sport: "golf"

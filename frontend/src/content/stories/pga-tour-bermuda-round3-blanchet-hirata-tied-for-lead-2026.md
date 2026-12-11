@@ -3,7 +3,7 @@ title: "Bermuda Round 3: Blanchet and Hirata share 36-hole lead at Port Royal"
 subtitle: "Chandler Blanchet and Kensei Hirata sit at 13 under. Moving day begins along the windy Atlantic cliffs."
 category: "Desk"
 excerpt: "Blanchet and Hirata share the lead at 129 (-13) heading into Saturday's third round. Corey Conners stays in contention at Port Royal."
-image: "https://images.pexels.com/photos/114973/pexels-photo-114973.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1325747/pexels-photo-1325747.jpeg"
 readingTime: 4
 pubDate: 2026-10-24
 sport: golf

@@ -3,7 +3,7 @@ title: "NFL MNF: Jared Goff achieves historic 18-for-18 perfect passing game as 
 subtitle: "Detroit quarterback breaks all-time NFL record for completions without an incompletion, adding two passing touchdowns and one receiving touchdown."
 category: "Desk"
 excerpt: "Jared Goff delivered the most accurate passing display in NFL history, going 18-for-18 for 292 yards and two scores as the Detroit Lions defeated the Seattle Seahawks 42-29 at Ford Field."
-image: "https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/209954/pexels-photo-209954.jpeg"
 readingTime: 4
 pubDate: 2026-10-03
 sport: football

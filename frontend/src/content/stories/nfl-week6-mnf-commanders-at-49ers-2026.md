@@ -3,7 +3,7 @@ title: "NFL Week 6 Monday: Commanders visit the unbeaten 49ers"
 subtitle: "Kickoff is 8:15 p.m. ET at Levi's Stadium on ESPN and ABC. No score is posted. Sunday finished Chiefs 22-6 and Bills 33-30."
 category: "Desk"
 excerpt: "Washington (1-3-1) goes to Santa Clara to face the 5-0 49ers. Kansas City stayed perfect by beating the Chargers 22-6, and Buffalo held off the Raiders 33-30."
-image: "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/209954/pexels-photo-209954.jpeg"
 readingTime: 5
 pubDate: 2026-10-19
 sport: football

@@ -3,7 +3,7 @@ title: "Next Gen ATP Finals Day 3: Kumstat (3-0, 0 sets lost) and Landaluce (3-0
 subtitle: "Czech sixth seed Jan Kumstat dropped only eight games across three Blue Group matches while top seed Martin Landaluce swept Red Group by beating Federico Cina 4-1, 4-2, 4-2."
 category: "tennis"
 excerpt: "Rei Sakamoto joins Kumstat out of Blue Group at 2-1 while Darwin Blanch defeated Joel Schwaerzler at 2-1 on Friday to set Saturday semifinals: Landaluce vs Sakamoto and Kumstat vs Blanch."
-image: "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg"
+image: "https://images.unsplash.com/photo-1751275061697-0f3aede33696"
 readingTime: 5
 pubDate: 2026-12-11
 sport: "tennis"

@@ -3,7 +3,7 @@ title: "Premier League: Manchester City lead by three points into Matchweek 7 ch
 subtitle: "City stand 6-0-0 on 18 points. Arsenal trail by three. Coventry's 4-1 win over Newcastle wrapped Matchweek 6."
 category: "Desk"
 excerpt: "Premier League table confirmed with City on 18 points, Arsenal on 15, and Brighton on 13. Matchweek 7 begins Saturday 17 October."
-image: "https://images.pexels.com/photos/3621168/pexels-photo-3621168.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/262524/pexels-photo-262524.jpeg"
 readingTime: 5
 pubDate: 2026-10-14
 sport: soccer

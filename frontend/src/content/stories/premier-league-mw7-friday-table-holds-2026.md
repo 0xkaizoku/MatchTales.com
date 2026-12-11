@@ -3,7 +3,7 @@ title: "Premier League table holds on Friday. Matchweek 7 starts Saturday"
 subtitle: "City remain on 18 points. No league match is listed for 16 October."
 category: "Desk"
 excerpt: "NBC and Match XI still print City 18, Arsenal 15, Brighton 13. Saturday opens with Everton against Chelsea at 12:30 BST. City host Ipswich at 15:00 BST."
-image: "https://images.pexels.com/photos/60778/pexels-photo-60778.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/3621104/pexels-photo-3621104.jpeg"
 readingTime: 5
 pubDate: 2026-10-16
 sport: soccer

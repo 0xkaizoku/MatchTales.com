@@ -3,7 +3,7 @@ title: "WNBA Finals Game 2: Dream return to Chase Center, series 1-0"
 subtitle: "Tip is 8:00 p.m. ET on USA, Peacock and CNBC. No score is posted. Game 1 was Valkyries 68, Dream 64."
 category: "Desk"
 excerpt: "Golden State lead the WNBA Finals 1-0 after a 68-64 win on Saturday. Game 2 is Monday at Chase Center. The game has not been played."
-image: "https://images.pexels.com/photos/1462637/pexels-photo-1462637.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4"
 readingTime: 5
 pubDate: 2026-10-19
 sport: basketball

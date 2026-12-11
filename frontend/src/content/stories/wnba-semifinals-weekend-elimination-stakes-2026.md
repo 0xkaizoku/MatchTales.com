@@ -3,7 +3,7 @@ title: "WNBA semifinals: Dream and Valkyries push Liberty and Aces to the brink"
 subtitle: "Lower seeds take commanding 2-0 leads into elimination weekend as reigning finalists fight for survival."
 category: "Desk"
 excerpt: "WNBA playoff picture reaches maximum drama. Atlanta and Golden State stand one victory away from the 2026 WNBA Finals."
-image: "https://images.pexels.com/photos/2385479/pexels-photo-2385479.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1752757/pexels-photo-1752757.jpeg"
 readingTime: 5
 pubDate: 2026-10-10
 sport: basketball

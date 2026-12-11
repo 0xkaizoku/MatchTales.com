@@ -3,7 +3,7 @@ title: "Bermuda opens: Round 1 tees off at Port Royal"
 subtitle: "120 players chase 500 FedExCup points in Southampton. Adam Schenk defends his title."
 category: "Desk"
 excerpt: "The Butterfield Bermuda Championship began Thursday morning along the Atlantic coastline. Defending champion Adam Schenk leads the 120-player field."
-image: "https://images.pexels.com/photos/114973/pexels-photo-114973.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1325656/pexels-photo-1325656.jpeg"
 readingTime: 4
 pubDate: 2026-10-22
 sport: golf

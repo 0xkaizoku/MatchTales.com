@@ -3,7 +3,7 @@ title: "Smotherman shoots 26 under to win Bank of Utah Championship"
 subtitle: "Maiden PGA Tour title in his 100th start. 258 tournament record. Ghim finishes two back."
 category: "Desk"
 excerpt: "Austin Smotherman carded a final-round 68 to finish at 26-under 258 at Black Desert Resort, earning his first PGA Tour victory and leaping to 51st in FedExCup Fall standings."
-image: "https://images.pexels.com/photos/1325756/pexels-photo-1325756.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/114972/pexels-photo-114972.jpeg"
 readingTime: 5
 pubDate: 2026-10-06
 sport: golf

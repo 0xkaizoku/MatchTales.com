@@ -3,7 +3,7 @@ title: "Dubai 54 holes: Hatton leads on 207 as Perez chases; Chacarra 68 ties Mc
 subtitle: "Tyrrell Hatton's third-round 68 earns a one-shot lead over Victor Perez, while Eugenio Chacarra's 68 ties Rory McIlroy (72) at five under entering Sunday."
 category: "Match Report"
 excerpt: "Round 3 complete: Hatton 207 (-9) leads Perez 208 (-8) and Lindberg 210 (-6). McIlroy (72) and Chacarra (68) share fourth at 211 (-5) ahead of Sunday's finale."
-image: "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/2828723/pexels-photo-2828723.jpeg"
 readingTime: 4
 pubDate: 2026-11-14
 sport: golf

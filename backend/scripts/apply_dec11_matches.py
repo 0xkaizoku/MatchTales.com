@@ -38,6 +38,7 @@ nba1["story"] = (
     "Both clubs subsequently entered Emirates NBA Cup knockout action later that week: Atlanta knocked off Philadelphia 107-98 on 4 December, while Memphis topped Portland 102-88 before falling 109-91 to San Antonio in Tuesday December 8 semifinals."
 )
 nba1["resultSummary"] = "FINAL (1 Dec): Sixers 103, Grizzlies 97 (Maxey 29, 15-2 closing run)."
+nba1["image"] = "https://images.unsplash.com/photo-1519861531473-9200262188bf"
 save_match("nba-grizzlies-at-sixers-dec01-2026.json", nba1)
 
 # 2. Close brentford-vs-arsenal-mw13-2026.json -> FINISHED 1-1
@@ -73,6 +74,7 @@ bre_ars["resultSummary"] = "FINAL (2 Dec MW13): Brentford 1-1 Arsenal (Eze 29, O
 bre_ars["sources"] = [
     {"name": "FootballWebPages / EPLMatches: Brentford 1-1 Arsenal MW13 Report", "url": "https://www.premierleague.com/fixtures"}
 ]
+bre_ars["image"] = "https://images.unsplash.com/photo-1556152352-8edad147cc21"
 save_match("brentford-vs-arsenal-mw13-2026.json", bre_ars)
 
 # 3. Close chiefs-at-rams-tnf-week13-2026.json -> FINISHED 17-10 Chiefs
@@ -108,6 +110,7 @@ kc_lar["resultSummary"] = "FINAL (3 Dec TNF): Chiefs 17, Rams 10 (Stafford held 
 kc_lar["sources"] = [
     {"name": "StatMuse / Flashscore: Chiefs 17, Rams 10 TNF Box Score", "url": "https://www.nfl.com/"}
 ]
+kc_lar["image"] = "https://images.unsplash.com/photo-1557174949-3b1f5b2e8fac"
 save_match("chiefs-at-rams-tnf-week13-2026.json", kc_lar)
 
 # 4. Close nba-cup-quarterfinals-bracket-preview-2026.json -> FINISHED (QF 4-5 Dec + Semis 8 Dec)
@@ -140,6 +143,7 @@ cup_qf["keyPlayers"] = [
 ]
 cup_qf["headToHead"] = "4-8 December 2026. Emirates NBA Cup Quarterfinals & Semifinals. Complete."
 cup_qf["resultSummary"] = "COMPLETE: Semis Celtics 111-97 Hawks, Spurs 109-91 Grizzlies -> Dec 11 Final in Indianapolis."
+cup_qf["image"] = "https://images.unsplash.com/photo-1608245449230-4ac19066d2d0"
 save_match("nba-cup-quarterfinals-bracket-preview-2026.json", cup_qf)
 
 # 5. Close hero-world-challenge-albany-preview-2026.json -> FINISHED Dec 6
@@ -179,6 +183,7 @@ hwc["sources"] = [
     {"name": "PGA Tour / StatSniper: 2026 Hero World Challenge Final Leaderboard (-22 Scheffler)", "url": "https://www.pgatour.com/"},
     {"name": "FindYourFairways / The Star: Joaquin Niemann Wins 122nd Australian Open in Playoff", "url": "https://www.europeantour.com/dpworld-tour/"}
 ]
+hwc["image"] = "https://images.unsplash.com/photo-1747321757315-ceab5c6d328f"
 save_match("hero-world-challenge-albany-preview-2026.json", hwc)
 
 # 6. Close abu-dhabi-gp-yas-marina-finale-2026.json -> FINISHED Dec 6
@@ -224,6 +229,7 @@ ad["sources"] = [
     {"name": "Formula 1 Official / Crash.net: 2026 Abu Dhabi GP Full Classification & Standings", "url": "https://www.formula1.com/"},
     {"name": "Grande Premio / CoffeeCorner: Russell 294 & Red Bull 485 vs McLaren 484 Final Table", "url": "https://www.crash.net/f1"}
 ]
+ad["image"] = "https://images.unsplash.com/photo-1614949194403-9602bdc14a3a"
 save_match("abu-dhabi-gp-yas-marina-finale-2026.json", ad)
 
 # 7. Update next-gen-atp-finals-reggio-calabria-2026.json for confirmed Sat Dec 12 Semifinals
@@ -258,6 +264,7 @@ ng["sources"] = [
     {"name": "ATP Tour / Flashscore / NextGenATPFinals: Reggio Calabria Semifinals Lineup & Schedule", "url": "https://www.atptour.com/"},
     {"name": "ProTennisLive: Dec 9-11 Blue & Red Group Complete Results", "url": "https://www.nextgenatpfinals.com/en"}
 ]
+ng["image"] = "https://images.unsplash.com/photo-1622163642998-1ea32b0bbc67"
 save_match("next-gen-atp-finals-reggio-calabria-2026.json", ng)
 
 # 8. NEW TONIGHT (11 Dec): nba-cup-final-spurs-vs-celtics-dec11-2026.json
@@ -302,7 +309,7 @@ nba_final = {
     "awayScore": None,
     "marquee": True,
     "liveMinute": None,
-    "image": "https://images.pexels.com/photos/1752757/pexels-photo-1752757.jpeg",
+    "image": "https://images.unsplash.com/photo-1752166672813-73212ec588d3",
     "decidedBy": None,
     "homePen": None,
     "awayPen": None,
@@ -363,7 +370,7 @@ gti = {
     "awayScore": None,
     "marquee": False,
     "liveMinute": None,
-    "image": "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg",
+    "image": "https://images.unsplash.com/photo-1730372683766-809f2a1cd99f",
     "decidedBy": None,
     "homePen": None,
     "awayPen": None,
@@ -429,7 +436,7 @@ min_ne = {
     "awayScore": 10,
     "marquee": True,
     "liveMinute": None,
-    "image": "https://images.pexels.com/photos/209954/pexels-photo-209954.jpeg",
+    "image": "https://images.unsplash.com/photo-1566577739112-5180d4bf9390",
     "decidedBy": "regular",
     "homePen": None,
     "awayPen": None,
@@ -489,7 +496,7 @@ ars_rma = {
     "awayScore": 4,
     "marquee": True,
     "liveMinute": None,
-    "image": "https://images.pexels.com/photos/1171084/pexels-photo-1171084.jpeg",
+    "image": "https://images.unsplash.com/photo-1556202696-757728f6d972",
     "decidedBy": "regular",
     "homePen": None,
     "awayPen": None,
@@ -549,7 +556,7 @@ mci_che = {
     "awayScore": None,
     "marquee": True,
     "liveMinute": None,
-    "image": "https://images.pexels.com/photos/399187/pexels-photo-399187.jpeg",
+    "image": "https://images.unsplash.com/photo-1646643508957-088fe0eac722",
     "decidedBy": None,
     "homePen": None,
     "awayPen": None,
@@ -610,7 +617,7 @@ buf_gb = {
     "awayScore": None,
     "marquee": True,
     "liveMinute": None,
-    "image": "https://images.pexels.com/photos/1884574/pexels-photo-1884574.jpeg",
+    "image": "https://images.unsplash.com/photo-1566349872260-a1d88307b698",
     "decidedBy": None,
     "homePen": None,
     "awayPen": None,

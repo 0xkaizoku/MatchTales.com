@@ -3,7 +3,7 @@ title: "Derby weekend looms: Matchweek 8 opens Friday at Portman Road"
 subtitle: "Ipswich host Forest on Friday before Chelsea face Spurs on Saturday. Manchester City lead on 21 points."
 category: "Desk"
 excerpt: "Premier League action resumes Friday with Ipswich Town against Nottingham Forest. Manchester City hold a three-point lead over Arsenal."
-image: "https://images.pexels.com/photos/8007514/pexels-photo-8007514.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1599158150601-1417ebbaafdd"
 readingTime: 5
 pubDate: 2026-10-22
 sport: soccer

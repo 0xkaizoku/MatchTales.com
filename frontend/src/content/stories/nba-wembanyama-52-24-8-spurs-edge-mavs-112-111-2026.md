@@ -3,7 +3,7 @@ title: "NBA: Wembanyama posts 52 points, 24 rebounds, 8 blocks as Spurs edge Mav
 subtitle: "First 50-20-5 block night since Bob McAdoo in 1974, sealed by a free throw with 24.2 seconds left."
 category: "Desk"
 excerpt: "Victor Wembanyama set career highs of 52 points and 24 rebounds and added eight blocks as San Antonio beat Dallas 112-111 on Wednesday night."
-image: "https://images.pexels.com/photos/1337386/pexels-photo-1337386.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/358042/pexels-photo-358042.jpeg"
 readingTime: 5
 pubDate: 2026-11-06
 sport: basketball

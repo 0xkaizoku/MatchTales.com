@@ -3,7 +3,7 @@ title: "No Formula 1 session on Friday. Austin is one week away"
 subtitle: "Antonelli 340, Russell 238. Mercedes 578. The United States Grand Prix has not been run."
 category: "Desk"
 excerpt: "RacingNews365 still prints Antonelli 102 points clear of Russell. The COTA weekend is 23-25 October. Friday 16 October has no Grand Prix session."
-image: "https://images.pexels.com/photos/210182/pexels-photo-210182.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1750019485484-4c5481f6021b"
 readingTime: 4
 pubDate: 2026-10-16
 sport: f1

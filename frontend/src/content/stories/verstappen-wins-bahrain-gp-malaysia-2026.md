@@ -3,7 +3,7 @@ title: "Verstappen wins at Sepang. Antonelli leads by 84."
 subtitle: "Bahrain Grand Prix in Malaysia, Sunday 4 October, 55 laps. Russell retired. Hamilton finished third."
 category: "Desk"
 excerpt: "Max Verstappen won from pole in 1:47:14.808, his first win of 2026. Kimi Antonelli was second, 2.307 seconds back, and leads the championship 320 to George Russell's 236."
-image: "https://images.pexels.com/photos/12802/pexels-photo-12802.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1789123472411-8dfd5c149bf0"
 readingTime: 5
 pubDate: 2026-10-05
 sport: f1

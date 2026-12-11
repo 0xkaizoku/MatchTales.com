@@ -3,7 +3,7 @@ title: "NFL Week 4 Kickoff: 49ers host Rams at Levi's Stadium in Thursday Night 
 subtitle: "NFC West rivals collide on short rest as Brock Purdy and Matthew Stafford battle for early divisional supremacy."
 category: "Desk"
 excerpt: "San Francisco and the Los Angeles Rams open NFL Week 4 tonight at Levi's Stadium in a high-stakes divisional battle on Thursday Night Football."
-image: "https://images.unsplash.com/photo-1566577739112-5184e6ac4a4e?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.pexels.com/photos/1618210/pexels-photo-1618210.jpeg"
 readingTime: 4
 pubDate: 2026-10-01
 sport: football

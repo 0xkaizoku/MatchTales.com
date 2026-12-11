@@ -3,7 +3,7 @@ title: "Shanghai Masters Round of 32: An open draw after Novak Djokovic's seismi
 subtitle: "Hubert Hurkacz's straight-sets upset reshapes the tournament as Zverev and Shelton seek the title."
 category: "Desk"
 excerpt: "Rolex Shanghai Masters official draw moves into the third round following Hurkacz's historic 6-4, 6-3 victory over Djokovic."
-image: "https://images.pexels.com/photos/209905/pexels-photo-209905.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1554068865-24cecd4e34b8"
 readingTime: 5
 pubDate: 2026-10-10
 sport: tennis

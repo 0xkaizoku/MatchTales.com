@@ -3,7 +3,7 @@ title: "WNBA Finals Game 4: Dream chase first crown as Valkyries face eliminatio
 subtitle: "Atlanta holds a 2-1 lead following a 97-71 Game 3 rout. Angel Reese aims for fourth straight double-double."
 category: "Desk"
 excerpt: "Atlanta stands one win away from their first WNBA championship. Golden State must win Game 4 on the road to keep their title hopes alive."
-image: "https://images.pexels.com/photos/1462638/pexels-photo-1462638.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/1752757/pexels-photo-1752757.jpeg"
 readingTime: 5
 pubDate: 2026-10-23
 sport: basketball

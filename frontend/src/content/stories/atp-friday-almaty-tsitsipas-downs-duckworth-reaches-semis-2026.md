@@ -3,7 +3,7 @@ title: "Tsitsipas powers into Almaty semifinals: Bublik edges Khachanov"
 subtitle: "Stefanos Tsitsipas dispatched James Duckworth 6-3, 6-4. Alexander Bublik rallied in two tiebreaks."
 category: "Desk"
 excerpt: "Tsitsipas reached the Almaty semifinals with a 6-3, 6-4 victory over Duckworth. Bublik rallied past Khachanov in three sets to set up a clash with the Greek."
-image: "https://images.pexels.com/photos/209841/pexels-photo-209841.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff"
 readingTime: 5
 pubDate: 2026-10-23
 sport: tennis

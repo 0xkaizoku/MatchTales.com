@@ -3,7 +3,7 @@ title: "WNBA semis are still 1-0. Game 2 has no verified final."
 subtitle: "Dream 92, Liberty 82. Valkyries 71, Aces 60. Wednesday's Game 2 is on the schedule and not on the box score."
 category: "Desk"
 excerpt: "Basketball-Reference, ESPN and StatMuse still show Game 2 without a score. The 86-80 and 83-74 lines are not on those boards."
-image: "https://images.pexels.com/photos/2385479/pexels-photo-2385479.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.unsplash.com/photo-1518063319789-7217e6706b04"
 readingTime: 5
 pubDate: 2026-10-08
 sport: basketball

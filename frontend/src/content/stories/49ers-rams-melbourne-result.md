@@ -3,7 +3,7 @@ title: "49ers 27, Rams 7: 100,021 at the MCG, Purdy three touchdowns"
 subtitle: "First regular-season NFL game in Australia. Stafford pulled late. San Francisco enjoyed the week."
 category: "Mini blog"
 excerpt: "Thursday night in the United States, Friday morning in Melbourne. The score is 27-7. The crowd was 100,021."
-image: "https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=1600&h=900&q=80"
+image: "https://images.pexels.com/photos/1618200/pexels-photo-1618200.jpeg"
 readingTime: 5
 pubDate: 2026-09-11
 sport: football

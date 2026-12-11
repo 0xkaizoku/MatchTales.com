@@ -3,7 +3,7 @@ title: "ATP Vienna round of 16: Carlos Alcaraz sweeps Matteo Berrettini into Aus
 subtitle: "World No. 2 fires 28 winners and faces zero break points in clinical 6-3, 6-4 victory at Wiener Stadthalle."
 category: "Desk"
 excerpt: "Carlos Alcaraz produced a masterclass in indoor hard-court precision on Thursday, sweeping past Matteo Berrettini to reach the Vienna quarter-finals."
-image: "https://images.pexels.com/photos/209841/pexels-photo-209841.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop"
+image: "https://images.pexels.com/photos/209977/pexels-photo-209977.jpeg"
 readingTime: 5
 pubDate: 2026-10-29
 sport: tennis

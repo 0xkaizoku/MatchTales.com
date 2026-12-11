@@ -3,7 +3,7 @@ title: "Emirates NBA Cup Quarterfinals locked: Hawks shock Celtics 87-86 and Buc
 subtitle: "Jalen Johnson double-double flips a 15-point Boston lead in group finale, finalizing single-elimination matchups starting December 4."
 category: "basketball"
 excerpt: "Atlanta rally past Boston 87-86 on Friday Cup finale night while Milwaukee stop Oklahoma City 119-111 on Saturday, setting Dec 4-5 quarterfinals."
-image: "https://images.pexels.com/photos/1752757/pexels-photo-1752757.jpeg"
+image: "https://images.unsplash.com/photo-1504450758481-7338eba7524a"
 readingTime: 5
 pubDate: 2026-11-29
 sport: "basketball"
