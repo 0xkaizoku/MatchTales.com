@@ -35,7 +35,10 @@ def verify_all():
     ok &= check("sports.ts SPORT_SLUGS order", "['basketball', 'football', 'tennis', 'soccer', 'golf', 'f1']" in sports)
     ok &= check("sports.ts basketball Spurs-Celtics Hinkle", "Spurs (20-5) vs Celtics (16-8)" in sports)
     ok &= check("sports.ts football Vikings 10-9 Patriots", "Vikings 10-9 Patriots" in sports)
-    ok &= check("sports.ts tennis Kumstat & Landaluce 3-0", "Kumstat 3-0" in sports and "Landaluce 3-0" in sports)
+    ok &= check(
+        "sports.ts tennis Kumstat, Landaluce, Sakamoto, Blanch Semis",
+        all(s in sports for s in ("Martin Landaluce (3-0)", "Rei Sakamoto (2-1)", "Jan Kumstat (3-0", "Darwin Blanch (2-1")),
+    )
     ok &= check("sports.ts soccer UCL & PL 31/27", "Real Madrid 4-2 Arsenal" in sports and "Arsenal 31, City 27" in sports)
     ok &= check("sports.ts golf Grant Thornton & Scheffler -22", "Grant Thornton Invitational" in sports and "Scheffler -22" in sports)
     ok &= check("sports.ts f1 Verstappen & RB 485-484", "Red Bull 485, McLaren 484" in sports)
@@ -97,6 +100,18 @@ def verify_all():
         for lb in m.get("leaderboard", []):
             ok &= check(f"{fn} leaderboardRow strings", all(isinstance(lb.get(k, ""), str) for k in ("pos", "name", "score", "note")))
         ok &= check(f"{fn} no em-dash or double-hyphen", "\u2014" not in raw and "--" not in raw)
+        if fn in (
+            "brentford-vs-arsenal-mw13-2026.json",
+            "chiefs-at-rams-tnf-week13-2026.json",
+            "nba-cup-quarterfinals-bracket-preview-2026.json",
+            "hero-world-challenge-albany-preview-2026.json",
+            "abu-dhabi-gp-yas-marina-finale-2026.json",
+        ):
+            ok &= check(f"{fn} closed without 'Upcoming' copy", "Upcoming" not in raw and "upcoming." not in raw.lower())
+        if fn == "next-gen-atp-finals-reggio-calabria-2026.json":
+            ok &= check("Next Gen Semis include Landaluce, Sakamoto, Kumstat, Blanch", all(n in raw for n in ("Landaluce", "Sakamoto", "Kumstat", "Blanch")))
+        if fn == "bills-at-packers-snf-week14-2026.json":
+            ok &= check("Week 14 NFL kickoffs accurate (Chiefs 1:00 PM ET, Rams-49ers 4:25 PM ET)", "1:00 PM ET" in raw and "4:25 PM ET" in raw)
 
     # Ensure zero stale UPCOMING dec 1-10 matches remain!
     stale_upcoming = []

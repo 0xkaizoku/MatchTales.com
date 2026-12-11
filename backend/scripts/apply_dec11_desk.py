@@ -13,7 +13,7 @@ new_clock = (
     "*   **Site clock:** editorial today is `2026-12-11` in `frontend/src/data/sports.ts` (`SITE_TODAY`). "
     "Basketball: NBA Cup Championship tonight Fri 11 Dec 8:00 PM ET Prime Video at Hinkle Fieldhouse (Indianapolis): Spurs (20-5) vs Celtics (16-8) after Dec 8 Semifinals (Celtics 111-97 Hawks on Tatum 33/10, Spurs 109-91 Grizzlies on Wembanyama 35/14) and Dec 4-5 QFs (Spurs 129-122 Mavs, Hawks 107-98 Sixers, Celtics 117-103 Pistons, Grizzlies 102-88 Blazers). "
     "Football: NFL Week 14 TNF Final (10 Dec): Vikings 10-9 Patriots (Jordan Mason 3-yd TD, Jacob Thomas late INT; MIN 10-3, NE 7-6); Week 13 Finals: Chiefs 17-10 Rams (TNF 3 Dec), Steelers 13-10 Texans (SNF 6 Dec), Patriots 26-24 Bills, 49ers 33-23 Giants (SF 11-1), Cardinals 39-38 Eagles, Browns 27-10 Bengals, Broncos 41-10 Dolphins, Lions 20-12 Falcons, Seahawks 36-10 Cowboys (MNF 7 Dec); Sun 13 Dec Week 14: Bills (10-2) at Packers (7-5) SNF, Rams at 49ers (11-1), Chiefs (9-3) at Bengals. "
-    "Tennis: Next Gen ATP Finals 9-13 Dec (Reggio Calabria): Blue Group Dec 9-11 Jan Kumstat 3-0 (no sets dropped, 8 games lost) & Rei Sakamoto 2-1 into Sat SF; Red Group Martin Landaluce 3-0 (d Schwaerzler 4-1 4-2 4-2, Blanch 4-1 4-2 4-3(4), Cina 4-1 4-2 4-2), Blanch vs Schwaerzler decisive; Italy Davis Cup 4-peat stands. "
+    "Tennis: Next Gen ATP Finals 9-13 Dec (Reggio Calabria): Blue Group Dec 9-11 Jan Kumstat 3-0 (no sets dropped, 8 games lost) & Rei Sakamoto 2-1; Red Group Martin Landaluce 3-0 (d Schwaerzler 4-1 4-2 4-2, Blanch 4-1 4-2 4-3(4), Cina 4-1 4-2 4-2) & Darwin Blanch 2-1 (d Schwaerzler Dec 11) into Sat Dec 12 Semifinals (Landaluce vs Sakamoto 7 PM CET, Kumstat vs Blanch NB 8:30 PM CET); Italy Davis Cup 4-peat stands. "
     "Soccer: UCL MD6 (8-9 Dec): Real Madrid 4-2 Arsenal (18/18 pts, Mbappe 2), Barcelona 2-1 Man City (15 pts), Bayern 3-5 Slavia Prague, Liverpool 1-2 Porto, Dortmund 2-1 Inter, Villa 1-1 PSG, Man Utd 1-1 Leipzig; PL after MW14: Arsenal 31, Man City 27, Liverpool 25, Brighton 24, Leeds 23, Brentford 22, Chelsea 22 (Chelsea 3-0 Liverpool, Spurs 1-1 Arsenal, Brentford 1-1 City; MW13 Brentford 1-1 Arsenal, Coventry 2-0 Ipswich); MW15 Sat 12 Dec Liverpool-Leeds & Man City-Chelsea, Sun 13 Dec Arsenal-Bournemouth. "
     "Golf: Grant Thornton Invitational Round 1 today Dec 11-13 (Tiburon FL, $4.1M 16 PGA/LPGA mixed teams); Dec 3-6 Finals: Scottie Scheffler -22 (266) won 3rd Hero World Challenge over Cameron Young -20 (Michael Brennan T9 -10, Tiger Woods 19th +12/300), Joaquin Niemann -14 won Australian Open playoff over Ryo Hisatsune (63) at Kingston Heath. "
     "Formula 1: 2026 Season Complete after Dec 6 Abu Dhabi GP Finale: Max Verstappen won (1:27:36.635) ahead of Oscar Piastri (+1.672s) and Champion Kimi Antonelli (+2.315s); Norris P5 (5s pen); Final Drivers: Antonelli 442, Verstappen 341, Russell 294, Norris 284, Hamilton 283, Leclerc 262, Piastri 200; Constructors: Mercedes 736, Ferrari 545, Red Bull 485, McLaren 484."
@@ -86,8 +86,8 @@ export const SPORTS: SportMeta[] = [
     label: 'Tennis',
     short: 'Tennis',
     href: '/sport/tennis',
-    tagline: "Next Gen ATP Finals in Reggio Calabria (Dec 9-13): Kumstat, Sakamoto, and Landaluce clinch Saturday semifinals.",
-    liveNow: "Reggio Calabria Round Robin (9-11 Dec): Jan Kumstat 3-0 (0 sets lost, 8 games dropped) and Rei Sakamoto 2-1 out of Blue; Martin Landaluce 3-0 (d Cina 4-1, 4-2, 4-2) wins Red; Blanch vs Schwaerzler decides final spot.",
+    tagline: "Next Gen ATP Finals in Reggio Calabria (Dec 9-13): Kumstat, Sakamoto, Landaluce, and Blanch set Saturday semifinals.",
+    liveNow: "Reggio Calabria Semis Sat 12 Dec: Martin Landaluce (3-0) vs Rei Sakamoto (2-1) 7 PM CET; Jan Kumstat (3-0, 0 sets lost) vs Darwin Blanch (2-1, d Schwaerzler Dec 11) NB 8:30 PM CET.",
     accent: 'sky',
     hue: '198 88% 45%',
     pulse: "NEXT GEN ATP FINALS DAY 3: KUMSTAT & LANDALUCE GO 3-0 INTO SATURDAY REGGIO CALABRIA SEMIFINALS",
@@ -229,7 +229,7 @@ desk_data["usOpenQF"] = [
 ]
 desk_data["usOpenQF"].extend([
     {"draw": "Next Gen Blue Group", "p1": "Jan Kumstat", "p2": "Rei Sakamoto", "status": "BOTH INTO SAT SF: Kumstat 3-0 (0 sets lost, only 8 games dropped; d Sakamoto 4-1, 4-1, 4-1); Sakamoto 2-1"},
-    {"draw": "Next Gen Red Group", "p1": "Martin Landaluce", "p2": "Federico Cina", "status": "DAY 3 (11 Dec): Landaluce 3-0 (d Cina 4-1, 4-2, 4-2) wins group; Blanch & Schwaerzler battle for 2nd"},
+    {"draw": "Next Gen Red Group", "p1": "Martin Landaluce", "p2": "Darwin Blanch", "status": "BOTH INTO SAT SF: Landaluce 3-0 (d Cina 4-1, 4-2, 4-2); Blanch 2-1 (d Schwaerzler Dec 11); Sat SF vs Sakamoto & Kumstat"},
 ])
 
 raw_desk = json.dumps(desk_data, ensure_ascii=False, indent=2) + "\n"

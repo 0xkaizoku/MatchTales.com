@@ -290,91 +290,91 @@ export const STORY_I18N: Record<string, LocMap> = {
     "fr": {
       "title": "Next Gen ATP Finals J3 : Kumstat (3-0, 0 set perdu) et Landaluce (3-0) foncent en demi-finales",
       "subtitle": "Le Tcheque Jan Kumstat n'a concede que huit jeux en trois matchs tandis que Landaluce a domine Federico Cina 4-1, 4-2, 4-2.",
-      "excerpt": "Rei Sakamoto (2-1) accompagne Kumstat dans le groupe Bleu pendant que Blanch et Schwaerzler visent le dernier billet samedi.",
+      "excerpt": "Rei Sakamoto (2-1) accompagne Kumstat dans le groupe Bleu tandis que Darwin Blanch (2-1) a battu Joel Schwaerzler pour fixer les demis Landaluce-Sakamoto et Kumstat-Blanch samedi.",
       "body": [
         "La phase de groupes a Reggio de Calabre (9-13 decembre) a offert un exploit historique avec le Tcheque Jan Kumstat, premier joueur a atteindre les demi-finales sans perdre un set ni ceder plus de huit jeux au total.",
         "Kumstat (3-0) a ecarte Rei Sakamoto 4-1, 4-1, 4-1, Moise Kouame 4-0, 4-1, 4-2 et Pierluigi Basile 4-1, 4-0, 4-1 ; Sakamoto (2-1) l'accompagne apres avoir battu Kouame 4-3(4), 4-2, 4-1 vendredi.",
-        "Dans le groupe Rouge, la tete de serie n°1 Martin Landaluce a boucle un parfait 3-0 en battant Federico Cina 4-1, 4-2, 4-2 apres Schwaerzler et Blanch."
+        "Dans le groupe Rouge, Martin Landaluce (3-0) a battu Federico Cina 4-1, 4-2, 4-2 vendredi apres Schwaerzler et Blanch, tandis que l'Americain Darwin Blanch (2-1) a pris la 2e place contre Schwaerzler pour fixer samedi 12 decembre les demis Landaluce-Sakamoto (19h00 CET) et Kumstat-Blanch (pas avant 20h30 CET)."
       ]
     },
     "es": {
       "title": "Next Gen ATP Finals Dia 3: Kumstat (3-0 sin ceder sets) y Landaluce (3-0) vuelan a semifinales",
       "subtitle": "El checo Jan Kumstat solo cedio ocho juegos en tres duelos y Martin Landaluce barrio a Federico Cina 4-1, 4-2, 4-2.",
-      "excerpt": "Rei Sakamoto avanza junto a Kumstat por el Grupo Azul mientras Blanch y Schwaerzler deciden el ultimo cupo en Reggio Calabria.",
+      "excerpt": "Rei Sakamoto avanza junto a Kumstat por el Grupo Azul y Darwin Blanch (2-1) vencio a Joel Schwaerzler el viernes para definir las semifinales Landaluce-Sakamoto y Kumstat-Blanch.",
       "body": [
         "La fase de grupos en Reggio Calabria (9-13 de diciembre) dejo una marca historica de Jan Kumstat al avanzar invicto (3-0) sin ceder un solo set y perdiendo apenas ocho juegos en todo el grupo.",
         "En el Grupo Azul, Kumstat supero a Rei Sakamoto (4-1, 4-1, 4-1), Moise Kouame (4-0, 4-1, 4-2) y Pierluigi Basile (4-1, 4-0, 4-1), mientras Sakamoto (2-1) vencio el viernes a Kouame 4-3(4), 4-2, 4-1 para pasar segundo.",
-        "En el Grupo Rojo, Martin Landaluce firmo un pleno 3-0 derrotando a Joel Schwaerzler, Darwin Blanch y este viernes a Federico Cina por 4-1, 4-2, 4-2 rumbo al sabado."
+        "En el Grupo Rojo, Martin Landaluce firmo un pleno 3-0 ante Federico Cina (4-1, 4-2, 4-2), mientras Darwin Blanch (2-1) derroto a Joel Schwaerzler el viernes para sellar las semifinales del sabado 12 de diciembre: Landaluce vs Sakamoto (19:00 CET) y Kumstat vs Blanch (no antes de las 20:30 CET)."
       ]
     },
     "de": {
       "title": "Next Gen ATP Finals Tag 3: Kumstat (3-0 ohne Satzverlust) und Landaluce (3-0) im Halbfinale",
       "subtitle": "Der Tscheche Jan Kumstat gab in drei Partien nur acht Spiele ab, waehrend Top-Favorit Landaluce gegen Federico Cina 4:1, 4:2, 4:2 siegte.",
-      "excerpt": "Rei Sakamoto folgt Kumstat mit 2-1 aus der Blauen Gruppe; Blanch und Schwaerzler duellieren sich um das vierte Halbfinalticket.",
+      "excerpt": "Rei Sakamoto folgt Kumstat mit 2-1 aus der Blauen Gruppe; Darwin Blanch besiegte Joel Schwaerzler am Freitag (2-1) fuer die Halbfinals Landaluce-Sakamoto und Kumstat-Blanch.",
       "body": [
         "Die Gruppenphase in Reggio Calabria (9.-13. Dezember) lieferte historische Dominanz durch den Tschechen Jan Kumstat, der ohne Satzverlust und mit nur acht abgegebenen Spielen das Halbfinale erreichte.",
         "Kumstat bezwang Rei Sakamoto (4:1, 4:1, 4:1), Moise Kouame (4:0, 4:1, 4:2) und Pierluigi Basile (4:1, 4:0, 4:1); Sakamoto qualifizierte sich am Freitag mit 4:3(4), 4:2, 4:1 gegen Kouame als Gruppenzweiter.",
-        "In der Roten Gruppe machte Martin Landaluce mit einem 4:1, 4:2, 4:2 ueber Federico Cina nach Siegen ueber Schwaerzler und Blanch den 3-0-Durchmarsch perfekt."
+        "In der Roten Gruppe machte Martin Landaluce mit 4:1, 4:2, 4:2 ueber Federico Cina den 3-0-Durchmarsch perfekt, waehrend Darwin Blanch (2-1) gegen Joel Schwaerzler Platz zwei holte: Am Samstag stehen Landaluce gegen Sakamoto (19:00 Uhr MEZ) sowie Kumstat gegen Blanch (nicht vor 20:30 Uhr MEZ) an."
       ]
     },
     "it": {
       "title": "Next Gen ATP Finals Day 3: Kumstat (3-0 senza set persi) e Landaluce (3-0) volano in semifinale",
       "subtitle": "Il ceco Jan Kumstat ha concesso appena otto game in tre gare mentre la testa di serie n.1 Landaluce ha superato Federico Cina 4-1, 4-2, 4-2.",
-      "excerpt": "Rei Sakamoto passa con Kumstat nel Blu; Blanch e Schwaerzler si contendono l'ultimo pass verso sabato a Reggio Calabria.",
+      "excerpt": "Rei Sakamoto passa con Kumstat nel Blu, mentre Darwin Blanch (2-1) supera Joel Schwaerzler venerdi e lancia le semifinali di sabato Landaluce-Sakamoto e Kumstat-Blanch.",
       "body": [
         "I gironi di Reggio Calabria al PalaCalafiore (9-13 dicembre) hanno incoronato l'impresa record di Jan Kumstat, capace di centrare la semifinale da imbattuto senza cedere set e perdendo solo otto game.",
         "Nel Gruppo Blu Kumstat (3-0) ha regolato Rei Sakamoto, Moise Kouame e Pierluigi Basile, mentre Sakamoto (2-1) ha staccato il pass battendo Kouame 4-3(4), 4-2, 4-1.",
-        "Nel Gruppo Rosso Martin Landaluce ha chiuso a punteggio pieno 3-0 piegando venerdi Federico Cina per 4-1, 4-2, 4-2 dopo i successi su Schwaerzler e Blanch."
+        "Nel Gruppo Rosso Martin Landaluce ha chiuso 3-0 su Federico Cina (4-1, 4-2, 4-2), mentre lo statunitense Darwin Blanch (2-1) ha battuto Joel Schwaerzler per conquistare le semifinali di sabato 12 dicembre: Landaluce-Sakamoto alle 19:00 CET e Kumstat-Blanch non prima delle 20:30 CET."
       ]
     },
     "pl": {
       "title": "Next Gen ATP Finals Dzien 3: Kumstat (3-0 bez straty seta) i Landaluce (3-0) w polfinale",
       "subtitle": "Czech Jan Kumstat oddal zaledwie osiem gemow w trzech meczach, a najwyzej rozstawiony Landaluce pokonal Federico Cine 4-1, 4-2, 4-2.",
-      "excerpt": "Rei Sakamoto awansowal u boku Kumstata z Grupy Niebieskiej, a Blanch ze Schwaerzlerem walcza o ostatnie miejsce na sobote.",
+      "excerpt": "Rei Sakamoto awansowal u boku Kumstata z Grupy Niebieskiej, a Darwin Blanch (2-1) pokonal Joela Schwaerzlera w piatek, ustalajac sobotnie polfinaly Landaluce-Sakamoto i Kumstat-Blanch.",
       "body": [
         "Faza grupowa w Reggio Calabria (9-13 grudnia) przyniosla historyczny wyczyn Jana Kumstata, ktory awansowal do polfinalu bez straty seta i po oddaniu ledwie osmiu gemow w trzech starciach.",
         "Kumstat (3-0) pokonal Rei Sakamoto (4-1, 4-1, 4-1), Moise Kouame (4-0, 4-1, 4-2) i Pierluigiego Basile (4-1, 4-0, 4-1), a Sakamoto (2-1) wygral w piatek z Kouame 4-3(4), 4-2, 4-1.",
-        "W Grupie Czerwonej Martin Landaluce zakonczyl rywalizacje bilansem 3-0 po zwyciestwach nad Schwaerzlerem, Blanchem i piatkowym 4-1, 4-2, 4-2 z Federico Cina."
+        "W Grupie Czerwonej Martin Landaluce zakonczyl faze bilansem 3-0 po 4-1, 4-2, 4-2 z Federico Cina, a Amerykanin Darwin Blanch (2-1) ogral Joela Schwaerzlera, wyznaczajac sobotnie polfinaly 12 grudnia: Landaluce-Sakamoto (19:00 CET) i Kumstat-Blanch (nie przed 20:30 CET)."
       ]
     },
     "zh": {
       "title": "次世代ATP总决赛第3日：库姆斯塔特不失一盘3-0、兰达卢塞3-0携手闯入半决赛",
       "subtitle": "捷克六号种子库姆斯塔特三场仅丢8局创赛事纪录；头号种子兰达卢塞击败奇纳全胜锁定红组头名。",
-      "excerpt": "坂本怜在蓝组2胜1负出线，周六半决赛与周日冠军战将在雷焦卡拉布里亚紧锣密鼓上演。",
+      "excerpt": "坂本怜2胜1负携手库姆斯塔特晋级，美国小将达尔文·布兰奇周五击败施韦尔茨勒（2胜1负），锁定周六半决赛兰达卢塞对坂本怜、库姆斯塔特对布兰奇。",
       "body": [
         "12月9日至13日在雷焦卡拉布里亚进行的次世代ATP年终总决赛小组赛上演惊艳一幕：捷克6号种子扬·库姆斯塔特三战全胜且不失一盘，总共仅丢掉8局创下赛史纪录。",
         "蓝组库姆斯塔特连续以4-1 4-1 4-1胜坂本怜、4-0 4-1 4-2胜夸梅、4-1 4-0 4-1横扫巴西莱，而坂本怜周五4-3(4) 4-2 4-1击败夸梅以2胜1负顺利晋级。",
-        "红组头号种子马丁·兰达卢塞同样势如破竹，接连拿下施韦尔茨勒、布兰奇以及周五4-1 4-2 4-2轻取本土选手奇纳豪取3连胜锁定四强席位。"
+        "红组头号种子马丁·兰达卢塞3战全胜锁定第一，周五4-1 4-2 4-2击败奇纳，而达尔文·布兰奇击败施韦尔茨勒以2胜1负晋级，周六12月12日半决赛对阵为兰达卢塞对阵坂本怜（19:00 CET）及库姆斯塔特迎战布兰奇（不早于20:30 CET）。"
       ]
     },
     "ja": {
       "title": "ネクストジェンATPファイナルズ3日目：クムスタット3戦無敗・失セット0で歴史的準決勝進出、坂本怜とランダルセも突破",
       "subtitle": "チェコのクムスタットは3試合わずか8ゲームしか落とさぬ完璧な内容。第1シードのランダルセも3連勝を飾った。",
-      "excerpt": "青組からクムスタット（3-0）と坂本怜（2-1）が勝ち上がり、土曜の準決勝へ進む。",
+      "excerpt": "青組からクムスタット（3-0）と坂本怜（2-1）が勝ち上がり、赤組2位のダーウィン・ブランチ（2-1）もシュヴェルツラーを下し土曜準決勝へ進んだ。",
       "body": [
         "イタリア・レッジョ・カラブリア（12月9-13日）で行われているネクストジェンATPファイナルズは11日、チェコのヤン・クムスタットが3戦合計わずか8ゲームしか奪われない1セットも落とさぬ快挙で準決勝進出を果たした。",
         "青組でクムスタットは坂本怜（4-1, 4-1, 4-1）、クアメ（4-0, 4-1, 4-2）、バジレ（4-1, 4-0, 4-1）を一蹴し、坂本も金曜にクアメを4-3(4), 4-2, 4-1で退け2勝1敗で突破を決めた。",
-        "赤組では第1シードのマルティン・ランダルセがシュヴェルツラー、ブランチに続き金曜は地元フェデリコ・チナを4-1, 4-2, 4-2で破り3戦全勝とした。"
+        "赤組では第1シードのマルティン・ランダルセが金曜チナを4-1, 4-2, 4-2で破り3戦全勝、ダーウィン・ブランチもシュヴェルツラーを下して2勝1敗とし、土曜12月12日の準決勝はランダルセ対坂本怜（19:00 CET）とクムスタット対ブランチ（20:30 CET以降）に決まった。"
       ]
     },
     "ko": {
       "title": "넥스트 젠 ATP 파이널 3일차: 쿰스타트 무실세트 3승·란달루체 3승으로 준결승 직행",
       "subtitle": "체코 6번 시드 얀 쿰스타트가 3경기 단 8게임만 내주는 신기록으로 블루 그룹 1위, 사카모토 레이(2-1)도 동반 합류.",
-      "excerpt": "톱시드 란달루체도 치나를 4-1, 4-2, 4-2로 완파하며 3전 전승으로 토요일 준결승 무대를 기다린다.",
+      "excerpt": "블루 그룹 쿰스타트(3-0)·사카모토(2-1)에 이어 레드 그룹 2위 다윈 블랑쉬(2-1)가 슈베르츨러를 꺾고 토요일 란달루체-사카모토, 쿰스타트-블랑쉬 4강 대진을 완성했다.",
       "body": [
         "레지오칼라브리아에서 진행 중인 2026 넥스트 젠 ATP 파이널(12월 9-13일) 조별리그에서 체코의 얀 쿰스타트가 대회 사상 처음으로 3경기 내내 단 한 세트도 내주지 않고 총 8게임만 실점하며 4강에 진출했다.",
         "블루 그룹에서 쿰스타트는 사카모토·쿠아메·바실레를 모두 셧아웃시켰고, 일본의 사카모토 레이는 금요일 쿠아메를 4-3(4), 4-2, 4-1로 꺾고 2승 1패로 4강 티켓을 따냈다.",
-        "레드 그룹 톱시드 마르틴 란달루체 역시 슈베르츨러, 블랑쉬, 그리고 금요일 홈 기대주 페데리코 치나(4-1, 4-2, 4-2)를 연파하며 3승 전승으로 조 1위를 확정했다."
+        "레드 그룹 톱시드 마르틴 란달루체는 치나를 4-1, 4-2, 4-2로 꺾고 3전 전승 1위를 확정했고, 다윈 블랑쉬가 슈베르츨러를 물리치고 2승 1패로 토요일(12일) 란달루체-사카모토(19:00 CET) 및 쿰스타트-블랑쉬(20:30 CET 이후) 4강전을 치른다."
       ]
     },
     "ar": {
       "title": "نكست جن ATP فاينلز اليوم الثالث: كومستات (3-0 دون خسارة مجموعة) ولاندالوسي الى نصف النهائي",
       "subtitle": "التشيكي يان كومستات لم يخسر سوى ثمانية اشواط في ثلاث مباريات ولاندالوسي يهزم تشينا 4-1 و4-2 و4-2.",
-      "excerpt": "تاهل ساكاموتو بجانب كومستات من المجموعة الزرقاء فيما يتنافس بلانش وشفايرتسلر على البطاقة الرابعة للسبت.",
+      "excerpt": "تاهل ساكاموتو بجانب كومستات من المجموعة الزرقاء، وحسم داروين بلانش (2-1) بطاقة الاحمر بفوزه على شفايرتسلر ليواجه لاندالوسي ساكاموتو وكومستات بلانش السبت.",
       "body": [
         "سجل التشيكي يان كومستات رقما تاريخيا في ريجيو كالابريا ببلوغ نصف نهائي نكست جن ATP دون خسارة اي مجموعة بعدما اكتفى بمنح منافسيه ثمانية اشواط فقط في ثلاث مباريات.",
         "وتفوق كومستات على ساكاموتو وكوامي وباسيلي بنتيجة 3-0 كاملة، ليحجز الياباني ري ساكاموتو (2-1) المركز الثاني بفوزه الجمعة على كوامي 4-3(4) و4-2 و4-1.",
-        "وفي المجموعة الحمراء اكمل المصنف الاول مارتن لاندالوسي العلامة الكاملة 3-0 بفوزه الجمعة على الايطالي فيديريكو تشينا 4-1 و4-2 و4-2."
+        "وفي المجموعة الحمراء اكمل مارتن لاندالوسي العلامة 3-0 بفوزه على تشينا 4-1 و4-2 و4-2، بينما هزم الامريكي داروين بلانش (2-1) جويل شفايرتسلر الجمعة ليضرب السبت 12 ديسمبر موعدين: لاندالوسي ضد ساكاموتو (19:00 CET) وكومستات ضد بلانش (لا قبل 20:30 CET)."
       ]
     }
   },

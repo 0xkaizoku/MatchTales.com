@@ -164,8 +164,8 @@ export const en = {
     tennis: {
       label: "Tennis",
       short: "Tennis",
-      tagline: "Next Gen ATP Finals in Reggio Calabria (Dec 9-13): Kumstat, Sakamoto, and Landaluce clinch Saturday semifinals.",
-      liveNow: "Reggio Calabria (9-11 Dec): Jan Kumstat 3-0 (0 sets lost, 8 games dropped) and Rei Sakamoto 2-1 out of Blue; Martin Landaluce 3-0 (d Cina 4-1, 4-2, 4-2) wins Red.",
+      tagline: "Next Gen ATP Finals (Dec 9-13): Landaluce vs Sakamoto (7 PM CET) and Kumstat vs Blanch set for Saturday semifinals.",
+      liveNow: "Sat Semis (12 Dec): Martin Landaluce (3-0) vs Rei Sakamoto (2-1) at 19:00 CET; Jan Kumstat (3-0, 0 sets lost) vs Darwin Blanch (2-1, d Schwaerzler Fri) NB 20:30 CET.",
       board: "Open the court",
       pulse: "NEXT GEN ATP FINALS DAY 3: KUMSTAT & LANDALUCE GO 3-0 INTO SATURDAY REGGIO CALABRIA SEMIFINALS",
       keywords: "Stockholm Open, Taylor Fritz, Thiago Agustin Tirante, Nitto ATP Finals, Turin, Alexander Zverev",
@@ -700,8 +700,8 @@ export const fr: Messages = {
     tennis: {
       label: "Tennis",
       short: "Tennis",
-      tagline: "Next Gen ATP Finals a Reggio (9-13 dec) : Kumstat, Sakamoto et Landaluce qualifies pour les demis de samedi.",
-      liveNow: "Reggio de Calabre (9-11 dec) : Jan Kumstat 3-0 (0 set perdu, 8 jeux concedes) et Rei Sakamoto 2-1 ; Martin Landaluce 3-0 (bat Cina 4-1, 4-2, 4-2).",
+      tagline: "Next Gen ATP Finals (9-13 dec) : demis samedi Landaluce-Sakamoto (19h) et Kumstat-Blanch (pas avant 20h30 CET).",
+      liveNow: "Demis sam 12 dec : Martin Landaluce (3-0) vs Rei Sakamoto (2-1) a 19h00 CET ; Jan Kumstat (3-0, 0 set perdu) vs Darwin Blanch (2-1, bat Schwaerzler) NB 20h30 CET.",
       board: "Ouvrir le court",
       pulse: "NEXT GEN ATP FINALS J3 : KUMSTAT ET LANDALUCE A 3-0 EN DEMI-FINALES SAMEDI",
       keywords: "Stockholm Open, Taylor Fritz, Thiago Agustin Tirante, Nitto ATP Finals, Turin, Zverev",

@@ -50,12 +50,25 @@ bre_ars["decidedBy"] = "regular"
 bre_ars["marquee"] = False
 bre_ars["roundLabel"] = "Premier League · Full Time"
 bre_ars["headline"] = "Premier League MW13: Dango Ouattara 88th-minute strike earns Brentford 1-1 draw against Arsenal"
+bre_ars["whyCareReason"] = "Eberechi Eze put Arsenal ahead in the 29th minute before Dango Ouattara leveled two minutes from full time at Gtech Community Stadium."
 bre_ars["teaser"] = "Eberechi Eze put Arsenal ahead on 29 minutes at the Gtech, but Dango Ouattara leveled two minutes from time as both London rivals shared MW13 points."
 bre_ars["story"] = (
     "Arsenal dropped two late points in West London on Wednesday, 2 December, as Dango Ouattara struck in the 88th minute to cancel out Eberechi Eze 29th-minute opener in a 1-1 draw at Brentford.\n\n"
     "Across the Matchweek 13 slate, Manchester City beat Leeds 2-0, Liverpool edged Sunderland 2-1, Chelsea defeated Crystal Palace 2-1, Newcastle beat Manchester United 2-1, and Coventry downed Ipswich 2-0.\n\n"
     "Brentford followed up by holding Manchester City 1-1 on 5 December, while Arsenal drew 1-1 with Tottenham in MW14 to sit atop the table on 31 points ahead of Matchweek 15."
 )
+bre_ars["stakes"] = "Brentford claimed a valuable point against league leaders Arsenal while Manchester City and Liverpool closed ground across MW13-14."
+bre_ars["rivalryAngle"] = "Late 88th-minute drama settled a fiery West-vs-North London derby at Gtech Community Stadium."
+bre_ars["funFacts"] = [
+    "Eberechi Eze opened for Arsenal in the 29th minute before Dango Ouattara leveled in the 88th.",
+    "Brentford held both Arsenal (1-1) and Manchester City (1-1) across back-to-back home games in Dec 2-5.",
+    "Arsenal emerged from MW14 still leading the Premier League on 31 points."
+]
+bre_ars["keyPlayers"] = [
+    {"name": "Dango Ouattara", "team": "Brentford", "hook": "Struck the 88th-minute equalizer to deny Arsenal victory in West London."},
+    {"name": "Eberechi Eze", "team": "Arsenal", "hook": "Supplied Arsenal 29th-minute breakthrough at Gtech Community Stadium."}
+]
+bre_ars["headToHead"] = "2 December 2026. Gtech Community Stadium, London. MW13 Final: Brentford 1-1 Arsenal."
 bre_ars["resultSummary"] = "FINAL (2 Dec MW13): Brentford 1-1 Arsenal (Eze 29, Ouattara 88)."
 bre_ars["sources"] = [
     {"name": "FootballWebPages / EPLMatches: Brentford 1-1 Arsenal MW13 Report", "url": "https://www.premierleague.com/fixtures"}
@@ -72,12 +85,25 @@ kc_lar["decidedBy"] = "regular"
 kc_lar["marquee"] = False
 kc_lar["roundLabel"] = "NFL Week 13 · Final"
 kc_lar["headline"] = "TNF Final: Kansas City defense clamps down on Matthew Stafford as Chiefs win 17-10 in Inglewood"
+kc_lar["whyCareReason"] = "Kansas City moved to 9-3 in Week 13 Thursday Night Football by holding Matthew Stafford to 126 passing yards despite two Patrick Mahomes interceptions."
 kc_lar["teaser"] = "Despite two Patrick Mahomes interceptions, Kansas City limited Los Angeles to 126 passing yards to improve to 9-3 atop Week 13 Thursday Night Football."
 kc_lar["story"] = (
     "Defense carried the Kansas City Chiefs (9-3) to a gritty 17-10 Thursday Night Football victory over the Los Angeles Rams (7-5) at SoFi Stadium on 3 December.\n\n"
     "Even with Patrick Mahomes tossing two interceptions, Kansas City stifled Matthew Stafford to 126 passing yards all evening to open Week 13 on Prime Video.\n\n"
     "Sunday Week 13 saw San Francisco improve to 11-1 by beating the Giants 33-23, New England stun Buffalo 26-24, Arizona edge Philadelphia 39-38, Pittsburgh top Houston 13-10 on SNF, and Seattle crush Dallas 36-10 on Monday night."
 )
+kc_lar["stakes"] = "Chiefs improved to 9-3 chasing AFC West and playoff positioning ahead of Week 14 trip to Cincinnati."
+kc_lar["rivalryAngle"] = "Kansas City defense locked down SoFi Stadium to open a physical Week 13 slate."
+kc_lar["funFacts"] = [
+    "Kansas City defense held Matthew Stafford to 126 passing yards despite Mahomes tossing two interceptions.",
+    "The Chiefs moved to 9-3 entering their Week 14 visit to the Cincinnati Bengals.",
+    "Week 13 also saw 49ers hit 11-1, Patriots stun Bills 26-24, and Seahawks rout Cowboys 36-10."
+]
+kc_lar["keyPlayers"] = [
+    {"name": "Kansas City Defense", "team": "Kansas City Chiefs", "hook": "Held Matthew Stafford to 126 passing yards to seal a 17-10 road victory."},
+    {"name": "Patrick Mahomes", "team": "Kansas City Chiefs", "hook": "Guided 9-3 Kansas City through two turnovers to earn a gritty Week 13 win."}
+]
+kc_lar["headToHead"] = "3 December 2026. SoFi Stadium, Inglewood. Week 13 TNF Final: Chiefs 17, Rams 10."
 kc_lar["resultSummary"] = "FINAL (3 Dec TNF): Chiefs 17, Rams 10 (Stafford held to 126 pass yds; KC 9-3)."
 kc_lar["sources"] = [
     {"name": "StatMuse / Flashscore: Chiefs 17, Rams 10 TNF Box Score", "url": "https://www.nfl.com/"}
@@ -94,12 +120,25 @@ cup_qf["decidedBy"] = "regular"
 cup_qf["marquee"] = False
 cup_qf["roundLabel"] = "Emirates NBA Cup · QF & Semis Complete"
 cup_qf["headline"] = "NBA Cup Road to Hinkle: Spurs and Celtics survive Dec 4-8 knockout brackets to book Dec 11 final"
+cup_qf["whyCareReason"] = "Boston beat Detroit 117-103 and Atlanta 111-97 while San Antonio downed Dallas 129-122 and Memphis 109-91 to set up Friday Championship at Hinkle Fieldhouse."
 cup_qf["teaser"] = "Boston knocked off top-seeded Detroit 117-103 and Atlanta 111-97 (Tatum 33/10) while San Antonio eliminated Dallas 129-122 and Memphis 109-91 (Wembanyama 35/14)."
 cup_qf["story"] = (
     "Knockout chaos whittled eight Emirates NBA Cup contenders down to two championship finalists between 4 and 8 December.\n\n"
     "Friday 4 December opened with San Antonio defeating Dallas 129-122 and Atlanta upending Philadelphia 107-98. Saturday 5 December saw Boston knock off East No. 1 Detroit 117-103 while Memphis eliminated Portland 102-88.\n\n"
     "In Tuesday 8 December semifinals, Jayson Tatum fired 33 points with 10 rebounds and seven threes (Payton Pritchard 20 off the bench) as the Celtics beat Atlanta 111-97, while Victor Wembanyama erupted for 35 points and 14 rebounds (20 in Q1) to push San Antonio past Memphis 109-91."
 )
+cup_qf["stakes"] = "Spurs (20-5) and Celtics (16-8) both won Dec 8 road semifinals to reach tonight December 11 championship at Hinkle Fieldhouse."
+cup_qf["rivalryAngle"] = "Four quarterfinals and two road semifinals narrowed eight contenders to San Antonio vs Boston."
+cup_qf["funFacts"] = [
+    "Dec 4-5 Quarterfinals: Spurs 129-122 Mavs, Hawks 107-98 Sixers, Celtics 117-103 Pistons, Grizzlies 102-88 Blazers.",
+    "Dec 8 Semifinals: Celtics 111-97 Hawks (Tatum 33/10), Spurs 109-91 Grizzlies (Wembanyama 35/14).",
+    "Championship Game tips tonight Fri 11 Dec (8:00 PM ET) at Hinkle Fieldhouse in Indianapolis."
+]
+cup_qf["keyPlayers"] = [
+    {"name": "Jayson Tatum", "team": "Boston Celtics", "hook": "Scored 33 points, 10 boards, and 7 threes in Boston 111-97 road semifinal win at Atlanta."},
+    {"name": "Victor Wembanyama", "team": "San Antonio Spurs", "hook": "Tallied 35 points and 14 rebounds (20 in Q1) in 109-91 semifinal victory at Memphis."}
+]
+cup_qf["headToHead"] = "4-8 December 2026. Emirates NBA Cup Quarterfinals & Semifinals. Complete."
 cup_qf["resultSummary"] = "COMPLETE: Semis Celtics 111-97 Hawks, Spurs 109-91 Grizzlies -> Dec 11 Final in Indianapolis."
 save_match("nba-cup-quarterfinals-bracket-preview-2026.json", cup_qf)
 
@@ -117,6 +156,17 @@ hwc["story"] = (
     "Si Woo Kim, Xander Schauffele, and Sam Burns shared third at 14 under, while late replacement Michael Brennan finished an impressive tied ninth at 10 under (68-73-69-68, 278) and tournament host Tiger Woods ended 19th at 12 over (77-75-73-75, 300).\n\n"
     "On the exact same Sunday in Melbourne, Chile Joaquin Niemann claimed his second Australian Open title at Kingston Heath, defeating Ryo Hisatsune (course-record 63) with a birdie on the first extra playoff hole after finishing deadlocked at 14 under."
 )
+hwc["stakes"] = "Scottie Scheffler claimed his third Albany victory while Joaquin Niemann won his second Australian Open via playoff in Melbourne."
+hwc["rivalryAngle"] = "Scheffler surged past Cameron Young Sunday (-22 to -20) as Niemann prevailed over Ryo Hisatsune down under."
+hwc["funFacts"] = [
+    "Scottie Scheffler shot 67-67-68-64 (266, -22) with zero bogeys Sunday to beat Cameron Young (-20) by two.",
+    "Michael Brennan placed T9 (-10, 278) after replacing Russell Henley; host Tiger Woods finished 19th (+12, 300).",
+    "Joaquin Niemann (-14) defeated Ryo Hisatsune (closing 63) on the first playoff hole at Kingston Heath."
+]
+hwc["keyPlayers"] = [
+    {"name": "Scottie Scheffler", "team": "United States", "hook": "Closed with a bogey-free 64 for 266 (-22) and his third Hero World Challenge crown."},
+    {"name": "Michael Brennan", "team": "United States", "hook": "Shot 68-73-69-68 (-10, 278) to finish tied ninth after stepping in late for Russell Henley."}
+]
 hwc["resultSummary"] = "FINAL (6 Dec): Scottie Scheffler -22 (266) d Cameron Young -20; Australian Open: Niemann (-14) d Hisatsune in playoff."
 hwc["leaderboard"] = [
     {"pos": "1", "name": "Scottie Scheffler", "score": "-22 (266)", "note": "67-67-68-64; 3rd Albany win"},
@@ -145,6 +195,8 @@ ad["story"] = (
     "Mercedes teammate George Russell placed fourth (+9.533s) to clinch Drivers third on 294 points, while fifth-placed Lando Norris (+13.790s) suffered a decisive five-second penalty for leaving the track and gaining an advantage, costing McLaren P3 Constructors against Red Bull by a single point (485 to 484).\n\n"
     "Mercedes closed the 2026 campaign with 736 Constructors points ahead of Ferrari (545, with Lewis Hamilton P6 at Yas Marina on 283 Drivers points and Charles Leclerc P7 on 262)."
 )
+ad["stakes"] = "Red Bull clinched third in Constructors (485-484) by a single point as George Russell secured P3 in Drivers (294) behind Champion Kimi Antonelli (442)."
+ad["rivalryAngle"] = "A post-race 5-second track penalty against Lando Norris swung P3 Constructors from McLaren to Red Bull."
 ad["home"] = "Max Verstappen"
 ad["away"] = "Oscar Piastri"
 ad["homeCode"] = "NED"
@@ -152,6 +204,10 @@ ad["awayCode"] = "AUS"
 ad["homeFlag"] = "nl"
 ad["awayFlag"] = "au"
 ad["resultSummary"] = "FINAL (6 Dec): 1. Verstappen (1:27:36.635), 2. Piastri (+1.672s), 3. Antonelli (+2.315s). Constructors: RB 485, McLaren 484."
+ad["keyPlayers"] = [
+    {"name": "Max Verstappen", "team": "Red Bull", "hook": "Won Yas Marina in 1:27:36.635 to seal P2 Drivers (341) and push Red Bull past McLaren 485-484."},
+    {"name": "George Russell", "team": "Mercedes", "hook": "Finished P4 in Abu Dhabi (+9.533s) to claim third overall in the Drivers Championship on 294 points."}
+]
 ad["leaderboard"] = [
     {"pos": "1", "name": "Max Verstappen (Red Bull)", "score": "1:27:36.635", "note": "341 final pts (P2 Drivers)"},
     {"pos": "2", "name": "Oscar Piastri (McLaren)", "score": "+1.672s", "note": "200 final pts (P7 Drivers)"},
@@ -170,36 +226,37 @@ ad["sources"] = [
 ]
 save_match("abu-dhabi-gp-yas-marina-finale-2026.json", ad)
 
-# 7. Update next-gen-atp-finals-reggio-calabria-2026.json for Dec 11 / Sat Dec 12 Semifinals
+# 7. Update next-gen-atp-finals-reggio-calabria-2026.json for confirmed Sat Dec 12 Semifinals
 ng = load_match("next-gen-atp-finals-reggio-calabria-2026.json")
 ng["status"] = "UPCOMING"
 ng["date"] = "2026-12-12"
 ng["time"] = "19:00 CET"
 ng["home"] = "Martin Landaluce"
-ng["away"] = "Jan Kumstat"
+ng["away"] = "Rei Sakamoto"
 ng["homeCode"] = "ESP"
-ng["awayCode"] = "CZE"
+ng["awayCode"] = "JPN"
 ng["homeFlag"] = "es"
-ng["awayFlag"] = "cz"
+ng["awayFlag"] = "jp"
 ng["marquee"] = True
 ng["roundLabel"] = "Next Gen ATP Finals · Saturday Semifinals"
-ng["headline"] = "Next Gen ATP Finals Day 3: Kumstat (3-0, 0 sets lost) and Landaluce (3-0) sweep into Reggio Calabria semifinals"
-ng["whyCareReason"] = "Jan Kumstat made tournament history reaching semifinals without losing a set (only 8 games dropped) while top seed Martin Landaluce swept Red Group 3-0 ahead of Saturday semifinals."
-ng["teaser"] = "Kumstat and Rei Sakamoto advance from Blue Group alongside top-seeded Spaniard Martin Landaluce (3-0 d Cina 4-1, 4-2, 4-2), leaving Blanch vs Schwaerzler to settle the final berth."
+ng["headline"] = "Next Gen ATP Finals Semis Set: Landaluce vs Sakamoto & undefeated Kumstat vs Blanch Saturday in Reggio Calabria"
+ng["whyCareReason"] = "Jan Kumstat swept Blue Group without dropping a set (8 games lost) while top seed Martin Landaluce went 3-0 and Darwin Blanch defeated Joel Schwaerzler Friday to set Saturday semifinals."
+ng["teaser"] = "Saturday at PalaCalafiore opens at 7:00 PM CET with Martin Landaluce (3-0) vs Rei Sakamoto (2-1), followed NB 8:30 PM CET by Jan Kumstat (3-0) vs Darwin Blanch (2-1)."
 ng["story"] = (
-    "Round-robin action from 9 to 11 December at PalaCalafiore in Reggio Calabria delivered a pair of spotless 3-0 semifinalists ahead of Saturday December 12 knockout play.\n\n"
-    "In Blue Group, sixth seed Jan Kumstat dropped zero sets and just eight total games across three victories over Rei Sakamoto (4-1, 4-1, 4-1), Moise Kouame (4-0, 4-1, 4-2), and Pierluigi Basile (4-1, 4-0, 4-1). Sakamoto joined him at 2-1 by beating Kouame 4-3(4), 4-2, 4-1 on Friday.\n\n"
-    "In Red Group, top seed Martin Landaluce completed a 3-0 sweep by easing past home hope Federico Cina 4-1, 4-2, 4-2 on Friday after earlier wins over Joel Schwaerzler (4-1, 4-2, 4-2) and Darwin Blanch (4-1, 4-2, 4-3(4)), leaving Blanch and Schwaerzler battling for the fourth semifinal ticket."
+    "Round-robin action from 9 to 11 December at PalaCalafiore in Reggio Calabria locked in Saturday December 12 semifinals after Darwin Blanch finished 2-1 Friday night by eliminating Joel Schwaerzler.\n\n"
+    "In Blue Group, sixth seed Jan Kumstat dropped zero sets and just eight total games across three victories over Rei Sakamoto (4-1, 4-1, 4-1), Moise Kouame (4-0, 4-1, 4-2), and Pierluigi Basile (4-1, 4-0, 4-1). Japan Rei Sakamoto advanced second at 2-1 by beating Kouame 4-3(4), 4-2, 4-1 on Friday.\n\n"
+    "In Red Group, top seed Martin Landaluce went 3-0 by beating Federico Cina 4-1, 4-2, 4-2 Friday after victories over Schwaerzler (4-1, 4-2, 4-2) and Blanch (4-1, 4-2, 4-3(4)), while Blanch bounced back past Schwaerzler to book a Saturday date with Kumstat (NB 8:30 PM CET) after Landaluce faces Sakamoto (7:00 PM CET)."
 )
-ng["stakes"] = "Kumstat, Landaluce, and Sakamoto await the final Red Group survivor in Saturday December 12 Reggio Calabria semifinals before Sunday final."
+ng["stakes"] = "Saturday winners at 7:00 PM CET (Landaluce vs Sakamoto) and NB 8:30 PM CET (Kumstat vs Blanch) meet in Sunday December 13 championship final."
 ng["keyPlayers"] = [
-    {"name": "Jan Kumstat", "team": "Czechia", "hook": "Swept Blue Group 3-0 without dropping a set and lost only 8 games across 9 sets."},
-    {"name": "Martin Landaluce", "team": "Spain", "hook": "No. 1 seed went 3-0 in Red Group topped by 4-1, 4-2, 4-2 victory over Federico Cina."}
+    {"name": "Jan Kumstat", "team": "Czechia", "hook": "Swept Blue Group 3-0 without dropping a set and lost only 8 games; faces Darwin Blanch NB 8:30 PM CET Saturday."},
+    {"name": "Martin Landaluce", "team": "Spain", "hook": "No. 1 seed went 3-0 in Red Group topped by beating Cina 4-1, 4-2, 4-2; faces Rei Sakamoto 7:00 PM CET Saturday."}
 ]
-ng["resultSummary"] = "ROUND ROBIN COMPLETE BLUE: Kumstat 3-0, Sakamoto 2-1; RED: Landaluce 3-0. Semis Sat 12 Dec, Final Sun 13 Dec."
+ng["headToHead"] = "12 December 2026. Semifinals 7:00 PM CET (Landaluce-Sakamoto) & NB 8:30 PM CET (Kumstat-Blanch). PalaCalafiore, Reggio Calabria."
+ng["resultSummary"] = "SAT 12 DEC SEMIS: Landaluce vs Sakamoto (7 PM CET) & Kumstat vs Blanch (NB 8:30 PM CET)."
 ng["sources"] = [
-    {"name": "ATP Tour / ProTennisLive: Reggio Calabria Day 1-3 Results & Standings", "url": "https://www.atptour.com/"},
-    {"name": "Next Gen ATP Finals Official: Jan Kumstat Perfect 3-0 History", "url": "https://www.nextgenatpfinals.com/en"}
+    {"name": "ATP Tour / Flashscore / NextGenATPFinals: Reggio Calabria Semifinals Lineup & Schedule", "url": "https://www.atptour.com/"},
+    {"name": "ProTennisLive: Dec 9-11 Blue & Red Group Complete Results", "url": "https://www.nextgenatpfinals.com/en"}
 ]
 save_match("next-gen-atp-finals-reggio-calabria-2026.json", ng)
 
@@ -407,7 +464,7 @@ ars_rma = {
     "funFacts": [
         "Real Madrid sit top at 18/18 points after beating Arsenal 4-2 behind Mbappe brace.",
         "Slavia Prague shocked Bayern Munich 5-3 in Munich on 8 December; Barcelona beat Man City 2-1.",
-        "Liverpool lost 2-1 at home to Porto but hold seventh place (12 pts)."
+        "Liverpool lost 2-1 at Anfield to Porto (Wirtz 60; Pepe 80, Sainz 89) but hold seventh place (12 pts)."
     ],
     "keyPlayers": [
         {"name": "Kylian Mbappe", "team": "Real Madrid", "hook": "Scored twice in North London as Real Madrid moved 6-0-0 on 18 Champions League points."},
@@ -466,7 +523,7 @@ mci_che = {
     "rivalryAngle": "Champions League contenders clash 48-72 hours after midweek European tests.",
     "funFacts": [
         "Entering MW15: Arsenal 31, Man City 27, Liverpool 25, Brighton 24, Leeds 23, Brentford/Chelsea/Bournemouth 22.",
-        "Chelsea smashed Liverpool 3-0 on Dec 5 in MW14; Man City drew Brentford 1-1.",
+        "Chelsea smashed Liverpool 3-0 on Dec 5 (Caicedo 17, Emegha 82, Estevao 87); Man City drew Brentford 1-1.",
         "Saturday 15:00 GMT also sends fifth-placed Leeds (23 pts) to Anfield against Liverpool (25)."
     ],
     "keyPlayers": [
@@ -521,18 +578,18 @@ buf_gb = {
     "story": (
         "Sunday Night Football on 13 December (8:20 PM ET, NBC) brings heavyweight stakes to Lambeau Field as the AFC East-leading Buffalo Bills (10-2) visit the 7-5 Green Bay Packers in Week 14.\n\n"
         "Buffalo slipped 26-24 at New England in Week 13 yet hold 10 wins entering mid-December, facing a Green Bay squad fighting tightly in the NFC North right behind 10-3 Minnesota (winners 10-9 Thursday night at Foxborough) and 9-3 Detroit (hosts Tennessee Sunday).\n\n"
-        "The afternoon 4:25 PM ET showcase also sees 11-1 San Francisco host Los Angeles and 9-3 Kansas City travel to Cincinnati."
+        "The afternoon schedule also sends 9-3 Kansas City to Cincinnati (1:00 PM ET, FOX) before 11-1 San Francisco hosts the Rams (4:25 PM ET, FOX)."
     ),
     "stakes": "Bills battle Broncos (9-3) and Chiefs (9-3) for AFC No. 1 seed; Packers chase NFC Wild Card margin alongside 10-3 Vikings.",
     "rivalryAngle": "Frozen-tundra Sunday night kickoff capping an NFC-AFC heavyweight December slate.",
     "funFacts": [
         "Buffalo enter Week 14 at 10-2; 49ers pace the NFC at 11-1.",
         "Week 14 opened Thursday Dec 10 with Vikings 10-9 Patriots (MIN 10-3, NE 7-6).",
-        "Sunday afternoon features Rams at 11-1 49ers and 9-3 Chiefs at Bengals (4:25 PM ET)."
+        "Sunday features 9-3 Chiefs at Bengals (1:00 PM ET FOX) and Rams at 11-1 49ers (4:25 PM ET FOX)."
     ],
     "keyPlayers": [
         {"name": "Josh Allen", "team": "Buffalo Bills", "hook": "Guides 10-2 Buffalo back onto national TV Sunday at Lambeau after 26-24 slip vs New England."},
-        {"name": "Christian McCaffrey / Brock Purdy", "team": "San Francisco 49ers", "hook": "Pilot 11-1 NFC-leading San Francisco hosting Rams earlier Sunday."}
+        {"name": "San Francisco 49ers Defense", "team": "San Francisco 49ers", "hook": "Powers NFC-leading 11-1 San Francisco hosting the Rams at 4:25 PM ET Sunday."}
     ],
     "headToHead": "13 December 2026. 8:20 PM ET (NBC). Lambeau Field, Green Bay. Bills 10-2, Packers 7-5.",
     "tags": ["football", "nfl", "snf", "bills", "packers", "week-14", "49ers"],

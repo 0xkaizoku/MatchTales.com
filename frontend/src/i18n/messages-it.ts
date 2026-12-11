@@ -154,8 +154,8 @@ export const it: Messages = {
     tennis: {
       label: "Tennis",
       short: "Tennis",
-      tagline: "Next Gen ATP Finals a Reggio Calabria (9-13 dic): Kumstat, Sakamoto e Landaluce in semifinale sabato.",
-      liveNow: "Reggio Calabria (9-11 dic): Jan Kumstat 3-0 (0 set persi, 8 game lasciati) e Rei Sakamoto 2-1; Martin Landaluce 3-0 (4-1, 4-2, 4-2 su Cina).",
+      tagline: "Next Gen ATP Finals (9-13 dic): semifinali sabato Landaluce-Sakamoto (19:00) e Kumstat-Blanch (NB 20:30 CET).",
+      liveNow: "Semifinali sab 12 dic: Martin Landaluce (3-0) vs Rei Sakamoto (2-1) ore 19:00 CET; Jan Kumstat (3-0, 0 set persi) vs Darwin Blanch (2-1 su Schwaerzler) NB 20:30 CET.",
       board: "Apri il campo",
       pulse: "NEXT GEN ATP FINALS DAY 3: KUMSTAT E LANDALUCE IMBATTUTI 3-0 VERSO LE SEMIFINALI",
       keywords: "Stoccolma, Taylor Fritz, Thiago Agustin Tirante, Nitto ATP Finals, Torino, Zverev",

@@ -5,8 +5,8 @@
   "whyCareReason": "Max Verstappen beat Oscar Piastri by 1.672s while Lando Norris (P5 after a 5s track penalty) left Red Bull one point clear of McLaren (485-484) and George Russell third overall (294).",
   "teaser": "Verstappen victory (1:27:36.635) and Isack Hadjar P8 lifted Red Bull over McLaren 485-484 in a thrilling Yas Marina finale behind champion Kimi Antonelli (442).",
   "story": "Max Verstappen won the season-ending Abu Dhabi Grand Prix on Sunday, 6 December, crossing the Yas Marina finish line in 1:27:36.635 to beat McLaren Oscar Piastri (+1.672s) and newly crowned 2026 World Champion Kimi Antonelli (+2.315s).\n\nMercedes teammate George Russell placed fourth (+9.533s) to clinch Drivers third on 294 points, while fifth-placed Lando Norris (+13.790s) suffered a decisive five-second penalty for leaving the track and gaining an advantage, costing McLaren P3 Constructors against Red Bull by a single point (485 to 484).\n\nMercedes closed the 2026 campaign with 736 Constructors points ahead of Ferrari (545, with Lewis Hamilton P6 at Yas Marina on 283 Drivers points and Charles Leclerc P7 on 262).",
-  "stakes": "Millions in prize-fund Constructors money between Red Bull (456) and McLaren (456), plus final Drivers P3 honors.",
-  "rivalryAngle": "Zero-margin showdown under Abu Dhabi twilight between Verstappen and Norris, alongside Russell defending P3 against Hamilton.",
+  "stakes": "Red Bull clinched third in Constructors (485-484) by a single point as George Russell secured P3 in Drivers (294) behind Champion Kimi Antonelli (442).",
+  "rivalryAngle": "A post-race 5-second track penalty against Lando Norris swung P3 Constructors from McLaren to Red Bull.",
   "funFacts": [
     "Red Bull (485 pts) beat McLaren (484 pts) by one single point after Verstappen victory, Hadjar P8, and Norris 5-second penalty.",
     "Mercedes (736) and Champion Kimi Antonelli (442) swept both titles; George Russell finished P3 (294).",
@@ -14,14 +14,14 @@
   ],
   "keyPlayers": [
     {
-      "name": "Lando Norris",
-      "team": "McLaren",
-      "hook": "Carries McLaren charge to snap a 456-456 tie against Red Bull and chase Drivers P3."
+      "name": "Max Verstappen",
+      "team": "Red Bull",
+      "hook": "Won Yas Marina in 1:27:36.635 to seal P2 Drivers (341) and push Red Bull past McLaren 485-484."
     },
     {
       "name": "George Russell",
       "team": "Mercedes",
-      "hook": "Holds a seven-point margin in Drivers P3 (282) over Ferrari Lewis Hamilton."
+      "hook": "Finished P4 in Abu Dhabi (+9.533s) to claim third overall in the Drivers Championship on 294 points."
     }
   ],
   "headToHead": "3-6 December 2026. Round 23. Yas Marina Circuit, Abu Dhabi. Finale.",

@@ -41,7 +41,7 @@ export type PlaygroundCopy = {
 export const PLAYGROUND: Record<Locale, PlaygroundCopy> = {
   "en": {
     "champions": "The champions",
-    "pinFinal": "Next Gen ATP Finals (9-13 Dec, Reggio Calabria): Kumstat 3-0 (0 sets lost) & Landaluce 3-0 reach Sat Semis.",
+    "pinFinal": "Next Gen Sat Semis (Dec 12): Landaluce (3-0) vs Sakamoto (2-1) 7 PM CET; Kumstat (3-0) vs Blanch (2-1).",
     "openClosed": "Open closed",
     "men": "Men",
     "women": "Women",
@@ -72,7 +72,7 @@ export const PLAYGROUND: Record<Locale, PlaygroundCopy> = {
   },
   "fr": {
     "champions": "Les champions",
-    "pinFinal": "Next Gen ATP Finals (9-13 dec, Reggio de Calabre) : Kumstat 3-0 (0 set perdu) et Landaluce 3-0 en demi-finales.",
+    "pinFinal": "Demis Next Gen (sam 12 dec) : Landaluce (3-0) vs Sakamoto (2-1) 19h CET ; Kumstat (3-0) vs Blanch (2-1).",
     "openClosed": "Open terminé",
     "men": "Hommes",
     "women": "Femmes",
@@ -103,7 +103,7 @@ export const PLAYGROUND: Record<Locale, PlaygroundCopy> = {
   },
   "es": {
     "champions": "Los campeones",
-    "pinFinal": "Next Gen ATP Finals (9-13 dic, Reggio Calabria): Kumstat 3-0 (0 sets perdidos) y Landaluce 3-0 a semifinales.",
+    "pinFinal": "Semis Next Gen (sab 12 dic): Landaluce (3-0) vs Sakamoto (2-1) 19h CET; Kumstat (3-0) vs Blanch (2-1).",
     "openClosed": "Open finalizado",
     "men": "Hombres",
     "women": "Mujeres",
@@ -134,7 +134,7 @@ export const PLAYGROUND: Record<Locale, PlaygroundCopy> = {
   },
   "de": {
     "champions": "Die Champions",
-    "pinFinal": "Next Gen ATP Finals (9.-13. Dez., Reggio Calabria): Kumstat 3-0 (0 Satzverlust) & Landaluce 3-0 im Halbfinale.",
+    "pinFinal": "Next Gen Halbfinals (Sa 12. Dez.): Landaluce (3-0) gg. Sakamoto (2-1) 19h; Kumstat (3-0) gg. Blanch (2-1).",
     "openClosed": "Open beendet",
     "men": "Männer",
     "women": "Frauen",
@@ -165,7 +165,7 @@ export const PLAYGROUND: Record<Locale, PlaygroundCopy> = {
   },
   "it": {
     "champions": "I campioni",
-    "pinFinal": "Next Gen ATP Finals (9-13 dic, Reggio Calabria): Kumstat 3-0 (0 set persi) e Landaluce 3-0 in semifinale.",
+    "pinFinal": "Semifinali Next Gen (sab 12 dic): Landaluce (3-0) vs Sakamoto (2-1) ore 19; Kumstat (3-0) vs Blanch (2-1).",
     "openClosed": "Open concluso",
     "men": "Uomini",
     "women": "Donne",
@@ -196,7 +196,7 @@ export const PLAYGROUND: Record<Locale, PlaygroundCopy> = {
   },
   "pl": {
     "champions": "Mistrzowie",
-    "pinFinal": "Next Gen ATP Finals (9-13 grud, Reggio Calabria): Kumstat 3-0 (0 straconych setow) i Landaluce 3-0 w polfinale.",
+    "pinFinal": "Polfinaly Next Gen (sob 12 grud): Landaluce (3-0) vs Sakamoto (2-1) 19:00; Kumstat (3-0) vs Blanch (2-1).",
     "openClosed": "Turniej zakonczony",
     "men": "Mezczyzni",
     "women": "Kobiety",
@@ -227,7 +227,7 @@ export const PLAYGROUND: Record<Locale, PlaygroundCopy> = {
   },
   "zh": {
     "champions": "冠军殿堂",
-    "pinFinal": "次世代ATP总决赛（12月9-13日）：库姆斯塔特不失一盘3-0、兰达卢塞3-0进四强。",
+    "pinFinal": "次世代周六半决赛（12日）：兰达卢塞(3-0)对坂本怜(2-1) 19:00 CET；库姆斯塔特(3-0)对布兰奇(2-1)。",
     "openClosed": "美网已完赛",
     "men": "男单",
     "women": "女单",
@@ -258,7 +258,7 @@ export const PLAYGROUND: Record<Locale, PlaygroundCopy> = {
   },
   "ja": {
     "champions": "歴代王者",
-    "pinFinal": "ネクストジェンATP（12/9-13、レッジョ）：クムスタット3-0(失セット0)＆ランダルセ3-0が土曜準決勝へ。",
+    "pinFinal": "ネクストジェン土曜準決勝(12/12)：ランダルセ(3-0)対坂本怜(2-1) 19時、クムスタット(3-0)対ブランチ(2-1)。",
     "openClosed": "全米オープン閉幕",
     "men": "男子",
     "women": "女子",
@@ -289,7 +289,7 @@ export const PLAYGROUND: Record<Locale, PlaygroundCopy> = {
   },
   "ko": {
     "champions": "챔피언",
-    "pinFinal": "넥스트 젠 ATP 파이널 (12/9-13): 쿰스타트 무실세트 3승 & 란달루체 3승으로 토요일 4강 직행.",
+    "pinFinal": "넥스트 젠 토요일 4강(12/12): 란달루체(3-0)-사카모토(2-1) 19시 CET; 쿰스타트(3-0)-블랑쉬(2-1).",
     "openClosed": "US오픈 종료",
     "men": "남자",
     "women": "여자",
@@ -320,7 +320,7 @@ export const PLAYGROUND: Record<Locale, PlaygroundCopy> = {
   },
   "ar": {
     "champions": "الأبطال",
-    "pinFinal": "نكست جن ATP فاينلز (9-13 ديسمبر): كومستات 3-0 دون خسارة مجموعة ولاندالوسي 3-0 الى نصف النهائي.",
+    "pinFinal": "نصف نهائي نكست جن السبت (12 ديسمبر): لاندالوسي (3-0) ضد ساكاموتو (2-1) وكومستات (3-0) ضد بلانش (2-1).",
     "openClosed": "اختتام بطولة أمريكا المفتوحة",
     "men": "الرجال",
     "women": "السيدات",
