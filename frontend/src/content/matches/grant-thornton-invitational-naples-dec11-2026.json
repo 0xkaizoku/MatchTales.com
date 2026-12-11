@@ -1,0 +1,101 @@
+{
+  "slug": "grant-thornton-invitational-naples-dec11-2026",
+  "headline": "Grant Thornton Invitational Round 1 Today: 16 PGA/LPGA mixed teams chase $4.1M purse at Tiburon Dec 11-13",
+  "whyCareScore": 8.6,
+  "whyCareReason": "Nelly Korda teams with Albany breakout Michael Brennan while defending champions Andrew Novak & Lauren Coughlin open Round 1 scramble action Friday in Naples.",
+  "teaser": "Scramble, Foursomes, and Modified Four-Ball decide a $4.1M mixed-team showdown at Tiburon Golf Club after Scottie Scheffler (-22) and Joaquin Niemann (-14) swept Dec 6 trophies.",
+  "story": "Mixed-team fireworks ignite today, Friday 11 December, at Tiburon Golf Club in Naples, Florida as 16 PGA Tour and LPGA pairings open Round 1 Scramble play in the 2026 Grant Thornton Invitational ($4.1 million purse, Dec 11-13).\n\nDefending champions Andrew Novak and Lauren Coughlin face stacked pairs including Nelly Korda beside Hero World Challenge T9 breakout Michael Brennan (stepping in for Charley Hull), Lydia Ko and Blades Brown, Brooke Henderson and Corey Conners, Akshay Bhatia and Ruoning Yin, plus Tom Kim and Haeran Ryu.\n\nThe Naples spotlight follows Sunday 6 December champions: Scottie Scheffler fired a bogey-free 64 for 22 under (266) and his third Hero World Challenge win (Woods 19th, +12), while Joaquin Niemann captured the 122nd Australian Open playoff at Kingston Heath after deadlocking Ryo Hisatsune at 14 under.",
+  "stakes": "Scramble Friday leads into Saturday Foursomes and Sunday Modified Four-Ball for equal PGA/LPGA $4.1M prize money.",
+  "rivalryAngle": "PGA Tour & LPGA stars team up across three distinct team scoring formats in Southwest Florida.",
+  "funFacts": [
+    "16 PGA Tour & LPGA mixed pairs compete Dec 11-13 at Tiburon Golf Club ($4.1M equal purse).",
+    "Nelly Korda joins Michael Brennan after Brennan finished T9 (-10) at Albany last week.",
+    "Andrew Novak & Lauren Coughlin defend; Lydia Ko pairs with Blades Brown."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Michael Brennan & Nelly Korda",
+      "team": "Team USA",
+      "hook": "Albany T9 breakout steps in after Charley Hull withdrawal alongside World No. 2 Korda."
+    },
+    {
+      "name": "Andrew Novak & Lauren Coughlin",
+      "team": "Defending Champions",
+      "hook": "Open Friday Round 1 scramble defending their Naples mixed-team crown."
+    }
+  ],
+  "headToHead": "11-13 December 2026. Tiburon Golf Club, Naples, Florida. Grant Thornton Invitational.",
+  "tags": [
+    "golf",
+    "pga-tour",
+    "lpga",
+    "grant-thornton-invitational",
+    "korda",
+    "brennan",
+    "scheffler"
+  ],
+  "home": "Nelly Korda & Michael Brennan",
+  "away": "Lauren Coughlin & Andrew Novak",
+  "homeCode": "USA",
+  "awayCode": "USA",
+  "homeFlag": "us",
+  "awayFlag": "us",
+  "group": "Grant Thornton Invitational",
+  "matchday": 1,
+  "date": "2026-12-11",
+  "time": "09:00 EST",
+  "venue": "Tiburon Golf Club",
+  "city": "Naples",
+  "status": "UPCOMING",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": false,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "golf",
+  "competition": "pga-tour-2026",
+  "format": "leaderboard",
+  "season": "2026-27",
+  "roundLabel": "Grant Thornton Invitational · Round 1 Today",
+  "resultSummary": "TODAY R1 (11-13 Dec): 16 PGA/LPGA teams in Naples ($4.1M). Last Sun: Scheffler -22 Hero, Niemann -14 Aus Open.",
+  "leaderboard": [
+    {
+      "pos": "Team",
+      "name": "Andrew Novak & Lauren Coughlin",
+      "score": "Defending",
+      "note": "2025 Naples winners"
+    },
+    {
+      "pos": "Team",
+      "name": "Michael Brennan & Nelly Korda",
+      "score": "Featured",
+      "note": "Brennan replaces Charley Hull"
+    },
+    {
+      "pos": "Team",
+      "name": "Blades Brown & Lydia Ko",
+      "score": "Featured",
+      "note": "Friday Scramble group"
+    },
+    {
+      "pos": "Team",
+      "name": "Corey Conners & Brooke Henderson",
+      "score": "Featured",
+      "note": "Canadian duo"
+    }
+  ],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "PGA Tour / Grant Thornton Official: 2026 16-Team Field & Schedule",
+      "url": "https://grantthorntoninvitational.com/"
+    },
+    {
+      "name": "FairwayToGreen / Golf Channel: Brennan Joins Korda in Naples",
+      "url": "https://www.pgatour.com/"
+    }
+  ]
+}

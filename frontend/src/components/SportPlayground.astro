@@ -102,7 +102,7 @@ const hoopsPairs = [
         </svg>
         <div class="kick-clock">
           <p class="text-[11px] font-sans uppercase tracking-wide text-muted">{copy.countdownTnf}</p>
-          <p id="nfl-clock" class="font-head text-4xl sm:text-5xl tabular-nums tracking-tight">30-27</p>
+          <p id="nfl-clock" class="font-head text-4xl sm:text-5xl tabular-nums tracking-tight">10-9</p>
         </div>
       </div>
       <ol class="slate">
@@ -299,7 +299,7 @@ const hoopsPairs = [
 
       if (sport === 'football') {
         const el = document.getElementById('nfl-clock');
-        if (el) el.textContent = '41-31';
+        if (el) el.textContent = '10-9';
         root.querySelectorAll('.slate-row').forEach((row) => {
           row.addEventListener('pointerenter', () => setOn(root.querySelectorAll('.slate-row'), row));
           row.addEventListener('focus', () => setOn(root.querySelectorAll('.slate-row'), row));

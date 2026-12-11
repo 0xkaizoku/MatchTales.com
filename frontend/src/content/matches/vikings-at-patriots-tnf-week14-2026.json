@@ -1,0 +1,71 @@
+{
+  "slug": "vikings-at-patriots-tnf-week14-2026",
+  "headline": "TNF Final: Jacob Thomas seals last-minute pick as 10-3 Vikings escape Foxborough 10-9 over Patriots",
+  "whyCareScore": 9.0,
+  "whyCareReason": "After a scoreless first half and three Minnesota turnovers, Jordan Mason 3-yard TD run and Jacob Thomas final-minute INT lifted Vikings to 10-3 while dropping New England to 7-6.",
+  "teaser": "Minnesota survived a snowy defensive war in New England on 10 December, climbing to 10-3 ahead of Sunday Week 14 battles led by 10-2 Bills at Packers.",
+  "story": "Neither offense found the end zone until after halftime Thursday night, 10 December, as the Minnesota Vikings outlasted the New England Patriots 10-9 inside Foxborough to reach 10-3 in the NFC Wild Card push.\n\nRunning back Jordan Mason plowed three yards for the evening lone touchdown in the third quarter against three New England field goals, and defensive back Jacob Thomas closed out the night by intercepting the Patriots in the final minute.\n\nThe win dropped New England to 7-6 just outside the AFC bracket one week after stunning Buffalo 26-24, setting up Sunday December 13 matchups featuring 10-2 Bills at 7-5 Packers and Rams at 11-1 San Francisco.",
+  "stakes": "Vikings hit double-digit wins (10-3) in loaded NFC; Patriots drop to 7-6 in AFC Wild Card squeeze.",
+  "rivalryAngle": "Cold-weather Week 14 TNF survival test settled by defense in final sixty seconds.",
+  "funFacts": [
+    "Vikings overcame 3 turnovers and 0 first-half points to win 10-9 in Foxborough.",
+    "Jordan Mason scored a 3-yard rushing TD in Q3; Jacob Thomas sealed the win with a final-minute INT.",
+    "Minnesota improved to 10-3 while New England dropped to 7-6."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Jordan Mason",
+      "team": "Minnesota Vikings",
+      "hook": "Scored the game only touchdown on a 3-yard third-quarter run in Foxborough."
+    },
+    {
+      "name": "Jacob Thomas",
+      "team": "Minnesota Vikings",
+      "hook": "Collected the game-sealing final-minute interception at 10-9."
+    }
+  ],
+  "headToHead": "10 December 2026. 8:15 PM ET (Prime Video). Gillette Stadium, Foxborough. Final: Vikings 10, Patriots 9.",
+  "tags": [
+    "football",
+    "nfl",
+    "tnf",
+    "vikings",
+    "patriots",
+    "week-14"
+  ],
+  "home": "New England Patriots",
+  "away": "Minnesota Vikings",
+  "homeCode": "USA",
+  "awayCode": "USA",
+  "homeFlag": "us",
+  "awayFlag": "us",
+  "group": "NFL Week 14 TNF",
+  "matchday": 14,
+  "date": "2026-12-10",
+  "time": "8:15 PM ET",
+  "venue": "Gillette Stadium",
+  "city": "Foxborough",
+  "status": "FINISHED",
+  "homeScore": 9,
+  "awayScore": 10,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/209954/pexels-photo-209954.jpeg",
+  "decidedBy": "regular",
+  "homePen": null,
+  "awayPen": null,
+  "sport": "football",
+  "competition": "nfl-2026",
+  "format": "team-match",
+  "season": "2026",
+  "roundLabel": "NFL Week 14 · Final",
+  "resultSummary": "FINAL (10 Dec TNF): Vikings 10, Patriots 9 (Mason TD, Thomas INT; MIN 10-3, NE 7-6).",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "FOX9 / BringMeTheSports / NBC: Vikings 10, Patriots 9 TNF Recap & 10-3 Record",
+      "url": "https://www.nfl.com/"
+    }
+  ]
+}

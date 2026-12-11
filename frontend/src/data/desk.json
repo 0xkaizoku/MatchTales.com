@@ -1,125 +1,125 @@
 {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-11",
   "premierLeagueTable": [
     {
       "pos": 1,
       "team": "Arsenal",
-      "p": 12,
+      "p": 14,
       "w": 9,
-      "d": 2,
+      "d": 4,
       "l": 1,
-      "gf": 19,
-      "ga": 9,
+      "gf": 21,
+      "ga": 11,
       "gd": 10,
-      "pts": 29
+      "pts": 31
     },
     {
       "pos": 2,
       "team": "Manchester City",
-      "p": 12,
-      "w": 7,
-      "d": 2,
+      "p": 14,
+      "w": 8,
+      "d": 3,
       "l": 3,
-      "gf": 24,
-      "ga": 16,
-      "gd": 8,
-      "pts": 23
+      "gf": 27,
+      "ga": 17,
+      "gd": 10,
+      "pts": 27
     },
     {
       "pos": 3,
-      "team": "Brighton",
-      "p": 12,
+      "team": "Liverpool",
+      "p": 14,
       "w": 7,
-      "d": 1,
+      "d": 4,
+      "l": 3,
+      "gf": 21,
+      "ga": 15,
+      "gd": 6,
+      "pts": 25
+    },
+    {
+      "pos": 4,
+      "team": "Brighton",
+      "p": 14,
+      "w": 7,
+      "d": 3,
       "l": 4,
       "gf": 26,
       "ga": 10,
       "gd": 16,
-      "pts": 22
-    },
-    {
-      "pos": 4,
-      "team": "Liverpool",
-      "p": 12,
-      "w": 6,
-      "d": 4,
-      "l": 2,
-      "gf": 19,
-      "ga": 11,
-      "gd": 8,
-      "pts": 22
+      "pts": 24
     },
     {
       "pos": 5,
-      "team": "Bournemouth",
-      "p": 12,
+      "team": "Leeds",
+      "p": 14,
       "w": 6,
-      "d": 3,
+      "d": 5,
       "l": 3,
-      "gf": 20,
-      "ga": 15,
-      "gd": 5,
-      "pts": 21
+      "gf": 19,
+      "ga": 12,
+      "gd": 7,
+      "pts": 23
     },
     {
       "pos": 6,
       "team": "Brentford",
-      "p": 12,
+      "p": 14,
       "w": 5,
-      "d": 5,
+      "d": 7,
       "l": 2,
-      "gf": 24,
-      "ga": 11,
+      "gf": 26,
+      "ga": 13,
       "gd": 13,
-      "pts": 20
+      "pts": 22
     },
     {
       "pos": 7,
-      "team": "Leeds",
-      "p": 12,
-      "w": 5,
-      "d": 5,
-      "l": 2,
-      "gf": 17,
-      "ga": 9,
-      "gd": 8,
-      "pts": 20
+      "team": "Chelsea",
+      "p": 14,
+      "w": 7,
+      "d": 1,
+      "l": 6,
+      "gf": 27,
+      "ga": 24,
+      "gd": 3,
+      "pts": 22
     },
     {
       "pos": 8,
-      "team": "Tottenham",
-      "p": 12,
-      "w": 5,
-      "d": 3,
+      "team": "Bournemouth",
+      "p": 14,
+      "w": 6,
+      "d": 4,
       "l": 4,
-      "gf": 14,
-      "ga": 11,
+      "gf": 20,
+      "ga": 17,
       "gd": 3,
-      "pts": 18
+      "pts": 22
     },
     {
       "pos": 9,
-      "team": "Everton",
-      "p": 12,
-      "w": 4,
-      "d": 5,
+      "team": "Hull City",
+      "p": 14,
+      "w": 5,
+      "d": 6,
       "l": 3,
-      "gf": 13,
-      "ga": 15,
-      "gd": -2,
-      "pts": 17
+      "gf": 19,
+      "ga": 14,
+      "gd": 5,
+      "pts": 21
     },
     {
       "pos": 10,
-      "team": "Chelsea",
-      "p": 12,
+      "team": "Tottenham",
+      "p": 14,
       "w": 5,
-      "d": 1,
-      "l": 6,
-      "gf": 22,
-      "ga": 23,
-      "gd": -1,
-      "pts": 16
+      "d": 5,
+      "l": 4,
+      "gf": 16,
+      "ga": 13,
+      "gd": 3,
+      "pts": 20
     }
   ],
   "f1Drivers": [
@@ -127,65 +127,65 @@
       "pos": 1,
       "name": "Kimi Antonelli (Champion)",
       "team": "Mercedes",
-      "pts": 427
+      "pts": 442
     },
     {
       "pos": 2,
       "name": "Max Verstappen",
       "team": "Red Bull",
-      "pts": 316
+      "pts": 341
     },
     {
       "pos": 3,
       "name": "George Russell",
       "team": "Mercedes",
-      "pts": 282
+      "pts": 294
     },
     {
       "pos": 4,
-      "name": "Lewis Hamilton",
-      "team": "Ferrari",
-      "pts": 275
+      "name": "Lando Norris",
+      "team": "McLaren",
+      "pts": 284
     },
     {
       "pos": 5,
-      "name": "Lando Norris",
-      "team": "McLaren",
-      "pts": 274
+      "name": "Lewis Hamilton",
+      "team": "Ferrari",
+      "pts": 283
     },
     {
       "pos": 6,
       "name": "Charles Leclerc",
       "team": "Ferrari",
-      "pts": 256
+      "pts": 262
     },
     {
       "pos": 7,
       "name": "Oscar Piastri",
       "team": "McLaren",
-      "pts": 182
+      "pts": 200
     }
   ],
   "f1Constructors": [
     {
       "pos": 1,
       "name": "Mercedes (Champions)",
-      "pts": 709
+      "pts": 736
     },
     {
       "pos": 2,
       "name": "Ferrari",
-      "pts": 531
+      "pts": 545
     },
     {
       "pos": 3,
-      "name": "McLaren",
-      "pts": 456
+      "name": "Red Bull",
+      "pts": 485
     },
     {
       "pos": 4,
-      "name": "Red Bull",
-      "pts": 456
+      "name": "McLaren",
+      "pts": 484
     }
   ],
   "wnbaSeeds": [
@@ -684,7 +684,49 @@
       "time": "8:15 p.m. ET",
       "home": "Los Angeles Rams",
       "away": "Kansas City Chiefs",
-      "note": "UPCOMING TNF (Prime Video): Chiefs (8-3) at Rams (7-4), SoFi Stadium. Week 13 opener after Panthers 38-20 MNF win."
+      "note": "FINAL (TNF): Chiefs 17, Rams 10. Kansas City held Stafford to 126 pass yards; KC 9-3."
+    },
+    {
+      "date": "2026-12-06",
+      "time": "1:00 p.m. ET",
+      "home": "New York Giants",
+      "away": "San Francisco 49ers",
+      "note": "FINAL: 49ers 33, Giants 23 (SF 11-1). Patriots beat Bills 26-24; Cardinals 39-38 Eagles; Lions 20-12 Falcons."
+    },
+    {
+      "date": "2026-12-06",
+      "time": "8:20 p.m. ET",
+      "home": "Houston Texans",
+      "away": "Pittsburgh Steelers",
+      "note": "FINAL (SNF): Steelers 13, Texans 10 (PIT 8-4). Browns beat Bengals 27-10; Broncos 41-10 Dolphins."
+    },
+    {
+      "date": "2026-12-07",
+      "time": "8:15 p.m. ET",
+      "home": "Seattle Seahawks",
+      "away": "Dallas Cowboys",
+      "note": "FINAL (MNF): Seahawks 36, Cowboys 10 at Lumen Field (SEA 7-5)."
+    },
+    {
+      "date": "2026-12-10",
+      "time": "8:15 p.m. ET",
+      "home": "New England Patriots",
+      "away": "Minnesota Vikings",
+      "note": "FINAL (TNF): Vikings 10, Patriots 9. Jordan Mason 3-yd TD run; Jacob Thomas game-ending INT; MIN 10-3, NE 7-6."
+    },
+    {
+      "date": "2026-12-13",
+      "time": "4:25 p.m. ET",
+      "home": "San Francisco 49ers",
+      "away": "Los Angeles Rams",
+      "note": "UPCOMING (W14): 11-1 NFC-leading 49ers host Rams while 9-3 Chiefs visit Cincinnati Bengals."
+    },
+    {
+      "date": "2026-12-13",
+      "time": "8:20 p.m. ET",
+      "home": "Green Bay Packers",
+      "away": "Buffalo Bills",
+      "note": "UPCOMING SNF (NBC): 10-2 Bills visit 7-5 Packers at Lambeau Field in Week 14 primetime."
     }
   ],
   "usOpenQF": [
@@ -867,6 +909,18 @@
       "p1": "Italy",
       "p2": "Spain",
       "status": "FINAL 29 Nov: Italy d Spain 2-1 (Champions, 4-peat: Musetti d Jodar; Alcaraz d Cobolli; Musetti/Vavassori d Alcaraz/Granollers 6-2, 7-5)"
+    },
+    {
+      "draw": "Next Gen Blue Group",
+      "p1": "Jan Kumstat",
+      "p2": "Rei Sakamoto",
+      "status": "BOTH INTO SAT SF: Kumstat 3-0 (0 sets lost, only 8 games dropped; d Sakamoto 4-1, 4-1, 4-1); Sakamoto 2-1"
+    },
+    {
+      "draw": "Next Gen Red Group",
+      "p1": "Martin Landaluce",
+      "p2": "Federico Cina",
+      "status": "DAY 3 (11 Dec): Landaluce 3-0 (d Cina 4-1, 4-2, 4-2) wins group; Blanch & Schwaerzler battle for 2nd"
     }
   ]
 }

@@ -1,0 +1,74 @@
+{
+  "slug": "man-city-vs-chelsea-mw15-dec12-2026",
+  "headline": "Premier League MW15 Preview: Second-placed Man City (27 pts) host surging Chelsea (22 pts) Saturday at Etihad",
+  "whyCareScore": 9.2,
+  "whyCareReason": "After Chelsea routed Liverpool 3-0 and City dropped points in Europe at Barcelona, Saturday 17:30 GMT heavyweight kick tests Arsenal four-point cushion atop the table.",
+  "teaser": "Manchester City look to tighten heat on 31-point Arsenal on Saturday while fifth-through-seventh clubs (Chelsea, Bournemouth, Brentford on 22) chase top-four breaks across MW15.",
+  "story": "Premier League Matchweek 15 peaks Saturday, 12 December (17:30 GMT, Sky Sports) when second-placed Manchester City (27 pts) welcome seventh-placed Chelsea (22 pts) to the Etihad Stadium.\n\nCity seek a swift rebound after drawing Brentford 1-1 last Saturday and falling 2-1 at Barcelona in midweek Champions League action, while Chelsea travel north brimming with momentum following a ruthless 3-0 Matchweek 14 demolition of third-placed Liverpool (Caicedo, Emegha, Estevao).\n\nElsewhere on Saturday at 15:00 GMT, Liverpool (25 pts) host fifth-placed Leeds United (23 pts), Fulham meet Brentford, and Ipswich welcome Newcastle before Sunday sends leaders Arsenal (31 pts) out against Bournemouth.",
+  "stakes": "Man City try to keep pace within striking distance of Arsenal (31 pts) while Chelsea can leap into the top four race.",
+  "rivalryAngle": "Champions League contenders clash 48-72 hours after midweek European tests.",
+  "funFacts": [
+    "Entering MW15: Arsenal 31, Man City 27, Liverpool 25, Brighton 24, Leeds 23, Brentford/Chelsea/Bournemouth 22.",
+    "Chelsea smashed Liverpool 3-0 on Dec 5 in MW14; Man City drew Brentford 1-1.",
+    "Saturday 15:00 GMT also sends fifth-placed Leeds (23 pts) to Anfield against Liverpool (25)."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Erling Haaland",
+      "team": "Manchester City",
+      "hook": "Scored in both MW13 (Leeds 2-0) and MW14 (Brentford 1-1) entering Saturday clash."
+    },
+    {
+      "name": "Estevao",
+      "team": "Chelsea",
+      "hook": "Struck in back-to-back league games against Crystal Palace and Liverpool 3-0."
+    }
+  ],
+  "headToHead": "12 December 2026. 17:30 GMT. Etihad Stadium, Manchester. Matchweek 15.",
+  "tags": [
+    "soccer",
+    "premier-league",
+    "manchester-city",
+    "chelsea",
+    "mw15"
+  ],
+  "home": "Manchester City",
+  "away": "Chelsea",
+  "homeCode": null,
+  "awayCode": null,
+  "homeFlag": "",
+  "awayFlag": "",
+  "group": "Premier League MW15",
+  "matchday": 15,
+  "date": "2026-12-12",
+  "time": "17:30 GMT",
+  "venue": "Etihad Stadium",
+  "city": "Manchester",
+  "status": "UPCOMING",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/399187/pexels-photo-399187.jpeg",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "soccer",
+  "competition": "premier-league-2026-27",
+  "format": "team-match",
+  "season": "2026-27",
+  "roundLabel": "Premier League · Matchweek 15",
+  "resultSummary": "UPCOMING Sat 12 Dec (17:30 GMT): Man City (27) vs Chelsea (22). Earlier Sat: Liverpool (25) vs Leeds (23).",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "Premier League Official: MW15 Schedule & MW14 Table",
+      "url": "https://www.premierleague.com/fixtures"
+    },
+    {
+      "name": "SportGrill: MW13 & MW14 Goals Breakdown",
+      "url": "https://www.goal.com/"
+    }
+  ]
+}

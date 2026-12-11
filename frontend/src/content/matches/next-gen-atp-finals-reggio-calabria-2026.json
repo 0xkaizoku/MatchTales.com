@@ -1,11 +1,11 @@
 {
   "slug": "next-gen-atp-finals-reggio-calabria-2026",
-  "headline": "Next Gen ATP Finals next: Reggio Calabria hosts December 9-13 showcase after Italy Davis Cup four-peat",
+  "headline": "Next Gen ATP Finals Day 3: Kumstat (3-0, 0 sets lost) and Landaluce (3-0) sweep into Reggio Calabria semifinals",
   "whyCareScore": 8.2,
-  "whyCareReason": "With the ATP calendar quiet on 1 December after Italy defeated Spain 2-1 in Bologna, attention shifts to next week Next Gen ATP Finals in Reggio Calabria (9-13 December).",
-  "teaser": "Italy celebrate four straight Davis Cup titles as PalaCalafiore in Reggio Calabria prepares to stage the Next Gen ATP Finals from 9 to 13 December.",
-  "story": "The official ATP Tour calendar sits quiet on 1 December as Italy celebrate defeating Spain 2-1 in Bologna on 29 November for a fourth straight Davis Cup championship without Jannik Sinner. Lorenzo Musetti defeated Rafael Jodar 6-7(4), 6-2, 6-1, Carlos Alcaraz leveled past Flavio Cobolli 6-2, 7-6(4), and Musetti teamed with Andrea Vavassori to down Alcaraz and Marcel Granollers 6-2, 7-5.\n\nNext up on the ATP schedule is the 20-and-under Next Gen ATP Finals at PalaCalafiore in Reggio Calabria, Italy, running 9 to 13 December on indoor hard courts. Confirmed contenders include Martin Landaluce, Moise Kouame, Rei Sakamoto, Federico Cina, Darwin Blanch, Jan Kumstat, Joel Schwaerzler, and wildcard Pierluigi Basile, following 2025 champion Learner Tien.\n\nUnited Cup 2027 then opens the new team season from 1 to 10 January in Perth and Sydney.",
-  "stakes": "Italy hold the Davis Cup crown for a fourth consecutive year; Reggio Calabria stages the final ATP event of 2026 next week.",
+  "whyCareReason": "Jan Kumstat made tournament history reaching semifinals without losing a set (only 8 games dropped) while top seed Martin Landaluce swept Red Group 3-0 ahead of Saturday semifinals.",
+  "teaser": "Kumstat and Rei Sakamoto advance from Blue Group alongside top-seeded Spaniard Martin Landaluce (3-0 d Cina 4-1, 4-2, 4-2), leaving Blanch vs Schwaerzler to settle the final berth.",
+  "story": "Round-robin action from 9 to 11 December at PalaCalafiore in Reggio Calabria delivered a pair of spotless 3-0 semifinalists ahead of Saturday December 12 knockout play.\n\nIn Blue Group, sixth seed Jan Kumstat dropped zero sets and just eight total games across three victories over Rei Sakamoto (4-1, 4-1, 4-1), Moise Kouame (4-0, 4-1, 4-2), and Pierluigi Basile (4-1, 4-0, 4-1). Sakamoto joined him at 2-1 by beating Kouame 4-3(4), 4-2, 4-1 on Friday.\n\nIn Red Group, top seed Martin Landaluce completed a 3-0 sweep by easing past home hope Federico Cina 4-1, 4-2, 4-2 on Friday after earlier wins over Joel Schwaerzler (4-1, 4-2, 4-2) and Darwin Blanch (4-1, 4-2, 4-3(4)), leaving Blanch and Schwaerzler battling for the fourth semifinal ticket.",
+  "stakes": "Kumstat, Landaluce, and Sakamoto await the final Red Group survivor in Saturday December 12 Reggio Calabria semifinals before Sunday final.",
   "rivalryAngle": "A home Italian showcase in Calabria follows Bologna four-peat glory.",
   "funFacts": [
     "Italy became the first nation since USA (1968-1972) to win four consecutive Davis Cup titles.",
@@ -14,14 +14,14 @@
   ],
   "keyPlayers": [
     {
-      "name": "Lorenzo Musetti",
-      "team": "Italy",
-      "hook": "Won opening singles and decisive championship doubles in the 29 November Davis Cup Final."
+      "name": "Jan Kumstat",
+      "team": "Czechia",
+      "hook": "Swept Blue Group 3-0 without dropping a set and lost only 8 games across 9 sets."
     },
     {
       "name": "Martin Landaluce",
       "team": "Spain",
-      "hook": "Headline qualifier bound for Reggio Calabria Next Gen ATP Finals (9-13 Dec)."
+      "hook": "No. 1 seed went 3-0 in Red Group topped by 4-1, 4-2, 4-2 victory over Federico Cina."
     }
   ],
   "headToHead": "9-13 December 2026. Next Gen ATP Finals. PalaCalafiore, Reggio Calabria, Italy.",
@@ -32,16 +32,16 @@
     "davis-cup",
     "italy"
   ],
-  "home": "Next Gen ATP Finals",
-  "away": "Reggio Calabria field",
-  "homeCode": "ITA",
-  "awayCode": null,
-  "homeFlag": "it",
-  "awayFlag": "",
+  "home": "Martin Landaluce",
+  "away": "Jan Kumstat",
+  "homeCode": "ESP",
+  "awayCode": "CZE",
+  "homeFlag": "es",
+  "awayFlag": "cz",
   "group": "ATP",
   "matchday": 0,
-  "date": "2026-12-09",
-  "time": "TBD",
+  "date": "2026-12-12",
+  "time": "19:00 CET",
   "venue": "PalaCalafiore",
   "city": "Reggio Calabria",
   "status": "UPCOMING",
@@ -57,22 +57,18 @@
   "competition": "atp-next-gen-2026",
   "format": "singles",
   "season": "2026",
-  "roundLabel": "Next Gen ATP Finals · Preview",
-  "resultSummary": "UPCOMING 9-13 Dec Reggio Calabria. Davis Cup Final 29 Nov: Italy 2-1 Spain.",
+  "roundLabel": "Next Gen ATP Finals · Saturday Semifinals",
+  "resultSummary": "ROUND ROBIN COMPLETE BLUE: Kumstat 3-0, Sakamoto 2-1; RED: Landaluce 3-0. Semis Sat 12 Dec, Final Sun 13 Dec.",
   "leaderboard": [],
   "tennisSets": [],
   "sources": [
     {
-      "name": "ATP Tour Official: 2026 Next Gen ATP Finals Reggio Calabria 9-13 Dec & Field",
+      "name": "ATP Tour / ProTennisLive: Reggio Calabria Day 1-3 Results & Standings",
       "url": "https://www.atptour.com/"
     },
     {
-      "name": "Davis Cup Official: Italy 2-1 Spain Four-Peat 29 Nov",
-      "url": "https://www.daviscup.com/en/"
-    },
-    {
-      "name": "United Cup Official: 2027 Tournament 1-10 Jan Perth & Sydney",
-      "url": "https://www.unitedcup.com/en/about/overview"
+      "name": "Next Gen ATP Finals Official: Jan Kumstat Perfect 3-0 History",
+      "url": "https://www.nextgenatpfinals.com/en"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "slug": "chiefs-at-rams-tnf-week13-2026",
-  "headline": "Thursday Night Football: 8-3 Chiefs visit 7-4 Rams at SoFi to open NFL Week 13",
+  "headline": "TNF Final: Kansas City defense clamps down on Matthew Stafford as Chiefs win 17-10 in Inglewood",
   "whyCareScore": 9.1,
   "whyCareReason": "Kansas City (8-3) face Los Angeles (7-4) on Prime Video to launch Week 13 after Carolina crushed Tampa Bay 38-20 to close Week 12 at 6-5.",
-  "teaser": "Week 13 kicks off Thursday, 3 December, 8:15 PM ET on Prime Video at SoFi Stadium after Carolina surged clear in the NFC South behind Chuba Hubbard 198 yards.",
-  "story": "NFL Week 13 opens Thursday night, 3 December, at SoFi Stadium (8:15 PM ET, Prime Video) with the Kansas City Chiefs (8-3) visiting the Los Angeles Rams (7-4).\n\nKansas City fell 13-10 on Thanksgiving in Buffalo on Tyler Bass 57-yard walk-off kick and trail the 10-1 Bills in the AFC race. Los Angeles hold a 7-4 record following their 26-13 Netflix triumph over Green Bay on 25 November.\n\nWeek 12 wrapped Monday night in dramatic fashion as Carolina routed Tampa Bay 38-20 behind Chuba Hubbard 198 rushing yards, 3 TDs and Bryce Young 304 passing yards to move to 6-5 in the NFC South (buccaneers 3-8), joining Sunday headline winner San Francisco (10-1 after 9 sacks in a 20-17 win over Seattle).",
+  "teaser": "Despite two Patrick Mahomes interceptions, Kansas City limited Los Angeles to 126 passing yards to improve to 9-3 atop Week 13 Thursday Night Football.",
+  "story": "Defense carried the Kansas City Chiefs (9-3) to a gritty 17-10 Thursday Night Football victory over the Los Angeles Rams (7-5) at SoFi Stadium on 3 December.\n\nEven with Patrick Mahomes tossing two interceptions, Kansas City stifled Matthew Stafford to 126 passing yards all evening to open Week 13 on Prime Video.\n\nSunday Week 13 saw San Francisco improve to 11-1 by beating the Giants 33-23, New England stun Buffalo 26-24, Arizona edge Philadelphia 39-38, Pittsburgh top Houston 13-10 on SNF, and Seattle crush Dallas 36-10 on Monday night.",
   "stakes": "Chiefs look to keep pace near the top of the AFC behind 10-1 Buffalo; Rams pursue NFC wild-card traction behind 10-1 San Francisco.",
   "rivalryAngle": "Heavyweight AFC-NFC clash under Inglewood primetime lights to launch December football.",
   "funFacts": [
@@ -45,31 +45,27 @@
   "time": "8:15 PM ET",
   "venue": "SoFi Stadium",
   "city": "Inglewood",
-  "status": "UPCOMING",
-  "homeScore": null,
-  "awayScore": null,
-  "marquee": true,
+  "status": "FINISHED",
+  "homeScore": 10,
+  "awayScore": 17,
+  "marquee": false,
   "liveMinute": null,
   "image": "https://images.pexels.com/photos/1884574/pexels-photo-1884574.jpeg",
-  "decidedBy": null,
+  "decidedBy": "regular",
   "homePen": null,
   "awayPen": null,
   "sport": "football",
   "competition": "nfl-2026",
   "format": "team-match",
   "season": "2026",
-  "roundLabel": "NFL Week 13 · Thursday Night Football",
-  "resultSummary": "UPCOMING Thu 3 Dec 8:15 PM ET Prime: Chiefs (8-3) at Rams (7-4). W12 MNF Final: Panthers 38-20 Buccaneers.",
+  "roundLabel": "NFL Week 13 · Final",
+  "resultSummary": "FINAL (3 Dec TNF): Chiefs 17, Rams 10 (Stafford held to 126 pass yds; KC 9-3).",
   "leaderboard": [],
   "tennisSets": [],
   "sources": [
     {
-      "name": "NFL.com Schedule Week 13: Chiefs at Rams Thursday 8:15 PM ET Prime",
-      "url": "https://www.nfl.com/schedules/2026/REG13"
-    },
-    {
-      "name": "Buccaneers.com / Panthers.com: Panthers 38-20 Buccaneers MNF Final",
-      "url": "https://www.panthers.com/"
+      "name": "StatMuse / Flashscore: Chiefs 17, Rams 10 TNF Box Score",
+      "url": "https://www.nfl.com/"
     }
   ]
 }

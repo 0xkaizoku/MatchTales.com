@@ -1,16 +1,16 @@
 {
   "slug": "abu-dhabi-gp-yas-marina-finale-2026",
-  "headline": "Abu Dhabi Finale Week (Dec 4-6): Red Bull hold 456-456 countback edge over McLaren heading to Yas Marina",
+  "headline": "Abu Dhabi GP Final: Verstappen takes 58-lap win ahead of Piastri as Red Bull edge McLaren 485-484 by 1 point",
   "whyCareScore": 9.4,
-  "whyCareReason": "After Qatar left McLaren and Red Bull tied 456-456 for Constructors P3, George Russell (282), Lewis Hamilton (275), and Lando Norris (274) settle P3 overall under Yas Marina lights.",
-  "teaser": "McLaren must outscore Red Bull at Yas Marina because Verstappen 4 GP wins trump Norris 3 wins in a 456-456 tie, while eight points split Russell, Hamilton, and Norris.",
-  "story": "One round remains in the 2026 Formula 1 season, and Yas Marina Circuit prepares for a winner-take-all midfield-of-giants showdown from 3 to 6 December in Abu Dhabi.\n\nWhile Kimi Antonelli (427 pts) and Mercedes (709 pts) own both world crowns, Max Verstappen (316 pts) has locked in Drivers P2, and Ferrari (531 pts) hold second in Constructors, everything else breaks wide open after Sunday Qatar GP. Red Bull and McLaren stand level at 456 Constructors points apiece.\n\nEqually fierce is the three-way sprint for third place in the Drivers Championship: George Russell (282 pts) holds a seven-point edge over Lewis Hamilton (275) and eight over Lando Norris (274).",
+  "whyCareReason": "Max Verstappen beat Oscar Piastri by 1.672s while Lando Norris (P5 after a 5s track penalty) left Red Bull one point clear of McLaren (485-484) and George Russell third overall (294).",
+  "teaser": "Verstappen victory (1:27:36.635) and Isack Hadjar P8 lifted Red Bull over McLaren 485-484 in a thrilling Yas Marina finale behind champion Kimi Antonelli (442).",
+  "story": "Max Verstappen won the season-ending Abu Dhabi Grand Prix on Sunday, 6 December, crossing the Yas Marina finish line in 1:27:36.635 to beat McLaren Oscar Piastri (+1.672s) and newly crowned 2026 World Champion Kimi Antonelli (+2.315s).\n\nMercedes teammate George Russell placed fourth (+9.533s) to clinch Drivers third on 294 points, while fifth-placed Lando Norris (+13.790s) suffered a decisive five-second penalty for leaving the track and gaining an advantage, costing McLaren P3 Constructors against Red Bull by a single point (485 to 484).\n\nMercedes closed the 2026 campaign with 736 Constructors points ahead of Ferrari (545, with Lewis Hamilton P6 at Yas Marina on 283 Drivers points and Charles Leclerc P7 on 262).",
   "stakes": "Millions in prize-fund Constructors money between Red Bull (456) and McLaren (456), plus final Drivers P3 honors.",
   "rivalryAngle": "Zero-margin showdown under Abu Dhabi twilight between Verstappen and Norris, alongside Russell defending P3 against Hamilton.",
   "funFacts": [
-    "Red Bull lead McLaren on countback at 456 points (Verstappen 4 wins vs Norris 3 wins), forcing McLaren to outscore them outright.",
-    "George Russell (282), Lewis Hamilton (275), and Lando Norris (274) sit within eight points for Drivers P3.",
-    "Freshly crowned champion Kimi Antonelli (427) became the youngest Formula 1 World Champion in history."
+    "Red Bull (485 pts) beat McLaren (484 pts) by one single point after Verstappen victory, Hadjar P8, and Norris 5-second penalty.",
+    "Mercedes (736) and Champion Kimi Antonelli (442) swept both titles; George Russell finished P3 (294).",
+    "Max Verstappen clinched Drivers P2 with 341 points ahead of Russell (294), Norris (284), and Hamilton (283)."
   ],
   "keyPlayers": [
     {
@@ -35,22 +35,22 @@
     "norris",
     "russell"
   ],
-  "home": "Lando Norris",
-  "away": "George Russell",
-  "homeCode": "ENG",
-  "awayCode": "ENG",
-  "homeFlag": "gb-eng",
-  "awayFlag": "gb-eng",
+  "home": "Max Verstappen",
+  "away": "Oscar Piastri",
+  "homeCode": "NED",
+  "awayCode": "AUS",
+  "homeFlag": "nl",
+  "awayFlag": "au",
   "group": "Formula 1 Finale",
   "matchday": 23,
   "date": "2026-12-06",
   "time": "17:00 GST",
   "venue": "Yas Marina Circuit",
   "city": "Abu Dhabi",
-  "status": "UPCOMING",
+  "status": "FINISHED",
   "homeScore": null,
   "awayScore": null,
-  "marquee": true,
+  "marquee": false,
   "liveMinute": null,
   "image": "https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg",
   "decidedBy": null,
@@ -60,49 +60,49 @@
   "competition": "f1-2026",
   "format": "race",
   "season": "2026",
-  "roundLabel": "Round 23 · Abu Dhabi Finale",
-  "resultSummary": "UPCOMING (3-6 Dec): Red Bull 456, McLaren 456. Drivers: Russell 282, Hamilton 275, Norris 274.",
+  "roundLabel": "Round 23 · Abu Dhabi GP Final",
+  "resultSummary": "FINAL (6 Dec): 1. Verstappen (1:27:36.635), 2. Piastri (+1.672s), 3. Antonelli (+2.315s). Constructors: RB 485, McLaren 484.",
   "leaderboard": [
     {
       "pos": "1",
-      "name": "Kimi Antonelli (Champion)",
-      "score": "427 pts",
-      "note": "Mercedes (709)"
+      "name": "Max Verstappen (Red Bull)",
+      "score": "1:27:36.635",
+      "note": "341 final pts (P2 Drivers)"
     },
     {
       "pos": "2",
-      "name": "Max Verstappen (Clinched P2)",
-      "score": "316 pts",
-      "note": "Red Bull (456)"
+      "name": "Oscar Piastri (McLaren)",
+      "score": "+1.672s",
+      "note": "200 final pts (P7 Drivers)"
     },
     {
       "pos": "3",
-      "name": "George Russell",
-      "score": "282 pts",
-      "note": "Mercedes"
+      "name": "Kimi Antonelli (Mercedes)",
+      "score": "+2.315s",
+      "note": "442 pts (2026 World Champion)"
     },
     {
       "pos": "4",
-      "name": "Lewis Hamilton",
-      "score": "275 pts",
-      "note": "Ferrari (531)"
+      "name": "George Russell (Mercedes)",
+      "score": "+9.533s",
+      "note": "294 final pts (P3 Drivers)"
     },
     {
       "pos": "5",
-      "name": "Lando Norris",
-      "score": "274 pts",
-      "note": "McLaren (456)"
+      "name": "Lando Norris (McLaren)",
+      "score": "+13.790s",
+      "note": "5s pen; 284 pts (P4 Drivers)"
     }
   ],
   "tennisSets": [],
   "sources": [
     {
-      "name": "Formula 1 Official: 2026 Abu Dhabi Grand Prix Schedule",
-      "url": "https://www.formula1.com/en/racing/2026/abu-dhabi"
+      "name": "Formula 1 Official / Crash.net: 2026 Abu Dhabi GP Full Classification & Standings",
+      "url": "https://www.formula1.com/"
     },
     {
-      "name": "RacingNews365: Constructors Tied Entering Abu Dhabi Finale",
-      "url": "https://racingnews365.com/formula-1-calendar-2026"
+      "name": "Grande Premio / CoffeeCorner: Russell 294 & Red Bull 485 vs McLaren 484 Final Table",
+      "url": "https://www.crash.net/f1"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "slug": "hero-world-challenge-albany-preview-2026",
-  "headline": "Hero World Challenge: Tiger Woods returns Thursday; Michael Brennan replaces Russell Henley",
+  "headline": "Hero World Challenge Final: Scottie Scheffler shoots closing 64 (-22) for 3rd title; Brennan T9, Woods 19th",
   "whyCareScore": 9.0,
-  "whyCareReason": "Woods tees it up at Albany for the first time since the 2024 Open as Michael Brennan steps into the 20-man field for Russell Henley, with Scheffler and Matsuyama leading.",
-  "teaser": "Thursday 3 December at Albany: Woods, Scheffler, and defending champ Matsuyama, with Brennan in for Henley. Kingston Heath runs the Australian Open the same four days.",
-  "story": "The Hero World Challenge opens Thursday, 3 December, at Albany Golf Course in the Bahamas. Host Tiger Woods is in the 20-player field for his first start since the 2024 Open Championship at Royal Troon.\n\nGolf Channel and PGA Tour confirmed Michael Brennan as the late replacement for Russell Henley. Gary Woodland earlier withdrew after knee surgery and was replaced by Keegan Bradley. World No. 1 Scottie Scheffler and defending champion Hideki Matsuyama headline a field that also includes Xander Schauffele, Matt Fitzpatrick, Justin Thomas, and Rickie Fowler. Purse is $5 million. Round 1 television is 1:30 to 4:30 PM ET on Golf Channel.\n\nThe same Thursday-to-Sunday window stages the 122nd Australian Open at Kingston Heath, with Rory McIlroy, Open champion Ryan Fox, Cameron Smith, Adam Scott, and Min Woo Lee in the Stonehaven Cup field.",
+  "whyCareReason": "Scheffler surged to 266 (-22) to beat Cameron Young (-20) by two at Albany while Joaquin Niemann won the 122nd Australian Open playoff at Kingston Heath.",
+  "teaser": "Scottie Scheffler bogey-free Sunday 64 sealed his third Hero World Challenge win (-22), rookie replacement Michael Brennan impressed T9 (-10), and Tiger Woods shot +12 (300).",
+  "story": "Scottie Scheffler captured his third Hero World Challenge crown on Sunday, 6 December, closing with a bogey-free 64 to reach 22 under (266) at Albany Golf Course and outlast Cameron Young (-20) by two shots.\n\nSi Woo Kim, Xander Schauffele, and Sam Burns shared third at 14 under, while late replacement Michael Brennan finished an impressive tied ninth at 10 under (68-73-69-68, 278) and tournament host Tiger Woods ended 19th at 12 over (77-75-73-75, 300).\n\nOn the exact same Sunday in Melbourne, Chile Joaquin Niemann claimed his second Australian Open title at Kingston Heath, defeating Ryo Hisatsune (course-record 63) with a birdie on the first extra playoff hole after finishing deadlocked at 14 under.",
   "stakes": "Official World Golf Ranking points on New Providence while three 155th Open Championship places lie up for grabs in Melbourne.",
   "rivalryAngle": "Scheffler hunts another victory at Albany while McIlroy returns to revered Melbourne Sandbelt turf.",
   "funFacts": [
@@ -42,14 +42,14 @@
   "awayFlag": "jp",
   "group": "Hero World Challenge",
   "matchday": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-06",
   "time": "11:00 EST",
   "venue": "Albany Golf Course",
   "city": "New Providence",
-  "status": "UPCOMING",
+  "status": "FINISHED",
   "homeScore": null,
   "awayScore": null,
-  "marquee": true,
+  "marquee": false,
   "liveMinute": null,
   "image": "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg",
   "decidedBy": null,
@@ -59,43 +59,49 @@
   "competition": "pga-tour-2026",
   "format": "leaderboard",
   "season": "2026-27",
-  "roundLabel": "Hero World Challenge · Preview",
-  "resultSummary": "UPCOMING 3-6 Dec Albany: Woods, Scheffler, Matsuyama; Brennan in for Henley. Australian Open same week at Kingston Heath.",
+  "roundLabel": "Hero World Challenge · Final",
+  "resultSummary": "FINAL (6 Dec): Scottie Scheffler -22 (266) d Cameron Young -20; Australian Open: Niemann (-14) d Hisatsune in playoff.",
   "leaderboard": [
     {
       "pos": "1",
       "name": "Scottie Scheffler",
-      "score": "Top seed",
-      "note": "2023-24 winner"
+      "score": "-22 (266)",
+      "note": "67-67-68-64; 3rd Albany win"
     },
     {
       "pos": "2",
-      "name": "Hideki Matsuyama",
-      "score": "Defending",
-      "note": "2025 Albany champion"
+      "name": "Cameron Young",
+      "score": "-20",
+      "note": "Solo second at Albany"
     },
     {
-      "pos": "3",
+      "pos": "T3",
+      "name": "Si Woo Kim / X. Schauffele / S. Burns",
+      "score": "-14",
+      "note": "Tied third place"
+    },
+    {
+      "pos": "T9",
+      "name": "Michael Brennan",
+      "score": "-10 (278)",
+      "note": "68-73-69-68 after Henley WD"
+    },
+    {
+      "pos": "19",
       "name": "Tiger Woods",
-      "score": "Host & Exempt",
-      "note": "Albany tournament host"
-    },
-    {
-      "pos": "4",
-      "name": "Xander Schauffele",
-      "score": "In field",
-      "note": "Top-ranked contender"
+      "score": "+12 (300)",
+      "note": "77-75-73-75; first start since 2024 Open"
     }
   ],
   "tennisSets": [],
   "sources": [
     {
-      "name": "Golf Channel: Michael Brennan subs in for Russell Henley; Woods return",
-      "url": "https://www.golfchannel.com/pga-tour/news/hero-world-challenge-2026-tiger-woods-headlines-full-field-how-to-watch"
+      "name": "PGA Tour / StatSniper: 2026 Hero World Challenge Final Leaderboard (-22 Scheffler)",
+      "url": "https://www.pgatour.com/"
     },
     {
-      "name": "PGA Tour First Look: Woods first start since 2024 Open",
-      "url": "https://www.pgatour.com/article/news/the-first-look/2026/11/30/hero-world-challenge-storylines-preview-albany-tiger-woods-scottie-scheffler-field-tee-times-how-to-watch"
+      "name": "FindYourFairways / The Star: Joaquin Niemann Wins 122nd Australian Open in Playoff",
+      "url": "https://www.europeantour.com/dpworld-tour/"
     }
   ]
 }

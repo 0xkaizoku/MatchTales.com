@@ -1,0 +1,71 @@
+{
+  "slug": "ucl-md6-arsenal-vs-real-madrid-dec09-2026",
+  "headline": "UCL MD6 Final: Kylian Mbappe brace fires unbeaten Real Madrid past Arsenal 4-2 to stay perfect at 18 pts",
+  "whyCareScore": 9.4,
+  "whyCareReason": "Real Madrid clinched top-8 automatic Round of 16 passage with six wins from six in London as Barcelona beat Man City 2-1, Slavia Prague stunned Bayern 5-3, and Porto beat Liverpool 2-1.",
+  "teaser": "Mbappe struck twice in North London as Real Madrid hit 18 points atop the Champions League phase while Barcelona moved second (15) and Arsenal slid to ninth (11).",
+  "story": "Real Madrid preserved an immaculate Champions League record Wednesday, 9 December, dismantling Premier League leaders Arsenal 4-2 at Emirates Stadium behind a Kylian Mbappe brace to hit 18 points from six matches.\n\nA wild Matchday 6 also saw Barcelona overtake second place on 15 points by beating Manchester City 2-1 Tuesday, while Slavia Prague stunned Bayern Munich 5-3 in Germany, FC Porto beat Liverpool 2-1 at Anfield, and Borussia Dortmund toppled Inter Milan 2-1.\n\nAfter six rounds heading into January finals: Real Madrid (18), Barcelona (15), Paris Saint-Germain (14), Como (13), Real Betis (13), Dortmund (13), Liverpool (12), and Sporting CP (11) hold the direct Round of 16 top eight ahead of ninth-placed Arsenal (11) and 11th-placed Manchester City (10).",
+  "stakes": "Real Madrid (18) qualify directly for Round of 16; Arsenal (11, P9) and Man City (10, P11) sit inside playoff danger with two league games left.",
+  "rivalryAngle": "European heavyweight statement in North London highlights a goal-laden Matchday 6.",
+  "funFacts": [
+    "Real Madrid sit top at 18/18 points after beating Arsenal 4-2 behind Mbappe brace.",
+    "Slavia Prague shocked Bayern Munich 5-3 in Munich on 8 December; Barcelona beat Man City 2-1.",
+    "Liverpool lost 2-1 at home to Porto but hold seventh place (12 pts)."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Kylian Mbappe",
+      "team": "Real Madrid",
+      "hook": "Scored twice in North London as Real Madrid moved 6-0-0 on 18 Champions League points."
+    },
+    {
+      "name": "Bukayo Saka",
+      "team": "Arsenal",
+      "hook": "Key attacker for 31-point Premier League leaders Arsenal who sit ninth in Europe (11 pts)."
+    }
+  ],
+  "headToHead": "9 December 2026. UEFA Champions League MD6. London. Final: Arsenal 2-4 Real Madrid.",
+  "tags": [
+    "soccer",
+    "champions-league",
+    "ucl",
+    "arsenal",
+    "real-madrid",
+    "mbappe"
+  ],
+  "home": "Arsenal",
+  "away": "Real Madrid",
+  "homeCode": null,
+  "awayCode": null,
+  "homeFlag": "",
+  "awayFlag": "",
+  "group": "UEFA Champions League MD6",
+  "matchday": 6,
+  "date": "2026-12-09",
+  "time": "20:00 GMT",
+  "venue": "Emirates Stadium",
+  "city": "London",
+  "status": "FINISHED",
+  "homeScore": 2,
+  "awayScore": 4,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/1171084/pexels-photo-1171084.jpeg",
+  "decidedBy": "regular",
+  "homePen": null,
+  "awayPen": null,
+  "sport": "soccer",
+  "competition": "uefa-champions-league-2026-27",
+  "format": "team-match",
+  "season": "2026-27",
+  "roundLabel": "UEFA Champions League · Full Time",
+  "resultSummary": "FINAL (9 Dec UCL MD6): Arsenal 2-4 Real Madrid (Mbappe 2). Also: Barca 2-1 City, Bayern 3-5 Slavia, Liverpool 1-2 Porto.",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "OneFootball / LiveScore: Real Madrid 4-2 Arsenal & UCL MD6 Standings",
+      "url": "https://www.uefa.com/uefachampionsleague/"
+    }
+  ]
+}

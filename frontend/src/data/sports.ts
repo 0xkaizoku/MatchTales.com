@@ -1,6 +1,6 @@
-export const SITE_TODAY = '2026-12-01';
+export const SITE_TODAY = '2026-12-11';
 
-export const SPORT_SLUGS = ['football', 'tennis', 'basketball', 'f1', 'soccer', 'golf'] as const;
+export const SPORT_SLUGS = ['basketball', 'football', 'tennis', 'soccer', 'golf', 'f1'] as const;
 export type SportSlug = (typeof SPORT_SLUGS)[number];
 
 export type SportSpan = 'hero' | 'side' | 'half';
@@ -19,58 +19,45 @@ export type SportMeta = {
   span: SportSpan;
 };
 
-/** Order is "what is on right now", not soccer first. */
+/** Order reflects what is live or on today (11 December 2026). */
 export const SPORTS: SportMeta[] = [
+  {
+    slug: 'basketball',
+    label: 'Basketball',
+    short: 'Hoops',
+    href: '/sport/basketball',
+    tagline: "NBA Cup Championship tonight at Hinkle Fieldhouse: 20-5 Spurs face 16-8 Celtics on Prime Video.",
+    liveNow: "Tonight Fri 11 Dec 8:00 PM ET (Indianapolis): Spurs (20-5) vs Celtics (16-8). Semis (8 Dec): Celtics 111-97 Hawks (Tatum 33/10), Spurs 109-91 Grizzlies (Wembanyama 35/14). QFs (4-5 Dec): Spurs 129-122 Mavs, Hawks 107-98 Sixers, Celtics 117-103 Pistons, Grizzlies 102-88 Blazers.",
+    accent: 'coral',
+    hue: '24 90% 48%',
+    pulse: "NBA CUP FINAL TONIGHT: WEMBANYAMA SPURS (20-5) VS TATUM CELTICS (16-8) AT HINKLE FIELDHOUSE",
+    board: 'Open the floor',
+    span: 'hero',
+  },
   {
     slug: 'football',
     label: 'Football',
     short: 'NFL',
     href: '/sport/football',
-    tagline: "Panthers crush Buccaneers 38-20 on MNF to hit 6-5 before 8-3 Chiefs visit 7-4 Rams on Thursday.",
-    liveNow: "MNF Final (30 Nov): Panthers 38-20 Buccaneers (Hubbard 198 rush yds, 3 TD; Young 304 yds, 2 TD; CAR 6-5). Sun: 49ers 20-17 Seahawks (10-1), Raiders 16-13 Browns, Texans 26-23 Ravens OT. Next TNF (3 Dec 8:15 PM ET Prime): Chiefs (8-3) at Rams (7-4).",
+    tagline: "Vikings nip Patriots 10-9 in Week 14 TNF ahead of Sunday Bills at Packers and Rams at 11-1 49ers.",
+    liveNow: "TNF Final (10 Dec): Vikings 10-9 Patriots (Jordan Mason TD, Jacob Thomas INT; MIN 10-3, NE 7-6). W13: Chiefs 17-10 Rams, Steelers 13-10 Texans, Patriots 26-24 Bills, 49ers 33-23 Giants (11-1 SF), Seahawks 36-10 Cowboys. Sun 13 Dec: Bills (10-2) at Packers, Rams at 49ers.",
     accent: 'coral',
     hue: '14 86% 60%',
-    pulse: "MNF FINAL: PANTHERS 38-20 BUCCANEERS (CAR 6-5 SOLE 1ST); TNF THURSDAY CHIEFS (8-3) AT RAMS (7-4)",
+    pulse: "NFL WEEK 14: VIKINGS HIT 10-3 WITH 10-9 TNF WIN AT FOXBOROUGH BEFORE BILLS AT PACKERS & RAMS AT 49ERS",
     board: 'Open the field',
-    span: 'hero',
+    span: 'side',
   },
   {
     slug: 'tennis',
     label: 'Tennis',
     short: 'Tennis',
     href: '/sport/tennis',
-    tagline: "Italy Davis Cup four-peat stands; Next Gen ATP Finals open 9-13 Dec in Reggio Calabria.",
-    liveNow: "Davis Cup Champions (29 Nov): Italy 2-1 Spain without Sinner (Musetti d Jodar 6-7(4), 6-2, 6-1; Alcaraz d Cobolli 6-2, 7-6(4); Musetti/Vavassori d Alcaraz/Granollers 6-2, 7-5). Next: Next Gen Finals 9-13 Dec.",
+    tagline: "Next Gen ATP Finals in Reggio Calabria (Dec 9-13): Kumstat, Sakamoto, and Landaluce clinch Saturday semifinals.",
+    liveNow: "Reggio Calabria Round Robin (9-11 Dec): Jan Kumstat 3-0 (0 sets lost, 8 games dropped) and Rei Sakamoto 2-1 out of Blue; Martin Landaluce 3-0 (d Cina 4-1, 4-2, 4-2) wins Red; Blanch vs Schwaerzler decides final spot.",
     accent: 'sky',
     hue: '198 88% 45%',
-    pulse: "TENNIS OFF-SEASON: ITALY FOUR-PEAT STANDS; NEXT GEN ATP FINALS 9-13 DEC IN REGGIO CALABRIA",
+    pulse: "NEXT GEN ATP FINALS DAY 3: KUMSTAT & LANDALUCE GO 3-0 INTO SATURDAY REGGIO CALABRIA SEMIFINALS",
     board: 'Open the court',
-    span: 'side',
-  },
-  {
-    slug: 'basketball',
-    label: 'Basketball',
-    short: 'Hoops',
-    href: '/sport/basketball',
-    tagline: "Sixers hold off Grizzlies 103-97 as all eight Tuesday games close; Pacers 124-107 Cavs, Heat 105-100 Hawks.",
-    liveNow: "Tue Finals: Sixers 103-97 Grizzlies (Maxey 29), Pacers 124-107 Cavs (Siakam 38), Heat 105-100 Hawks (Giannis 27), Bulls 123-117 Knicks, Rockets 119-114 Raptors (Barnes 39), Clippers 104-94 Suns, Jazz 114-110 Warriors, Wolves 113-104 Blazers.",
-    accent: 'coral',
-    hue: '24 90% 48%',
-    pulse: "NBA TUESDAY FINALS: SIXERS 103-97 GRIZZLIES (MAXEY 29); SIAKAM 38 AND BARNES 39 LEAD EIGHT-GAME SLATE",
-    board: 'Open the floor',
-    span: 'half',
-  },
-  {
-    slug: 'f1',
-    label: 'Formula 1',
-    short: 'F1',
-    href: '/sport/f1',
-    tagline: "Abu Dhabi finale week: FP1 Friday 13:30 local as Red Bull and McLaren sit 456-456.",
-    liveNow: "Qatar GP Complete: 1. Antonelli (10th win), 2. Russell (+31.4s), 3. Piastri. Standings: Antonelli 427, Verstappen 316, Russell 282, Hamilton 275, Norris 274. Constructors: Mercedes 709, Ferrari 531, Red Bull 456, McLaren 456.",
-    accent: 'sky',
-    hue: '210 90% 48%',
-    pulse: "ABU DHABI FP1 FRIDAY: RED BULL LEAD COUNTBACK OVER MCLAREN IN 456-456 SHOWDOWN; 8 PTS SPLIT P3 TO P5",
-    board: 'Open the grid',
     span: 'half',
   },
   {
@@ -78,11 +65,11 @@ export const SPORTS: SportMeta[] = [
     label: 'Soccer',
     short: 'Soccer',
     href: '/sport/soccer',
-    tagline: "Coventry beat Ipswich 2-0 in first PL meeting since 2001; Arsenal visit Brentford Wednesday still on 29 points.",
-    liveNow: "Final Tue 1 Dec: Coventry 2-0 Ipswich (Thomas-Asante 42, 88). Wed: Brentford vs Arsenal, Man City vs Leeds, Liverpool vs Sunderland. Table: Arsenal 29, Man City 23, Brighton 22, Liverpool 22, Bournemouth 21. Mon: Espanyol 0-0 Getafe.",
+    tagline: "UCL MD6 shocks leave Real Madrid 18/18 at Arsenal (4-2) before Saturday Man City vs Chelsea and Liverpool vs Leeds.",
+    liveNow: "UCL MD6 (8-9 Dec): Real Madrid 4-2 Arsenal, Barcelona 2-1 Man City, Bayern 3-5 Slavia Prague, Liverpool 1-2 Porto. PL MW14: Chelsea 3-0 Liverpool, Spurs 1-1 Arsenal, Brentford 1-1 City. PL Table: Arsenal 31, City 27, Liverpool 25, Brighton 24. Sat: Man City-Chelsea, Liverpool-Leeds.",
     accent: 'pitch',
     hue: '158 42% 22%',
-    pulse: "PREMIER LEAGUE MW13: COVENTRY 2-0 IPSWICH (THOMAS-ASANTE BRACE); ARSENAL VISIT BRENTFORD WEDNESDAY",
+    pulse: "PL MW15 SATURDAY AFTER UCL MD6: ARSENAL LEAD AT 31 BEFORE MAN CITY HOST CHELSEA & LIVERPOOL PLAY LEEDS",
     board: 'Open the pitch',
     span: 'half',
   },
@@ -91,12 +78,25 @@ export const SPORTS: SportMeta[] = [
     label: 'Golf',
     short: 'Golf',
     href: '/sport/golf',
-    tagline: "Tiger Woods tees it up Thursday at Albany; Michael Brennan replaces Russell Henley in the 20-man field.",
-    liveNow: "Dec 3-6: Hero World Challenge (Albany: Scheffler, Matsuyama, Woods; Brennan in for Henley) and Australian Open (Kingston Heath: McIlroy, Fox, Smith, Scott). Sydney Sun: von Dellingshausen won BMW Australian PGA (-16, 272).",
+    tagline: "Grant Thornton Invitational opens today in Naples ($4.1M) after Scheffler (-22) and Niemann (-14) sweep Dec 6.",
+    liveNow: "Today (11-13 Dec): Grant Thornton Invitational 16-team PGA/LPGA scramble (Novak/Coughlin defend, Korda/Brennan, Ko/Brown). Dec 6 Finals: Scottie Scheffler -22 (266) won 3rd Hero title (Woods 19th, +12); Joaquin Niemann -14 won Australian Open playoff over Hisatsune.",
     accent: 'lime',
     hue: '84 55% 38%',
-    pulse: "HERO WORLD CHALLENGE THURSDAY: WOODS RETURNS; BRENNAN REPLACES HENLEY; MCILROY HEADS KINGSTON HEATH",
+    pulse: "GRANT THORNTON ROUND 1 TODAY: MIXED-TEAM DUOS TEE OFF AFTER SCHEFFLER -22 & NIEMANN -14 PLAYOFF WINS",
     board: 'Open the course',
+    span: 'half',
+  },
+  {
+    slug: 'f1',
+    label: 'Formula 1',
+    short: 'F1',
+    href: '/sport/f1',
+    tagline: "2026 Season Complete: Verstappen wins Abu Dhabi finale as Red Bull beat McLaren 485-484 by one point.",
+    liveNow: "Abu Dhabi GP Final (6 Dec): 1. Verstappen (1:27:36.635), 2. Piastri (+1.672s), 3. Antonelli (+2.315s), 4. Russell, 5. Norris (5s pen). Final Drivers: Antonelli 442 (Champ), Verstappen 341, Russell 294, Norris 284, Hamilton 283. Constructors: Mercedes 736, Ferrari 545, Red Bull 485, McLaren 484.",
+    accent: 'sky',
+    hue: '210 90% 48%',
+    pulse: "2026 F1 FINAL ARCHIVE: VERSTAPPEN WINS YAS MARINA; RED BULL PIP MCLAREN 485-484 BEHIND CHAMP ANTONELLI",
+    board: 'Open the grid',
     span: 'half',
   },
 ];

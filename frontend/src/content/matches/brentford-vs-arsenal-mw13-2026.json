@@ -1,10 +1,10 @@
 {
   "slug": "brentford-vs-arsenal-mw13-2026",
-  "headline": "Premier League MW13 Preview: 4-0 Old Trafford conquerors Brentford test leaders Arsenal Wednesday",
+  "headline": "Premier League MW13: Dango Ouattara 88th-minute strike earns Brentford 1-1 draw against Arsenal",
   "whyCareScore": 9.3,
   "whyCareReason": "After smashing Man United 4-0 Saturday and climbing to sixth (20 pts), Brentford host league-leading Arsenal (29 pts) in a crucial midweek London derby.",
-  "teaser": "Brentford ride high off a 4-0 rout at Man United to welcome table-topping Arsenal (29 pts) Wednesday at 20:15 GMT in a stacked Matchweek 13.",
-  "story": "No rest comes in the Premier League festive sprint: fresh from Sunday thrilling 2-2 draw with Manchester City, leaders Arsenal (29 pts) travel across London to face flying Brentford (20 pts) on Wednesday, 2 December (20:15 GMT).\n\nBrentford enter Matchweek 13 in sixth place brimming with confidence after routing Manchester United 4-0 at Old Trafford on Saturday, while Arsenal know Manchester City (23 pts, hosting Leeds), Brighton (22, at Bournemouth), and Liverpool (22, hosting Sunderland) all play the same evening.",
+  "teaser": "Eberechi Eze put Arsenal ahead on 29 minutes at the Gtech, but Dango Ouattara leveled two minutes from time as both London rivals shared MW13 points.",
+  "story": "Arsenal dropped two late points in West London on Wednesday, 2 December, as Dango Ouattara struck in the 88th minute to cancel out Eberechi Eze 29th-minute opener in a 1-1 draw at Brentford.\n\nAcross the Matchweek 13 slate, Manchester City beat Leeds 2-0, Liverpool edged Sunderland 2-1, Chelsea defeated Crystal Palace 2-1, Newcastle beat Manchester United 2-1, and Coventry downed Ipswich 2-0.\n\nBrentford followed up by holding Manchester City 1-1 on 5 December, while Arsenal drew 1-1 with Tottenham in MW14 to sit atop the table on 31 points ahead of Matchweek 15.",
   "stakes": "Arsenal seek to protect their six-point lead (29 vs 23) while Brentford hunt top-five qualification momentum.",
   "rivalryAngle": "West-vs-North London derby on a crowded Wednesday slate featuring eight Premier League kickoffs.",
   "funFacts": [
@@ -44,26 +44,26 @@
   "time": "20:15 GMT",
   "venue": "Gtech Community Stadium",
   "city": "London",
-  "status": "UPCOMING",
-  "homeScore": null,
-  "awayScore": null,
-  "marquee": true,
+  "status": "FINISHED",
+  "homeScore": 1,
+  "awayScore": 1,
+  "marquee": false,
   "liveMinute": null,
   "image": "https://images.pexels.com/photos/1171084/pexels-photo-1171084.jpeg",
-  "decidedBy": null,
+  "decidedBy": "regular",
   "homePen": null,
   "awayPen": null,
   "sport": "soccer",
   "competition": "premier-league-2026-27",
   "format": "team-match",
   "season": "2026-27",
-  "roundLabel": "Premier League · Matchweek 13",
-  "resultSummary": "UPCOMING Wed Dec 2 (20:15 GMT): Brentford (20 pts) vs Arsenal (29 pts). Tue Final: Coventry 2-0 Ipswich.",
+  "roundLabel": "Premier League · Full Time",
+  "resultSummary": "FINAL (2 Dec MW13): Brentford 1-1 Arsenal (Eze 29, Ouattara 88).",
   "leaderboard": [],
   "tennisSets": [],
   "sources": [
     {
-      "name": "Premier League Official: Matchweek 13 Full Midweek Fixture List",
+      "name": "FootballWebPages / EPLMatches: Brentford 1-1 Arsenal MW13 Report",
       "url": "https://www.premierleague.com/fixtures"
     }
   ]
