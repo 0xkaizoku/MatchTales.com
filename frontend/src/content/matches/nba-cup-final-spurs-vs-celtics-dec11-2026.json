@@ -1,30 +1,35 @@
 {
   "slug": "nba-cup-final-spurs-vs-celtics-dec11-2026",
-  "headline": "NBA Cup Championship Tonight at Hinkle Fieldhouse: 20-5 Spurs face 16-8 Celtics on Prime Video",
+  "headline": "NBA Cup Final: Boston Celtics defeat San Antonio Spurs 94-84 on Paul George 15-point Q4 & Tatum MVP triple threat",
   "whyCareScore": 9.7,
-  "whyCareReason": "Victor Wembanyama chases his first team trophy with league-leading 20-5 San Antonio against Jayson Tatum 16-8 Boston at historic Hinkle Fieldhouse with over $600K per player on the line.",
-  "teaser": "Tipoff is 8:00 PM ET tonight in Indianapolis as Wembanyama (35 pts, 14 reb in semifinals) leads 20-5 Spurs into Hinkle Fieldhouse against Tatum 16-8 Celtics.",
-  "story": "Championship basketball returns to iconic Hinkle Fieldhouse in Indianapolis tonight, Friday 11 December (8:00 PM ET, Prime Video), as the San Antonio Spurs (20-5) collide with the Boston Celtics (16-8) for the 2026 Emirates NBA Cup.\n\nBoth clubs earned their trip in decisive Tuesday 8 December road semifinals. Victor Wembanyama erupted for 35 points and 14 rebounds (20 points in Q1 alone) to dispatch Memphis 109-91 after San Antonio beat Dallas 129-122 in the quarterfinals. Meanwhile, Jayson Tatum delivered 33 points, 10 rebounds, and seven threes alongside Payton Pritchard 20 bench points as Boston defeated Atlanta 111-97 following a 117-103 win in Detroit.\n\nOutside the regular-season standings column, players on tonight champion roster will pocket more than $604,000 each while settling a landmark East-West showdown between two NBA titans.",
-  "stakes": "First Emirates NBA Cup banner for either franchise plus $604,000+ championship shares in historic Indiana hoops cathedral.",
-  "rivalryAngle": "Two-way superpower Victor Wembanyama faces Jayson Tatum Celtics under classic fieldhouse rafters.",
+  "whyCareReason": "Boston captured the 2026 Emirates NBA Cup at Hinkle Fieldhouse as Paul George dropped 15 of his 22 points in the fourth quarter and MVP Jayson Tatum grabbed 18 rebounds.",
+  "teaser": "Boston locked down 20-5 San Antonio 94-84 in Indianapolis on Friday night behind Paul George 22 points and MVP Jayson Tatum 14 points, 18 rebounds, and 7 assists.",
+  "story": "The Boston Celtics claimed the 2026 Emirates NBA Cup championship at Hinkle Fieldhouse on Friday, 11 December, grinding down the San Antonio Spurs 94-84 (28-21, 25-19, 18-19, 23-25).\n\nPaul George paced Boston with 22 points including a decisive 15-point fourth-quarter burst, while Finals MVP Jayson Tatum stuffed the sheet with 14 points, 18 rebounds, and 7 assists alongside Derrick White 19 points and Baylor Scheierman 14-point, 10-rebound double-double.\n\nVictor Wembanyama delivered 30 points and 14 rebounds and Stephon Castle added 15 points for San Antonio, yet Boston out-rebounded the Spurs 53-47 (17 offensive) and committed just 5 turnovers to 12 in a standalone final that keeps Spurs (20-5) and Celtics (16-8) regular-season records intact.",
+  "stakes": "Boston raised the 2026 NBA Cup trophy and claimed winners shares in Indianapolis; regular-season marks stay Spurs 20-5 and Celtics 16-8.",
+  "rivalryAngle": "Veteran Celtics perimeter shotmaking and 17 offensive boards halted Wembanyama pursuit in classic fieldhouse basketball.",
   "funFacts": [
-    "Tipoff is 8:00 PM ET (7:00 PM CT local) at Butler Hinkle Fieldhouse in Indianapolis on Prime Video.",
-    "Victor Wembanyama tallied 35 pts and 14 reb in Dec 8 semifinals (109-91 at Memphis).",
-    "Jayson Tatum fired 33 pts, 10 reb, and 7 threes in Boston 111-97 semifinal win at Atlanta."
+    "Quarters at Hinkle Fieldhouse: Boston 28-25-18-23 (94), San Antonio 21-19-19-25 (84).",
+    "Paul George scored 15 of his 22 points in the final period; Jayson Tatum won NBA Cup MVP (14 pts, 18 reb, 7 ast).",
+    "Turnovers decided extra possessions: Celtics had only 5 turnovers vs 12 by the Spurs plus 17 offensive rebounds."
   ],
   "keyPlayers": [
     {
-      "name": "Victor Wembanyama",
-      "team": "San Antonio Spurs",
-      "hook": "Averaging 31.6 PPG on 20-5 Spurs chasing his first career NBA title trophy."
-    },
-    {
       "name": "Jayson Tatum",
       "team": "Boston Celtics",
-      "hook": "Dropped 33 points, 10 boards, and 7 threes in Tuesday semifinals to lead 16-8 Boston."
+      "hook": "Earned 2026 NBA Cup MVP with 14 points, 18 rebounds, and 7 assists against San Antonio."
+    },
+    {
+      "name": "Paul George",
+      "team": "Boston Celtics",
+      "hook": "Closed out the Cup trophy with 22 points including 15 in the fourth quarter."
+    },
+    {
+      "name": "Victor Wembanyama",
+      "team": "San Antonio Spurs",
+      "hook": "Led all scorers with 30 points and 14 rebounds in San Antonio second straight Cup Final."
     }
   ],
-  "headToHead": "11 December 2026. 8:00 PM ET (Prime Video). Hinkle Fieldhouse, Indianapolis. Spurs 20-5, Celtics 16-8.",
+  "headToHead": "11 December 2026. Hinkle Fieldhouse, Indianapolis. NBA Cup Final: Celtics 94, Spurs 84.",
   "tags": [
     "basketball",
     "nba",
@@ -47,31 +52,27 @@
   "time": "8:00 PM ET",
   "venue": "Hinkle Fieldhouse",
   "city": "Indianapolis",
-  "status": "UPCOMING",
-  "homeScore": null,
-  "awayScore": null,
-  "marquee": true,
+  "status": "FINISHED",
+  "homeScore": 94,
+  "awayScore": 84,
+  "marquee": false,
   "liveMinute": null,
   "image": "https://images.unsplash.com/photo-1752166672813-73212ec588d3",
-  "decidedBy": null,
+  "decidedBy": "regular",
   "homePen": null,
   "awayPen": null,
   "sport": "basketball",
   "competition": "nba-2026-27",
   "format": "team-match",
   "season": "2026-27",
-  "roundLabel": "Emirates NBA Cup · Championship Final",
-  "resultSummary": "UPCOMING TONIGHT (11 Dec 8:00 PM ET Prime): Spurs (20-5) vs Celtics (16-8) at Hinkle Fieldhouse.",
+  "roundLabel": "Emirates NBA Cup · Final Result",
+  "resultSummary": "FINAL (11 Dec): Celtics 94, Spurs 84 (George 22, Tatum MVP 14/18/7; Wembanyama 30/14).",
   "leaderboard": [],
   "tennisSets": [],
   "sources": [
     {
-      "name": "Sportsnet / SI / Tips.gg: 2026 NBA Cup Championship Preview Hinkle Fieldhouse",
+      "name": "StatMuse / SI / ABS-CBN: 2026 NBA Cup Final Celtics 94-84 Spurs Box Score",
       "url": "https://www.nba.com/"
-    },
-    {
-      "name": "BreakingLedger / AP: Dec 8 Semifinal Results & Player Shares",
-      "url": "https://www.cbssports.com/nba/"
     }
   ]
 }

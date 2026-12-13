@@ -3,7 +3,7 @@ title: "South Korea vs Czechia 2-1 Match Report"
 subtitle: "A thrilling match in Guadalajara concludes with South Korea and Czechia leaving everything on the pitch. Read the full post-match analysis."
 category: "Match Report"
 excerpt: "A crucial group stage result in Group A that leaves standing tables dramatically altered."
-image: "https://picsum.photos/id/36/1600/900"
+image: "https://images.unsplash.com/photo-1543195113-69fa486a957b"
 readingTime: 4
 pubDate: 2026-06-12
 ---

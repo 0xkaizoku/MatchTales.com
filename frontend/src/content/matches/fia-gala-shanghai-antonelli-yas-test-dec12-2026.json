@@ -1,0 +1,97 @@
+{
+  "slug": "fia-gala-shanghai-antonelli-yas-test-dec12-2026",
+  "headline": "FIA Shanghai Gala: 20-year-old Kimi Antonelli officially crowned F1 youngest champion as Hadjar leads test",
+  "whyCareScore": 8.8,
+  "whyCareReason": "Mercedes collected its ninth Constructors crown (736 pts) while 20-year-old Kimi Antonelli lifted F1 Drivers silver in Shanghai Dec 12 following Red Bull Isack Hadjar 1:24.870 Yas test pace.",
+  "teaser": "At age 20, Andrea Kimi Antonelli officially eclipsed Sebastian Vettel record at Saturday Shanghai FIA Gala following Mercedes 153-lap Pirelli 2027 test outing at Yas Marina.",
+  "story": "Formula 1 celebrated a changing of the guard in Shanghai on Saturday, 12 December, as the annual FIA Prize-Giving Gala officially crowned 20-year-old Mercedes star Andrea Kimi Antonelli as the youngest World Champion in championship history.\n\nReaching 442 Drivers points across 10 Grands Prix wins in a remarkable sophomore season, Antonelli broke Sebastian Vettel longtime age milestone while team boss Toto Wolff collected Mercedes ninth Constructors trophy (736 pts, first since 2021).\n\nFour days earlier at the Dec 8 Yas Marina post-season test, Red Bull Isack Hadjar topped overall timing at 1:24.870, while Antonelli (82 morning laps) and George Russell (71 afternoon laps) clocked 153 development laps on 2027 Pirelli rubber beside Frederik Vesti 121-lap P3 showing.",
+  "stakes": "Officially seals Mercedes 2026 championship double before winter 2027 technical development.",
+  "rivalryAngle": "A 20-year-old world champion officially enters F1 record books ahead of Red Bull post-season test pace.",
+  "funFacts": [
+    "FIA Gala Shanghai (12 Dec): Kimi Antonelli (20 yrs old, 442 pts, 10 wins) youngest champion ever; Mercedes 9th Constructors crown (736 pts).",
+    "Dec 8 Yas Marina Test: Isack Hadjar (Red Bull) fastest 1:24.870; Frederik Vesti P3 (121 laps).",
+    "Mercedes completed 153 Pirelli 2027 tyre test laps (Antonelli 82 morning, Russell 71 afternoon)."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Kimi Antonelli",
+      "team": "Mercedes",
+      "hook": "Crowned youngest-ever F1 World Champion at age 20 Saturday in Shanghai (442 pts, 10 wins)."
+    },
+    {
+      "name": "Isack Hadjar",
+      "team": "Red Bull",
+      "hook": "Clocked fastest lap of Dec 8 Yas Marina post-season test in 1:24.870."
+    }
+  ],
+  "headToHead": "8 & 12 December 2026. Yas Marina Post-Season Test & FIA Prize-Giving Gala Shanghai.",
+  "tags": [
+    "f1",
+    "formula-1",
+    "antonelli",
+    "mercedes",
+    "fia-gala",
+    "yas-marina-test",
+    "hadjar"
+  ],
+  "home": "Kimi Antonelli",
+  "away": "Isack Hadjar",
+  "homeCode": "ITA",
+  "awayCode": "FRA",
+  "homeFlag": "it",
+  "awayFlag": "fr",
+  "group": "FIA Prize Gala & Test",
+  "matchday": 23,
+  "date": "2026-12-12",
+  "time": "Gala Archive",
+  "venue": "Shanghai & Yas Marina",
+  "city": "Shanghai",
+  "status": "FINISHED",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": false,
+  "liveMinute": null,
+  "image": "https://images.unsplash.com/photo-1758742250570-fd039e3aafa6",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "f1",
+  "competition": "f1-2026",
+  "format": "race",
+  "season": "2026",
+  "roundLabel": "FIA Gala & Yas Marina Test",
+  "resultSummary": "FIA SHANGHAI GALA (12 Dec): 20-yr-old Antonelli crowned champ (442) & Mercedes (736). Yas Test (8 Dec): Hadjar fastest 1:24.870.",
+  "leaderboard": [
+    {
+      "pos": "Gala",
+      "name": "Kimi Antonelli (Mercedes)",
+      "score": "442 pts (Champ)",
+      "note": "Youngest F1 champ ever at 20"
+    },
+    {
+      "pos": "Gala",
+      "name": "Mercedes Constructors",
+      "score": "736 pts",
+      "note": "9th title, first since 2021"
+    },
+    {
+      "pos": "Test P1",
+      "name": "Isack Hadjar (Red Bull)",
+      "score": "1:24.870",
+      "note": "Fastest Yas Marina Dec 8 lap"
+    },
+    {
+      "pos": "Test P3",
+      "name": "Frederik Vesti (Mercedes)",
+      "score": "121 laps",
+      "note": "Plus Antonelli 82 / Russell 71"
+    }
+  ],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "FIA / Formula 1 / Mercedes-AMG: Shanghai Gala & Dec 8 Yas Marina Test",
+      "url": "https://www.formula1.com/"
+    }
+  ]
+}

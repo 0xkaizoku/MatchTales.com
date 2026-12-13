@@ -1,0 +1,71 @@
+{
+  "slug": "heat-vs-knicks-nba-dec12-2026",
+  "headline": "NBA Saturday: Giannis 23 pts & 16 reb carry Heat past defending champion Knicks 104-98 in Miami",
+  "whyCareScore": 8.7,
+  "whyCareReason": "Eight NBA Saturday finals reshaped conference standings as Giannis Antetokounmpo grabbed eight offensive boards to defeat Jalen Brunson Knicks while Warriors, Grizzlies, Nuggets, Wolves, and Hawks won.",
+  "teaser": "Miami held off a late New York rally behind Giannis Antetokounmpo 23 points, 16 rebounds, and 7 assists on an eight-game Saturday NBA slate.",
+  "story": "One night after Boston claimed the NBA Cup, Miami fended off defending champion New York 104-98 on Saturday, 12 December, led by Giannis Antetokounmpo massive double-double of 23 points, 16 rebounds (eight offensive), and 7 assists against Jalen Brunson 24 points.\n\nAcross Saturday other seven finals: Golden State rallied in Cleveland 116-106 behind Yaxel Lendeborg (27 pts, 9 ast) plus 24 apiece from Stephen Curry and Brandin Podziemski; Memphis crushed Milwaukee 136-103; Orlando topped Philadelphia 118-100; Denver outscored Utah 137-123 behind Jamal Murray (31) and Nikola Jokic (19 pts, 10 ast).\n\nMinnesota beat Phoenix 131-119 (Bones Hyland 28, Jonathan Kuminga 25, Zyon Pullin 25), Charlotte beat Washington 96-90, and Atlanta rallied past Portland 121-114 on Kingston Flemings NBA-record 17 assists by a teenager.",
+  "stakes": "Miami strengthened top-tier East positioning while dropping New York across a crowded conference ladder.",
+  "rivalryAngle": "Antetokounmpo dominated the offensive glass to blunt Brunson late scoring in South Florida.",
+  "funFacts": [
+    "Giannis Antetokounmpo posted 23 pts, 16 reb (8 off), 7 ast; Jalen Brunson led New York with 24.",
+    "Elsewhere Sat 12 Dec: Hawks teenager Kingston Flemings dished 17 assists against Portland.",
+    "Warriors 116-106 Cavs, Grizzlies 136-103 Bucks, Magic 118-100 Sixers, Nuggets 137-123 Jazz."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Giannis Antetokounmpo",
+      "team": "Miami Heat",
+      "hook": "Piled up 23 points, 16 rebounds (8 offensive), and 7 assists against New York."
+    },
+    {
+      "name": "Jalen Brunson",
+      "team": "New York Knicks",
+      "hook": "Scored a team-high 24 points in a tight road battle at Kaseya Center."
+    }
+  ],
+  "headToHead": "12 December 2026. Kaseya Center, Miami. NBA Regular Season Final: Heat 104, Knicks 98.",
+  "tags": [
+    "basketball",
+    "nba",
+    "heat",
+    "knicks",
+    "antetokounmpo",
+    "brunson"
+  ],
+  "home": "Miami Heat",
+  "away": "New York Knicks",
+  "homeCode": "USA",
+  "awayCode": "USA",
+  "homeFlag": "us",
+  "awayFlag": "us",
+  "group": "NBA Regular Season",
+  "matchday": 0,
+  "date": "2026-12-12",
+  "time": "Final",
+  "venue": "Kaseya Center",
+  "city": "Miami",
+  "status": "FINISHED",
+  "homeScore": 104,
+  "awayScore": 98,
+  "marquee": false,
+  "liveMinute": null,
+  "image": "https://images.unsplash.com/photo-1552984418-e47d59632489",
+  "decidedBy": "regular",
+  "homePen": null,
+  "awayPen": null,
+  "sport": "basketball",
+  "competition": "nba-2026-27",
+  "format": "team-match",
+  "season": "2026-27",
+  "roundLabel": "NBA Regular Season · Final",
+  "resultSummary": "FINAL (12 Dec): Heat 104, Knicks 98 (Giannis 23/16/7; Brunson 24). Also Warriors 116-106 Cavs, Nuggets 137-123 Jazz.",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "RealGM / SI / IBTimes: Saturday Dec 12 NBA Box Scores & Recaps",
+      "url": "https://www.nba.com/"
+    }
+  ]
+}

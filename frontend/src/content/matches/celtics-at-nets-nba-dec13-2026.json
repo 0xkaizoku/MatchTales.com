@@ -1,0 +1,70 @@
+{
+  "slug": "celtics-at-nets-nba-dec13-2026",
+  "headline": "NBA Sunday: Newly crowned Cup champion Celtics (16-8) visit Brooklyn Nets opening six-game slate",
+  "whyCareScore": 8.4,
+  "whyCareReason": "Boston steps straight back into Eastern Conference regular-season action at 3:00 PM ET Sunday two days after lifting the NBA Cup, leading into Thunder (12-12), Rockets (19-5), and Spurs (20-5) tips.",
+  "teaser": "Celtics (16-8) visit Barclays Center at 3:00 PM ET before Raptors-Thunder (3:30 PM ET), Pistons-Pacers (5:00 PM ET), Rockets-Bulls (6:00 PM ET), and Clippers-Spurs (7:00 PM ET).",
+  "story": "Forty-eight hours after raising the 2026 Emirates NBA Cup in Indianapolis, the 16-8 Boston Celtics jump directly back into Eastern Conference regular-season business Sunday, 13 December (3:00 PM ET, YES Network / NBA League Pass) at the Brooklyn Nets.\n\nBecause Friday 94-84 Cup championship did not alter regular-season win-loss records, Boston remains 16-8 entering Barclays Center while fellow Cup finalist San Antonio (20-5) hosts the LA Clippers tonight at 7:00 PM ET.\n\nThe six-game Sunday schedule also features Raptors at Oklahoma City Thunder (3:30 PM ET), Pistons (15-8) at Pacers (5:00 PM ET), West contender Rockets (19-5) at Bulls (6:00 PM ET), and Pelicans at Kings (9:00 PM ET).",
+  "stakes": "Celtics chase East top seed momentum post-Cup while 20-5 Spurs and 19-5 Rockets defend West summit later tonight.",
+  "rivalryAngle": "Atlantic Division Sunday matinee tests Cup-celebrating legs in Brooklyn.",
+  "funFacts": [
+    "Official tipoff is 3:00 PM ET at Barclays Center (20:00 UTC).",
+    "Cup champions Boston enter 16-8; fellow Cup finalists San Antonio (20-5) host Clippers at 7:00 PM ET.",
+    "Other Sunday tips: Raptors at Thunder 3:30 PM ET, Pistons at Pacers 5:00 PM ET, Rockets at Bulls 6:00 PM ET."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Jayson Tatum",
+      "team": "Boston Celtics",
+      "hook": "Returns from Hinkle Fieldhouse Cup MVP honors to lead 16-8 Boston back into Atlantic play."
+    },
+    {
+      "name": "Victor Wembanyama",
+      "team": "San Antonio Spurs",
+      "hook": "Heads home with 20-5 San Antonio against Clippers at 7:00 PM ET."
+    }
+  ],
+  "headToHead": "13 December 2026. 3:00 PM ET. Barclays Center, Brooklyn. Celtics 16-8 at Nets.",
+  "tags": [
+    "basketball",
+    "nba",
+    "celtics",
+    "nets",
+    "sunday-slate"
+  ],
+  "home": "Brooklyn Nets",
+  "away": "Boston Celtics",
+  "homeCode": "USA",
+  "awayCode": "USA",
+  "homeFlag": "us",
+  "awayFlag": "us",
+  "group": "NBA Regular Season",
+  "matchday": 0,
+  "date": "2026-12-13",
+  "time": "3:00 PM ET",
+  "venue": "Barclays Center",
+  "city": "Brooklyn",
+  "status": "UPCOMING",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": false,
+  "liveMinute": null,
+  "image": "https://images.unsplash.com/photo-1516802273409-68526ee1bdd6",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "basketball",
+  "competition": "nba-2026-27",
+  "format": "team-match",
+  "season": "2026-27",
+  "roundLabel": "NBA Regular Season · Sunday",
+  "resultSummary": "TODAY SUN 13 DEC (3:00 PM ET): Celtics (16-8) at Nets; Raptors at Thunder (3:30), Rockets at Bulls (6:00), Clippers at Spurs (7:00).",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "NBA Official / DraftEdge: Sunday Dec 13 Schedule & ET Tipoff Times",
+      "url": "https://www.nba.com/schedule"
+    }
+  ]
+}

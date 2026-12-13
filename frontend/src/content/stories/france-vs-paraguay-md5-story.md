@@ -3,7 +3,7 @@ title: "France vs Paraguay 1-0 Match Report"
 subtitle: "Tactical discipline and clinical finishes defined this knockout encounter. Here is how France and Paraguay fought out their clash."
 category: "Match Report"
 excerpt: "A decisive Round of 16 knockout match with one team advancing and one sent home from the 2026 World Cup."
-image: "https://picsum.photos/id/0/1600/900"
+image: "https://images.pexels.com/photos/274506/pexels-photo-274506.jpeg"
 readingTime: 4
 pubDate: 2026-07-04
 ---

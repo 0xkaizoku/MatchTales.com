@@ -1,0 +1,89 @@
+{
+  "slug": "landaluce-vs-blanch-next-gen-final-dec13-2026",
+  "headline": "Next Gen ATP Champion: Martin Landaluce completes 5-0 week over Darwin Blanch 4-0, 4-2, 3-4(4), 4-2",
+  "whyCareScore": 9.1,
+  "whyCareReason": "Top seed Martin Landaluce blasted a record-tying 12-minute opening bagel and sealed an undefeated $540,000 title sweep in Reggio Calabria against No. 150 finalist Darwin Blanch.",
+  "teaser": "Twenty-year-old Spaniard Martin Landaluce captured the 2026 Next Gen ATP Finals in 89 minutes Sunday afternoon at PalaCalafiore, joining 2021 winner Carlos Alcaraz.",
+  "story": "Top seed Martin Landaluce polished off a flawless 5-0 week at PalaCalafiore on Sunday, 13 December (5:00 PM CET start), defeating fifth-seeded American Darwin Blanch 4-0, 4-2, 3-4(4), 4-2 in 89 minutes to hoist the 2026 Next Gen ATP Finals trophy.\n\nLandaluce stormed out of the blocks with a 12-minute 4-0 opening set matching the fastest in event history, took the second 4-2 after Blanch medical timeout, and regrouped cleanly in the fourth after Blanch stole a gritty third-set tiebreak.\n\nClaiming $540,000 in undefeated prize money, the 20-year-old became the second Spanish champion after Carlos Alcaraz (2021) at the end of a week where world No. 150 Blanch upset undefeated Jan Kumstat in Saturday semifinals.",
+  "stakes": "Landaluce finished 5-0 undefeated for $540,000 and joined Alcaraz and Sinner on the Next Gen ATP honor roll.",
+  "rivalryAngle": "Red Group top seed met the tournament lowest-ranked finalist in a second Calabria clash within four days.",
+  "funFacts": [
+    "Final score (89 minutes): Martin Landaluce d. Darwin Blanch 4-0, 4-2, 3-4(4), 4-2.",
+    "Opening set took just 12 minutes, equaling the fastest set in Next Gen ATP Finals history.",
+    "Undefeated 5-0 champion check totaled $540,000."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Martin Landaluce",
+      "team": "Spain",
+      "hook": "Went 5-0 in Reggio Calabria to win the 2026 Next Gen crown in 89 minutes."
+    },
+    {
+      "name": "Darwin Blanch",
+      "team": "United States",
+      "hook": "World No. 150 upset undefeated Kumstat Saturday and pushed Landaluce to four sets Sunday."
+    }
+  ],
+  "headToHead": "13 December 2026. 5:00 PM CET. PalaCalafiore, Reggio Calabria. Final: Landaluce d. Blanch 4-0, 4-2, 3-4(4), 4-2.",
+  "tags": [
+    "tennis",
+    "atp",
+    "next-gen",
+    "landaluce",
+    "blanch",
+    "final",
+    "reggio-calabria"
+  ],
+  "home": "Martin Landaluce",
+  "away": "Darwin Blanch",
+  "homeCode": "ESP",
+  "awayCode": "USA",
+  "homeFlag": "es",
+  "awayFlag": "us",
+  "group": "Next Gen ATP Final",
+  "matchday": 5,
+  "date": "2026-12-13",
+  "time": "17:00 CET",
+  "venue": "PalaCalafiore",
+  "city": "Reggio Calabria",
+  "status": "FINISHED",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.unsplash.com/photo-1535028699515-b73044ad32d0",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "tennis",
+  "competition": "atp-next-gen-2026",
+  "format": "singles",
+  "season": "2026",
+  "roundLabel": "Next Gen ATP Finals · Final",
+  "resultSummary": "CHAMPION (13 Dec): Landaluce d. Blanch 4-0, 4-2, 3-4(4), 4-2 (89 min, 5-0 sweep, $540,000).",
+  "leaderboard": [],
+  "tennisSets": [
+    {
+      "p1": "4",
+      "p2": "0"
+    },
+    {
+      "p1": "4",
+      "p2": "2"
+    },
+    {
+      "p1": "3(4)",
+      "p2": "4"
+    },
+    {
+      "p1": "4",
+      "p2": "2"
+    }
+  ],
+  "sources": [
+    {
+      "name": "ATP Tour / NextGenATPFinals: Landaluce Wins 2026 Reggio Calabria Final",
+      "url": "https://www.atptour.com/"
+    }
+  ]
+}

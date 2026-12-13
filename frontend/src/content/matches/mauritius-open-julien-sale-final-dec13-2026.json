@@ -1,0 +1,95 @@
+{
+  "slug": "mauritius-open-julien-sale-final-dec13-2026",
+  "headline": "Mauritius Open Final: Julien Sale drains 18th-hole eagle to clinch maiden DP World Tour title at -20",
+  "whyCareScore": 8.5,
+  "whyCareReason": "Trailing Austin Bautista late, Frenchman Julien Sale carved a sensational approach out of the par-5 18th rough to tap-in range, turning a bogey-eagle 17/18 swing into a one-shot -20 victory.",
+  "teaser": "France Julien Sale closed with a 66 to capture the AfrAsia Bank Mauritius Open at 20 under Sunday, nipping birthday boy Austin Bautista (-19) and Wenyi Ding (-18).",
+  "story": "Frenchman Julien Sale captured his maiden DP World Tour title in unforgettable fashion on Sunday, 13 December, shooting a closing 66 to reach 20 under par and edge Australian Austin Bautista (-19) by one shot at Mont Choisy Le Golf.\n\nCelebrating his 30th birthday, Bautista entered the closing holes leading by two before a costly bogey on the par-3 17th opened the door. Moments later, Sale fired a brilliant approach from the 18th rough to tap-in eagle range to seal -20 ahead of Bautista closing par (68, 269).\n\nChina Wenyi Ding fired a final-round 66 to take third at -18 ahead of Spain Alejandro Del Rey (-17).",
+  "stakes": "Sale broke through for his first DP World Tour trophy while Naples stages Grant Thornton Sunday R3.",
+  "rivalryAngle": "An eagle at the 72nd hole flipped a late two-shot deficit into a maiden European title.",
+  "funFacts": [
+    "Leaderboard Final: 1. Julien Sale (-20), 2. Austin Bautista (-19), 3. Wenyi Ding (-18), 4. Alejandro Del Rey (-17).",
+    "Bautista bogeyed No. 17 on his 30th birthday before Sale eagled the par-5 18th from rough.",
+    "Sale closing 66 capped four rounds of low coastal scoring at Mont Choisy Le Golf."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Julien Sale",
+      "team": "France",
+      "hook": "Rallied with a tap-in 18th-hole eagle to shoot 66 and win by one at 20 under."
+    },
+    {
+      "name": "Austin Bautista",
+      "team": "Australia",
+      "hook": "Shot 68-68-65-68 (-19) to finish solo second on his 30th birthday."
+    }
+  ],
+  "headToHead": "10-13 December 2026. Mont Choisy Le Golf, Mauritius. DP World Tour Final Round.",
+  "tags": [
+    "golf",
+    "dp-world-tour",
+    "mauritius-open",
+    "julien-sale",
+    "austin-bautista"
+  ],
+  "home": "Julien Sale",
+  "away": "Austin Bautista",
+  "homeCode": "FRA",
+  "awayCode": "AUS",
+  "homeFlag": "fr",
+  "awayFlag": "au",
+  "group": "DP World Tour",
+  "matchday": 4,
+  "date": "2026-12-13",
+  "time": "Final",
+  "venue": "Mont Choisy Le Golf",
+  "city": "Grand Baie",
+  "status": "FINISHED",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": false,
+  "liveMinute": null,
+  "image": "https://images.unsplash.com/photo-1509586721451-a990371f8243",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "golf",
+  "competition": "dp-world-tour-2026",
+  "format": "leaderboard",
+  "season": "2026-27",
+  "roundLabel": "Mauritius Open · Final Round",
+  "resultSummary": "FINAL (13 Dec): 1. Julien Sale -20 (closing 66, 18th eagle), 2. Austin Bautista -19, 3. Wenyi Ding -18, 4. Alejandro Del Rey -17.",
+  "leaderboard": [
+    {
+      "pos": "1",
+      "name": "Julien Sale (FRA)",
+      "score": "-20",
+      "note": "66 final rd, 18th eagle"
+    },
+    {
+      "pos": "2",
+      "name": "Austin Bautista (AUS)",
+      "score": "-19",
+      "note": "68-68-65-68 (269)"
+    },
+    {
+      "pos": "3",
+      "name": "Wenyi Ding (CHN)",
+      "score": "-18",
+      "note": "69-66-69-66 (270)"
+    },
+    {
+      "pos": "4",
+      "name": "Alejandro Del Rey (ESP)",
+      "score": "-17",
+      "note": "4th solo"
+    }
+  ],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "DP World Tour / SuperSport / Washington Post: Mauritius Open Final Report",
+      "url": "https://www.europeantour.com/dpworld-tour/"
+    }
+  ]
+}

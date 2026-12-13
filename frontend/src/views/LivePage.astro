@@ -18,6 +18,19 @@ const upcomingAll = matches
   .sort((a, b) => a.date.localeCompare(b.date) || b.whyCareScore - a.whyCareScore);
 const liveMatch =
   matches.find((m) => m.status === 'LIVE') ||
+  matches.find((m) => m.slug === 'chiefs-at-bengals-week14-dec13-2026') ||
+  matches.find((m) => m.slug === 'bills-at-packers-snf-week14-2026') ||
+  matches.find((m) => m.slug === 'arsenal-vs-bournemouth-mw15-dec13-2026') ||
+  matches.find((m) => m.slug === 'landaluce-vs-blanch-next-gen-final-dec13-2026') ||
+  matches.find((m) => m.slug === 'grant-thornton-invitational-naples-dec11-2026') ||
+  matches.find((m) => m.slug === 'celtics-at-nets-nba-dec13-2026') ||
+  matches.find((m) => m.slug === 'rams-at-49ers-week14-dec13-2026') ||
+  matches.find((m) => m.slug === 'mauritius-open-julien-sale-final-dec13-2026') ||
+  matches.find((m) => m.slug === 'nba-cup-final-spurs-vs-celtics-dec11-2026') ||
+  matches.find((m) => m.slug === 'man-city-vs-chelsea-mw15-dec12-2026') ||
+  matches.find((m) => m.slug === 'heat-vs-knicks-nba-dec12-2026') ||
+  matches.find((m) => m.slug === 'next-gen-atp-finals-reggio-calabria-2026') ||
+  matches.find((m) => m.slug === 'fia-gala-shanghai-antonelli-yas-test-dec12-2026') ||
   matches.find((m) => m.slug === 'nba-cup-final-spurs-vs-celtics-dec11-2026') ||
   matches.find((m) => m.slug === 'grant-thornton-invitational-naples-dec11-2026') ||
   matches.find((m) => m.slug === 'next-gen-atp-finals-reggio-calabria-2026') ||

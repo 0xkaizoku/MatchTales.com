@@ -157,10 +157,23 @@ const TEAMS: Record<string, Partial<Record<Locale, string>>> = {
   "Golden State Warriors": {"zh": "金州勇士", "ja": "ゴールデンステート・ウォリアーズ", "ko": "골든스테이트 워리어스", "ar": "غولدن ستيت ووريورز"},
 
   "Thiago Agustin Tirante": {"fr": "Thiago Agustin Tirante", "es": "Thiago Agustin Tirante", "de": "Thiago Agustin Tirante", "it": "Thiago Agustin Tirante", "pl": "Thiago Agustin Tirante", "zh": "蒂兰特", "ja": "ティアゴ・アグスティン・ティランテ", "ko": "티아고 아구스틴 티란테", "ar": "تياغو أغوستين تيرانت"},
+  'Brooklyn Nets': { fr: 'Brooklyn Nets', es: 'Brooklyn Nets', de: 'Brooklyn Nets', it: 'Brooklyn Nets', pl: 'Brooklyn Nets', zh: '布鲁克林篮网', ja: 'ブルックリン・ネッツ', ko: '브루클린 네츠', ar: 'بروكلين نتس' },
+  'Miami Heat': { fr: 'Miami Heat', es: 'Miami Heat', de: 'Miami Heat', it: 'Miami Heat', pl: 'Miami Heat', zh: '迈阿密热火', ja: 'マイアミ・ヒート', ko: '마이애미 히트', ar: 'ميامي هيت' },
+  'Cincinnati Bengals': { fr: 'Cincinnati Bengals', es: 'Cincinnati Bengals', de: 'Cincinnati Bengals', it: 'Cincinnati Bengals', pl: 'Cincinnati Bengals', zh: '辛辛那提猛虎', ja: 'シンシナティ・ベンガルズ', ko: '신시내티 뱅갈스', ar: 'سينسيناتي بنغالز' },
+  'Minnesota Vikings': { fr: 'Minnesota Vikings', es: 'Minnesota Vikings', de: 'Minnesota Vikings', it: 'Minnesota Vikings', pl: 'Minnesota Vikings', zh: '明尼苏达维京人', ja: 'ミネソタ・ヴァイキングス', ko: '미네소타 바이킹스', ar: 'مينيسوتا فايكنغز' },
+  'Pittsburgh Steelers': { fr: 'Pittsburgh Steelers', es: 'Pittsburgh Steelers', de: 'Pittsburgh Steelers', it: 'Pittsburgh Steelers', pl: 'Pittsburgh Steelers', zh: '匹兹堡钢人', ja: 'ピッツバーグ・スティーラーズ', ko: '피츠버그 스틸러스', ar: 'بيتسبرغ ستيلرز' },
+  'Julien Sale': { fr: 'Julien Sale', es: 'Julien Sale', de: 'Julien Sale', it: 'Julien Sale', pl: 'Julien Sale', zh: '朱利安·萨勒', ja: 'ジュリアン・サレ', ko: '줄리앙 살', ar: 'جوليان سال' },
+  'Austin Bautista': { fr: 'Austin Bautista', es: 'Austin Bautista', de: 'Austin Bautista', it: 'Austin Bautista', pl: 'Austin Bautista', zh: '奥斯汀·包蒂斯塔', ja: 'オースティン・バウティスタ', ko: '오스틴 바우티스타', ar: 'أوستن باوتيستا' },
   "San Antonio Spurs": {"zh": "圣安东尼奥马刺", "ja": "サンアントニオ・スパーズ", "ko": "샌안토니오 스퍼스", "ar": "سان أنطونيو سبرز"},
   "Detroit Pistons": {"zh": "底特律活塞", "ja": "デトロイト・ピストンズ", "ko": "디트로이트 피스톤스", "ar": "ديترويت بيستونز"},
   "Tyrrell Hatton": {"zh": "泰瑞尔·哈顿", "ja": "ティレル・ハットン", "ko": "타렐 해튼", "ar": "تيريل هاتون"},
   "Stephon Castle": {"zh": "斯蒂芬·卡斯尔", "ja": "ステフォン・キャッスル", "ko": "스테폰 캐슬", "ar": "ستيفون كاسل"},
+  "Martin Landaluce": {"zh": "马丁·兰达卢塞", "ja": "マルティン・ランダルセ", "ko": "마르틴 란달루체", "ar": "مارتن لاندالوسي"},
+  "Darwin Blanch": {"zh": "达尔文·布兰奇", "ja": "ダーウィン・ブランチ", "ko": "다윈 블랑쉬", "ar": "داروين بلانش"},
+  "Kimi Antonelli": {"zh": "基米·安东内利", "ja": "キミ・アントネッリ", "ko": "키미 안토넬리", "ar": "كيمي انتونيللي"},
+  "Isack Hadjar": {"zh": "伊萨克·哈贾尔", "ja": "イサック・ハジャー", "ko": "이삭 아자르", "ar": "إسحاق حجار"},
+  "Lottie Woad & Alex Fitzpatrick": {"zh": "沃德与菲茨帕特里克", "ja": "ウォード＆フィッツパトリック", "ko": "워드·피츠패트릭", "ar": "وود وفيتزباتريك"},
+  "Kiara Romero & Jackson Koivun": {"zh": "罗梅罗与科伊文", "ja": "ロメロ＆コイヴン", "ko": "로메로·코이분", "ar": "روميرو وكويفون"},
 
 };
 
@@ -236,6 +249,17 @@ const PLACES: Record<string, Partial<Record<Locale, string>>> = {
   'Las Vegas': { fr: 'Las Vegas', es: 'Las Vegas', de: 'Las Vegas', it: 'Las Vegas', pl: 'Las Vegas', zh: '拉斯维加斯', ja: 'ラスベガス', ko: '라스베이거스', ar: 'لاس فيغاس' },
   'East Rutherford': { fr: 'East Rutherford', es: 'East Rutherford', de: 'East Rutherford', it: 'East Rutherford', pl: 'East Rutherford', zh: '东卢瑟福', ja: 'イーストラザフォード', ko: '이스트러더퍼드', ar: 'إيست راذرفورد' },
   "Spotify Camp Nou": {"zh": "诺坎普球场", "ja": "カンプ・ノウ", "ko": "스포티파이 캄프 누", "ar": "سبوتيفاي كامب نو"},
+  "Emirates Stadium": {"zh": "酋长球场", "ja": "エミレーツ・スタジアム", "ko": "에미레이츠 스타디움", "ar": "ملعب الإمارات"},
+  "Hinkle Fieldhouse": {"zh": "欣克尔球馆", "ja": "ヒンクル・フィールドハウス", "ko": "힌클 필드하우스", "ar": "هينكل فيلدهاوس"},
+  "Paycor Stadium": {"zh": "佩科尔球场", "ja": "ペイコー・スタジアム", "ko": "페이코 스타디움", "ar": "ملعب بايكور"},
+  "Cincinnati": {"zh": "辛辛那提", "ja": "シンシナティ", "ko": "신시내티", "ar": "سينسيناتي"},
+  "Brooklyn": {"zh": "布鲁克林", "ja": "ブルックリン", "ko": "브루클린", "ar": "بروكلين"},
+  "Barclays Center": {"zh": "巴克莱中心", "ja": "バークレイズ・センター", "ko": "바클레이스 센터", "ar": "باركليز سنتر"},
+  "Kaseya Center": {"zh": "卡塞亚中心", "ja": "カセヤ・センター", "ko": "카세야 센터", "ar": "كاسيا سنتر"},
+  "Naples": {"fr": "Naples", "es": "Naples", "de": "Naples", "it": "Naples", "pl": "Naples", "zh": "那不勒斯(美)", "ja": "ネープルズ", "ko": "네이플스", "ar": "نابلس"},
+  "Reggio Calabria": {"fr": "Reggio de Calabre", "es": "Reggio Calabria", "de": "Reggio Calabria", "it": "Reggio Calabria", "pl": "Reggio di Kalabria", "zh": "雷焦卡拉布里亚", "ja": "レッジョ・カラブリア", "ko": "레조 칼라브리아", "ar": "ريجيو كالابريا"},
+  "PalaCalafiore": {"zh": "帕拉卡拉菲奥雷馆", "ja": "パラカラフィオーレ", "ko": "팔라칼라피오레", "ar": "بالاكالافيوري"},
+  "Shanghai & Yas Marina": {"fr": "Shanghai & Yas Marina", "es": "Shangai y Yas Marina", "de": "Shanghai & Yas Marina", "it": "Shanghai e Yas Marina", "pl": "Szanghaj i Yas Marina", "zh": "上海与亚斯码头", "ja": "上海＆ヤス・マリーナ", "ko": "상하이 및 야스 마리나", "ar": "شنغهاي وياس مارينا"},
   "Barcelona": {"fr": "Barcelone", "es": "Barcelona", "de": "Barcelona", "it": "Barcellona", "pl": "Barcelona", "zh": "巴塞罗那", "ja": "バルセロナ", "ko": "바르셀로나", "ar": "برشلونة"},
   "Wembley Stadium": {"fr": "Stade de Wembley", "es": "Estadio de Wembley", "de": "Wembley-Stadion", "it": "Wembley", "pl": "Stadion Wembley", "zh": "温布利球场", "ja": "ウェンブリー・スタジアム", "ko": "웸블리 스타디움", "ar": "ملعب ويمبلي"},
   "Turin": {"fr": "Turin", "es": "Turín", "de": "Turin", "it": "Torino", "pl": "Turyn", "zh": "都灵", "ja": "トリノ", "ko": "토리노", "ar": "تورينو"},
@@ -469,6 +493,8 @@ const COMPETITIONS: Record<string, Partial<Record<Locale, string>>> = {
     ko: '2026 스톡홀름 오픈',
     ar: 'بطولة ستوكهولم المفتوحة 2026',
   },
+  'atp-next-gen-2026': { fr: 'Next Gen ATP Finals 2026', es: 'Next Gen ATP Finals 2026', de: 'Next Gen ATP Finals 2026', it: 'Next Gen ATP Finals 2026', pl: 'Next Gen ATP Finals 2026', zh: '2026 ATP新生力量总决赛', ja: 'Next Gen ATPファイナルズ 2026', ko: '2026 넥스트 젠 ATP 파이널스', ar: 'نهائيات الجيل القادم للتنس 2026' },
+  'uefa-champions-league-2026-27': { fr: 'Ligue des champions 2026-27', es: 'Champions League 2026-27', de: 'Champions League 2026/27', it: 'Champions League 2026-27', pl: 'Liga Mistrzów 2026/27', zh: '2026-27赛季欧冠联赛', ja: 'UEFAチャンピオンズリーグ 2026-27', ko: '2026-27 UEFA 챔피언스리그', ar: 'دوري أبطال أوروبا 2026-27' },
   'dp-world-tour-2026': {
     fr: 'DP World Tour 2026',
     es: 'DP World Tour 2026',
@@ -508,6 +534,8 @@ export function competitionName(competition: string | null | undefined, locale: 
     if (competition === 'nba-2026-27') return 'NBA';
     if (competition === 'atp-250-stockholm-2026') return 'Stockholm Open';
     if (competition === 'atp-finals-2026') return 'Nitto ATP Finals';
+    if (competition === 'atp-next-gen-2026') return 'Next Gen ATP Finals';
+    if (competition === 'uefa-champions-league-2026-27') return 'Champions League';
     if (competition === 'dp-world-tour-2026') return 'DP World Tour';
     if (competition === 'nations-league-2026-27' || competition === 'UEFA Nations League') return 'UEFA Nations League';
     if (competition === 'shanghai-masters-2026') return 'Shanghai Masters';

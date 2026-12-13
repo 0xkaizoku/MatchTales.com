@@ -1,104 +1,116 @@
 {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-13",
   "premierLeagueTable": [
     {
       "pos": 1,
       "team": "Arsenal",
-      "p": 14,
-      "w": 9,
+      "p": 15,
+      "w": 10,
       "d": 4,
       "l": 1,
-      "gf": 21,
-      "ga": 11,
-      "gd": 10,
-      "pts": 31
+      "gf": 25,
+      "ga": 12,
+      "gd": 13,
+      "pts": 34
     },
     {
       "pos": 2,
       "team": "Manchester City",
-      "p": 14,
+      "p": 15,
       "w": 8,
-      "d": 3,
+      "d": 4,
       "l": 3,
-      "gf": 27,
-      "ga": 17,
+      "gf": 30,
+      "ga": 20,
       "gd": 10,
-      "pts": 27
+      "pts": 28
     },
     {
       "pos": 3,
+      "team": "Brighton",
+      "p": 15,
+      "w": 8,
+      "d": 3,
+      "l": 4,
+      "gf": 28,
+      "ga": 11,
+      "gd": 17,
+      "pts": 27
+    },
+    {
+      "pos": 4,
       "team": "Liverpool",
-      "p": 14,
+      "p": 15,
       "w": 7,
-      "d": 4,
+      "d": 5,
       "l": 3,
       "gf": 21,
       "ga": 15,
       "gd": 6,
-      "pts": 25
-    },
-    {
-      "pos": 4,
-      "team": "Brighton",
-      "p": 14,
-      "w": 7,
-      "d": 3,
-      "l": 4,
-      "gf": 26,
-      "ga": 10,
-      "gd": 16,
-      "pts": 24
+      "pts": 26
     },
     {
       "pos": 5,
-      "team": "Leeds",
-      "p": 14,
+      "team": "Brentford",
+      "p": 15,
       "w": 6,
-      "d": 5,
+      "d": 7,
+      "l": 2,
+      "gf": 28,
+      "ga": 13,
+      "gd": 15,
+      "pts": 25
+    },
+    {
+      "pos": 6,
+      "team": "Leeds",
+      "p": 15,
+      "w": 6,
+      "d": 6,
       "l": 3,
       "gf": 19,
       "ga": 12,
       "gd": 7,
-      "pts": 23
-    },
-    {
-      "pos": 6,
-      "team": "Brentford",
-      "p": 14,
-      "w": 5,
-      "d": 7,
-      "l": 2,
-      "gf": 26,
-      "ga": 13,
-      "gd": 13,
-      "pts": 22
+      "pts": 24
     },
     {
       "pos": 7,
       "team": "Chelsea",
-      "p": 14,
+      "p": 15,
       "w": 7,
-      "d": 1,
+      "d": 2,
       "l": 6,
-      "gf": 27,
-      "ga": 24,
+      "gf": 30,
+      "ga": 27,
       "gd": 3,
-      "pts": 22
+      "pts": 23
     },
     {
       "pos": 8,
-      "team": "Bournemouth",
-      "p": 14,
+      "team": "Newcastle",
+      "p": 15,
       "w": 6,
       "d": 4,
-      "l": 4,
-      "gf": 20,
-      "ga": 17,
-      "gd": 3,
+      "l": 5,
+      "gf": 21,
+      "ga": 20,
+      "gd": 1,
       "pts": 22
     },
     {
       "pos": 9,
+      "team": "Bournemouth",
+      "p": 15,
+      "w": 6,
+      "d": 4,
+      "l": 5,
+      "gf": 21,
+      "ga": 21,
+      "gd": 0,
+      "pts": 22
+    },
+    {
+      "pos": 10,
       "team": "Hull City",
       "p": 14,
       "w": 5,
@@ -108,18 +120,6 @@
       "ga": 14,
       "gd": 5,
       "pts": 21
-    },
-    {
-      "pos": 10,
-      "team": "Tottenham",
-      "p": 14,
-      "w": 5,
-      "d": 5,
-      "l": 4,
-      "gf": 16,
-      "ga": 13,
-      "gd": 3,
-      "pts": 20
     }
   ],
   "f1Drivers": [
@@ -716,17 +716,31 @@
     },
     {
       "date": "2026-12-13",
+      "time": "1:00 p.m. ET",
+      "home": "Cincinnati Bengals",
+      "away": "Kansas City Chiefs",
+      "note": "TODAY 1:00 PM ET (FOX): Chiefs (9-3) at Bengals (8-4); Burrow & Tee Higgins cleared. Also 1 PM: Texans at Commanders, Titans at Lions (9-3), Broncos (9-3) at Jets."
+    },
+    {
+      "date": "2026-12-13",
       "time": "4:25 p.m. ET",
       "home": "San Francisco 49ers",
       "away": "Los Angeles Rams",
-      "note": "UPCOMING (W14): 11-1 NFC-leading 49ers host Rams while 9-3 Chiefs visit Cincinnati Bengals."
+      "note": "TODAY 4:25 PM ET (FOX): 11-1 NFC-leading 49ers (Samuel & Evans expected) host 7-5 Rams (Myles Garrett expected to play). Giants at 7-5 Seahawks."
     },
     {
       "date": "2026-12-13",
       "time": "8:20 p.m. ET",
       "home": "Green Bay Packers",
       "away": "Buffalo Bills",
-      "note": "UPCOMING SNF (NBC): 10-2 Bills visit 7-5 Packers at Lambeau Field in Week 14 primetime."
+      "note": "TONIGHT SNF (NBC): 10-2 AFC-leading Bills visit 7-5 Packers at Lambeau Field (Josh Jacobs expected to play despite ankle tag)."
+    },
+    {
+      "date": "2026-12-14",
+      "time": "8:15 p.m. ET",
+      "home": "Jacksonville Jaguars",
+      "away": "Pittsburgh Steelers",
+      "note": "MNF PREVIEW (14 Dec): 8-4 AFC North-leading Steelers visit Jacksonville."
     }
   ],
   "usOpenQF": [
@@ -911,16 +925,16 @@
       "status": "FINAL 29 Nov: Italy d Spain 2-1 (Champions, 4-peat: Musetti d Jodar; Alcaraz d Cobolli; Musetti/Vavassori d Alcaraz/Granollers 6-2, 7-5)"
     },
     {
-      "draw": "Next Gen Blue Group",
-      "p1": "Jan Kumstat",
-      "p2": "Rei Sakamoto",
-      "status": "BOTH INTO SAT SF: Kumstat 3-0 (0 sets lost, only 8 games dropped; d Sakamoto 4-1, 4-1, 4-1); Sakamoto 2-1"
+      "draw": "Next Gen Semifinals",
+      "p1": "Darwin Blanch",
+      "p2": "Jan Kumstat",
+      "status": "FINAL SAT 12 DEC: No. 5 Blanch d. Kumstat 1-4, 4-1, 4-3(7), 4-2; Landaluce d. Sakamoto 4-0, 3-4(4), 4-2, 4-3(4)"
     },
     {
-      "draw": "Next Gen Red Group",
+      "draw": "Next Gen Final",
       "p1": "Martin Landaluce",
       "p2": "Darwin Blanch",
-      "status": "BOTH INTO SAT SF: Landaluce 3-0 (d Cina 4-1, 4-2, 4-2); Blanch 2-1 (d Schwaerzler Dec 11); Sat SF vs Sakamoto & Kumstat"
+      "status": "CHAMPION SUN 13 DEC: No. 1 Landaluce d. Blanch 4-0, 4-2, 3-4(4), 4-2 (89 min, 5-0 undefeated, $540,000)"
     }
   ]
 }

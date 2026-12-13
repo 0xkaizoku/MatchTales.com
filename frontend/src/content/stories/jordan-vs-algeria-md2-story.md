@@ -3,7 +3,7 @@ title: "Jordan vs Algeria 1-2 Match Report"
 subtitle: "The final whistle blew at Gillette Stadium with a 1-2 scoreline. Jordan and Algeria played out an absorbing contest in this Group J fixture."
 category: "Match Report"
 excerpt: "A crucial group stage result in Group J that leaves standing tables dramatically altered."
-image: "https://picsum.photos/id/15/1600/900"
+image: "https://images.unsplash.com/photo-1569531955323-33c6b2dca44b"
 readingTime: 4
 pubDate: 2026-06-21
 ---

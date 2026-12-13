@@ -1,0 +1,71 @@
+{
+  "slug": "arsenal-vs-bournemouth-mw15-dec13-2026",
+  "headline": "Premier League MW15: Arsenal surge six points clear with 4-1 Bournemouth rout on Odegaard brace",
+  "whyCareScore": 9.3,
+  "whyCareReason": "After Man City drew Chelsea 3-3 and Liverpool drew Leeds 0-0 on Saturday, Martin Odegaard struck twice alongside Kai Havertz and Bruno Guimaraes to lift Arsenal to 34 points.",
+  "teaser": "Arsenal ended back-to-back draws with a ruthless 4-1 victory at Emirates Stadium Sunday, stretching their Premier League cushion over Man City (28) to six points.",
+  "story": "Arsenal capitalized maximally on dropped points by both Manchester City and Liverpool on Sunday, 13 December, brushing aside AFC Bournemouth 4-1 at Emirates Stadium to jump six clear atop the Premier League with 34 points.\n\nKai Havertz converted a ninth-minute penalty before James Hill pulled Bournemouth level on 32 minutes. Early in the second half, Martin Odegaard converted a 52nd-minute penalty, Bruno Guimaraes added a third on 56 minutes, and Odegaard completed his brace in the 75th minute.\n\nElsewhere Sunday, Aston Villa routed Coventry City 3-0 (Nicolas Jackson 13, Johan Manzambi 18, Ibrahim Mbaye 32), Brighton beat Everton 2-1 (Pascal Gross 21, Charalampos Kostoulas 61; Tyler Dibling 72), and Sunderland drew Nottingham Forest 2-2, keeping Top 5 at Arsenal 34, Man City 28, Brighton 27, Liverpool 26, Brentford 25.",
+  "stakes": "Arsenal extended their Premier League title lead to six points (34 vs 28) while dropping Bournemouth to ninth (22 pts, 0 GD).",
+  "rivalryAngle": "Captain Martin Odegaard stepped up from the spot and open play after midweek Champions League disappointment.",
+  "funFacts": [
+    "Arsenal scorers: Kai Havertz (9 pen), Martin Odegaard (52 pen, 75), Bruno Guimaraes (56); Bournemouth: James Hill (32).",
+    "PL MW15 Sunday: Coventry 0-3 Aston Villa, Brighton 2-1 Everton, Sunderland 2-2 Nottingham Forest.",
+    "Updated PL Table Top 6: Arsenal 34, Man City 28, Brighton 27, Liverpool 26, Brentford 25, Leeds 24."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Martin Odegaard",
+      "team": "Arsenal",
+      "hook": "Scored twice in the second half (52 pen, 75) to snap Arsenal winless run."
+    },
+    {
+      "name": "Kai Havertz",
+      "team": "Arsenal",
+      "hook": "Buried an early 9th-minute spot kick to set the tone at Emirates Stadium."
+    }
+  ],
+  "headToHead": "13 December 2026. Emirates Stadium, London. Premier League MW15: Arsenal 4-1 Bournemouth.",
+  "tags": [
+    "soccer",
+    "premier-league",
+    "arsenal",
+    "bournemouth",
+    "mw15",
+    "odegaard"
+  ],
+  "home": "Arsenal",
+  "away": "Bournemouth",
+  "homeCode": null,
+  "awayCode": null,
+  "homeFlag": "",
+  "awayFlag": "",
+  "group": "Premier League MW15",
+  "matchday": 15,
+  "date": "2026-12-13",
+  "time": "14:00 GMT",
+  "venue": "Emirates Stadium",
+  "city": "London",
+  "status": "FINISHED",
+  "homeScore": 4,
+  "awayScore": 1,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/186239/pexels-photo-186239.jpeg",
+  "decidedBy": "regular",
+  "homePen": null,
+  "awayPen": null,
+  "sport": "soccer",
+  "competition": "premier-league-2026-27",
+  "format": "team-match",
+  "season": "2026-27",
+  "roundLabel": "Premier League · Full Time",
+  "resultSummary": "FINAL (13 Dec MW15): Arsenal 4-1 Bournemouth (Havertz 9p, Odegaard 52p/75, Bruno Guimaraes 56; Hill 32).",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "Al Jazeera / Guardian / NBC Sports: Arsenal 4-1 Bournemouth & PL Table",
+      "url": "https://www.premierleague.com/"
+    }
+  ]
+}

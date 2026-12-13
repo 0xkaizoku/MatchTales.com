@@ -1,0 +1,72 @@
+{
+  "slug": "chiefs-at-bengals-week14-dec13-2026",
+  "headline": "Week 14 AFC Clash: 9-3 Kansas City Chiefs visit 8-4 Bengals as Burrow & Tee Higgins get green light",
+  "whyCareScore": 9.1,
+  "whyCareReason": "Both Patrick Mahomes Chiefs (9-3, tied atop AFC West with Broncos) and Joe Burrow Bengals (8-4) enter Sunday 1:00 PM ET Paycor showdown with key stars active.",
+  "teaser": "Zac Taylor cleared Joe Burrow (ankle/rib) and Tee Higgins (hamstring) to face Patrick Mahomes, Travis Kelce, and 9-3 Kansas City Sunday at 1:00 PM ET on FOX.",
+  "story": "AFC heavyweight fireworks highlight the 1:00 PM ET Week 14 opening window today, Sunday 13 December (FOX), when the 9-3 Kansas City Chiefs visit Paycor Stadium to meet the 8-4 Cincinnati Bengals.\n\nCincinnati received major Friday injury news when coach Zac Taylor confirmed quarterback Joe Burrow and returning receiver Tee Higgins (missed two games) are good to go. Kansas City counters with Patrick Mahomes, Travis Kelce, and Rashee Rice all cleared in full while lineman Trey Smith is out.\n\nKansas City sits locked in an intense 9-3 AFC West duel with Denver (at Jets today), while both clubs chase conference seeding behind the 10-2 Buffalo Bills.",
+  "stakes": "Chiefs battle 9-3 Broncos for AFC West lead and top-seed tiebreakers; 8-4 Bengals press AFC playoff climb.",
+  "rivalryAngle": "Mahomes vs Burrow in December Cincinnati with both passing attacks cleared for takeoff.",
+  "funFacts": [
+    "Kickoff is 1:00 PM ET (FOX) at Paycor Stadium in Cincinnati.",
+    "Bengals QB Joe Burrow and WR Tee Higgins are both cleared to play; Chiefs OL Trey Smith ruled out.",
+    "Earlier Week 14: Vikings 10-9 Patriots on TNF (MIN 10-3, NE 7-6)."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Patrick Mahomes",
+      "team": "Kansas City Chiefs",
+      "hook": "Steers 9-3 Kansas City into Paycor Stadium after stifling Rams 17-10 in Week 13."
+    },
+    {
+      "name": "Joe Burrow",
+      "team": "Cincinnati Bengals",
+      "hook": "Cleared despite ankle/rib tags alongside returning WR Tee Higgins for 8-4 Cincinnati."
+    }
+  ],
+  "headToHead": "13 December 2026. 1:00 PM ET (FOX). Paycor Stadium, Cincinnati. Chiefs 9-3, Bengals 8-4.",
+  "tags": [
+    "football",
+    "nfl",
+    "week-14",
+    "chiefs",
+    "bengals",
+    "mahomes",
+    "burrow"
+  ],
+  "home": "Cincinnati Bengals",
+  "away": "Kansas City Chiefs",
+  "homeCode": "USA",
+  "awayCode": "USA",
+  "homeFlag": "us",
+  "awayFlag": "us",
+  "group": "NFL Week 14",
+  "matchday": 14,
+  "date": "2026-12-13",
+  "time": "1:00 PM ET",
+  "venue": "Paycor Stadium",
+  "city": "Cincinnati",
+  "status": "UPCOMING",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.unsplash.com/photo-1623196152574-340255cb1c89",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "football",
+  "competition": "nfl-2026",
+  "format": "team-match",
+  "season": "2026",
+  "roundLabel": "NFL Week 14 · 1:00 PM ET FOX",
+  "resultSummary": "TODAY SUN 13 DEC (1:00 PM ET FOX): Chiefs (9-3) at Bengals (8-4). Burrow & Higgins cleared.",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "NFL Official / Bengals.com / Pickwatch: Week 14 Chiefs at Bengals Injury Report",
+      "url": "https://www.nfl.com/"
+    }
+  ]
+}

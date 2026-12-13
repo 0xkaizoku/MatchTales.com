@@ -1,16 +1,16 @@
 {
   "slug": "next-gen-atp-finals-reggio-calabria-2026",
-  "headline": "Next Gen ATP Finals Semis Set: Landaluce vs Sakamoto & undefeated Kumstat vs Blanch Saturday in Reggio Calabria",
+  "headline": "Next Gen Semis: Landaluce battles past Sakamoto while No. 150 Darwin Blanch stuns undefeated Kumstat",
   "whyCareScore": 8.2,
-  "whyCareReason": "Jan Kumstat swept Blue Group without dropping a set (8 games lost) while top seed Martin Landaluce went 3-0 and Darwin Blanch defeated Joel Schwaerzler Friday to set Saturday semifinals.",
-  "teaser": "Saturday at PalaCalafiore opens at 7:00 PM CET with Martin Landaluce (3-0) vs Rei Sakamoto (2-1), followed NB 8:30 PM CET by Jan Kumstat (3-0) vs Darwin Blanch (2-1).",
-  "story": "Round-robin action from 9 to 11 December at PalaCalafiore in Reggio Calabria locked in Saturday December 12 semifinals after Darwin Blanch finished 2-1 Friday night by eliminating Joel Schwaerzler.\n\nIn Blue Group, sixth seed Jan Kumstat dropped zero sets and just eight total games across three victories over Rei Sakamoto (4-1, 4-1, 4-1), Moise Kouame (4-0, 4-1, 4-2), and Pierluigi Basile (4-1, 4-0, 4-1). Japan Rei Sakamoto advanced second at 2-1 by beating Kouame 4-3(4), 4-2, 4-1 on Friday.\n\nIn Red Group, top seed Martin Landaluce went 3-0 by beating Federico Cina 4-1, 4-2, 4-2 Friday after victories over Schwaerzler (4-1, 4-2, 4-2) and Blanch (4-1, 4-2, 4-3(4)), while Blanch bounced back past Schwaerzler to book a Saturday date with Kumstat (NB 8:30 PM CET) after Landaluce faces Sakamoto (7:00 PM CET).",
-  "stakes": "Saturday winners at 7:00 PM CET (Landaluce vs Sakamoto) and NB 8:30 PM CET (Kumstat vs Blanch) meet in Sunday December 13 championship final.",
-  "rivalryAngle": "A home Italian showcase in Calabria follows Bologna four-peat glory.",
+  "whyCareReason": "Top seed Martin Landaluce held off Rei Sakamoto in four tight sets before American fifth seed Darwin Blanch became the lowest-ranked finalist ever by handing Jan Kumstat his first defeat.",
+  "teaser": "Saturday semifinals in Reggio Calabria saw Martin Landaluce win 4-0, 3-4(4), 4-2, 4-3(4) and Darwin Blanch rally past previously undefeated Jan Kumstat 1-4, 4-1, 4-3(7), 4-2.",
+  "story": "Saturday night semifinal tennis at PalaCalafiore delivered contrasting storylines on 12 December to set up an all-20-and-under final between top seed Martin Landaluce and fifth-seeded American Darwin Blanch.\n\nSpaniard Martin Landaluce swept the opening set 4-0 against Japan Rei Sakamoto, dropped the second in a tiebreak, then closed 4-0, 3-4(4), 4-2, 4-3(4) to join Carlos Alcaraz (2021) as Spain second Next Gen finalist.\n\nIn the night session, world No. 150 Darwin Blanch absorbed a 1-4 start from Czech sixth seed Jan Kumstat, who had not lost a set in group play, and charged back 1-4, 4-1, 4-3(7), 4-2 to become the lowest-ranked championship-match participant in tournament history.",
+  "stakes": "Winners advanced directly into Sunday December 13 Reggio Calabria title match.",
+  "rivalryAngle": "Unbeaten Red Group winner met history-making American underdog after thrilling four-set tests.",
   "funFacts": [
-    "Italy became the first nation since USA (1968-1972) to win four consecutive Davis Cup titles.",
-    "Next Gen ATP Finals run 9-13 December at PalaCalafiore in Reggio Calabria.",
-    "Qualifiers include Martin Landaluce, Federico Cina, Darwin Blanch, Rei Sakamoto, and wildcard Pierluigi Basile."
+    "Semifinal 1 (Dec 12): Martin Landaluce def. Rei Sakamoto 4-0, 3-4(4), 4-2, 4-3(4).",
+    "Semifinal 2 (Dec 12): Darwin Blanch def. Jan Kumstat 1-4, 4-1, 4-3(7), 4-2.",
+    "World No. 150 Blanch became the lowest-ranked finalist in Next Gen ATP Finals history."
   ],
   "keyPlayers": [
     {
@@ -24,7 +24,7 @@
       "hook": "No. 1 seed went 3-0 in Red Group topped by beating Cina 4-1, 4-2, 4-2; faces Rei Sakamoto 7:00 PM CET Saturday."
     }
   ],
-  "headToHead": "12 December 2026. Semifinals 7:00 PM CET (Landaluce-Sakamoto) & NB 8:30 PM CET (Kumstat-Blanch). PalaCalafiore, Reggio Calabria.",
+  "headToHead": "12 December 2026. PalaCalafiore, Reggio Calabria. Semifinals Final Results.",
   "tags": [
     "tennis",
     "atp",
@@ -44,10 +44,10 @@
   "time": "19:00 CET",
   "venue": "PalaCalafiore",
   "city": "Reggio Calabria",
-  "status": "UPCOMING",
+  "status": "FINISHED",
   "homeScore": null,
   "awayScore": null,
-  "marquee": true,
+  "marquee": false,
   "liveMinute": null,
   "image": "https://images.unsplash.com/photo-1622163642998-1ea32b0bbc67",
   "decidedBy": null,
@@ -58,17 +58,30 @@
   "format": "singles",
   "season": "2026",
   "roundLabel": "Next Gen ATP Finals · Saturday Semifinals",
-  "resultSummary": "SAT 12 DEC SEMIS: Landaluce vs Sakamoto (7 PM CET) & Kumstat vs Blanch (NB 8:30 PM CET).",
+  "resultSummary": "SEMIS FINALS (12 Dec): Landaluce d. Sakamoto 4-0, 3-4(4), 4-2, 4-3(4); Blanch d. Kumstat 1-4, 4-1, 4-3(7), 4-2.",
   "leaderboard": [],
-  "tennisSets": [],
-  "sources": [
+  "tennisSets": [
     {
-      "name": "ATP Tour / Flashscore / NextGenATPFinals: Reggio Calabria Semifinals Lineup & Schedule",
-      "url": "https://www.atptour.com/"
+      "p1": "4",
+      "p2": "0"
     },
     {
-      "name": "ProTennisLive: Dec 9-11 Blue & Red Group Complete Results",
-      "url": "https://www.nextgenatpfinals.com/en"
+      "p1": "3(4)",
+      "p2": "4"
+    },
+    {
+      "p1": "4",
+      "p2": "2"
+    },
+    {
+      "p1": "4(4)",
+      "p2": "3"
+    }
+  ],
+  "sources": [
+    {
+      "name": "ATP Tour / NextGenATPFinals: Saturday Semifinals Complete Results",
+      "url": "https://www.atptour.com/"
     }
   ]
 }

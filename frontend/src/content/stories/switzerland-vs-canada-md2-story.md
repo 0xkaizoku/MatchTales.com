@@ -3,7 +3,7 @@ title: "Switzerland vs Canada 2-1 Match Report"
 subtitle: "Tactical discipline and clinical finishes defined this Matchday 2 encounter. Here is how Switzerland and Canada fought out their clash."
 category: "Match Report"
 excerpt: "A crucial group stage result in Group B that leaves standing tables dramatically altered."
-image: "https://picsum.photos/id/48/1600/900"
+image: "https://images.unsplash.com/photo-1517747614396-d21a78b850e8"
 readingTime: 4
 pubDate: 2026-06-18
 ---

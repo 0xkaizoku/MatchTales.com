@@ -3,7 +3,7 @@ title: "Norway vs England 1-2 Match Report"
 subtitle: "England trailed, regrouped, and finished 2-1 winners after extra time against a fearless Norway side."
 category: "Match Report"
 excerpt: "Haaland and Odegaard vs the Three Lions: a quarter-final packed with Premier League storylines that needed extra time."
-image: "https://picsum.photos/id/26/1600/900"
+image: "https://images.pexels.com/photos/1171084/pexels-photo-1171084.jpeg"
 readingTime: 5
 pubDate: 2026-07-11
 ---

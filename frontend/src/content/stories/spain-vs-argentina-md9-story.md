@@ -3,7 +3,7 @@ title: "Spain vs Argentina 1-0 aet: Torres, 106th minute"
 subtitle: "Spain are world champions. Ferran Torres scored from a Nico Williams header. Extra time at MetLife."
 category: "Match Report"
 excerpt: "Spain 1-0 Argentina after extra time on 19 July at MetLife Stadium. Torres 106'. Attendance 80,663. Second Spanish title, first since 2010."
-image: "https://picsum.photos/id/38/1600/900"
+image: "https://images.unsplash.com/photo-1518091043644-c1d4457512c6"
 readingTime: 5
 pubDate: 2026-07-19
 sport: soccer

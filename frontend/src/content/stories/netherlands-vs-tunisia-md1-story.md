@@ -3,7 +3,7 @@ title: "Netherlands vs Tunisia 3-1 Match Report"
 subtitle: "Tactical discipline and clinical finishes defined this knockout encounter. Here is how Netherlands and Tunisia fought out their clash."
 category: "Match Report"
 excerpt: "A decisive Final knockout match with one team advancing and one sent home from the 2026 World Cup."
-image: "https://picsum.photos/id/24/1600/900"
+image: "https://images.pexels.com/photos/1884574/pexels-photo-1884574.jpeg"
 readingTime: 4
 pubDate: 2026-06-15
 ---

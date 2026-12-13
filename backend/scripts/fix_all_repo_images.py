@@ -18,6 +18,13 @@ STORIES_DIR = os.path.join(CONTENT_DIR, "stories")
 
 # Exclusive 1-of-1 Dec 1-13 URLs (ZERO overlap allowed anywhere in the entire repo!)
 EXCLUSIVE_DEC_STORIES = {
+    # Dec 13
+    "nfl-week14-sunday-slate-bills-packers-chiefs-bengals-49ers-rams-2026.md": "https://images.pexels.com/photos/1618204/pexels-photo-1618204.jpeg",
+    "premier-league-mw15-arsenal-4-1-bournemouth-city-chelsea-3-3-villa-2026.md": "https://images.unsplash.com/photo-1544366981-43d8d59eeba9",
+    "tennis-martin-landaluce-wins-next-gen-atp-finals-blanch-2026.md": "https://images.pexels.com/photos/37090946/pexels-photo-37090946.jpeg",
+    "nba-boston-celtics-win-2026-cup-saturday-slate-george-tatum-2026.md": "https://images.unsplash.com/photo-1518407613690-d9fc990e795f",
+    "golf-woad-fitzpatrick-21-under-lead-grant-thornton-julien-sale-mauritius-2026.md": "https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa",
+    "f1-kimi-antonelli-crowned-youngest-champion-fia-gala-shanghai-test-2026.md": "https://images.pexels.com/photos/29252129/pexels-photo-29252129.jpeg",
     # Dec 11
     "nba-cup-championship-spurs-celtics-hinkle-fieldhouse-wembanyama-tatum-2026.md": "https://images.unsplash.com/photo-1752166673058-e996dd86c74c",
     "nfl-week14-vikings-edge-patriots-10-9-tnf-bills-packers-49ers-standings-2026.md": "https://images.unsplash.com/photo-1537882111161-c3379a777c8b",
@@ -49,21 +56,33 @@ EXCLUSIVE_DEC_MATCHES = {
     "man-city-vs-chelsea-mw15-dec12-2026.json": "https://images.unsplash.com/photo-1646643508957-088fe0eac722",
     "next-gen-atp-finals-reggio-calabria-2026.json": "https://images.unsplash.com/photo-1622163642998-1ea32b0bbc67",
     "bills-at-packers-snf-week14-2026.json": "https://images.unsplash.com/photo-1566349872260-a1d88307b698",
+    # Dec 12-13 new matches
+    "arsenal-vs-bournemouth-mw15-dec13-2026.json": "https://images.pexels.com/photos/186239/pexels-photo-186239.jpeg",
+    "landaluce-vs-blanch-next-gen-final-dec13-2026.json": "https://images.unsplash.com/photo-1535028699515-b73044ad32d0",
+    "heat-vs-knicks-nba-dec12-2026.json": "https://images.unsplash.com/photo-1552984418-e47d59632489",
+    "celtics-at-nets-nba-dec13-2026.json": "https://images.unsplash.com/photo-1516802273409-68526ee1bdd6",
+    "chiefs-at-bengals-week14-dec13-2026.json": "https://images.unsplash.com/photo-1623196152574-340255cb1c89",
+    "rams-at-49ers-week14-dec13-2026.json": "https://images.unsplash.com/photo-1464983308776-3c7215084895",
+    "mauritius-open-julien-sale-final-dec13-2026.json": "https://images.unsplash.com/photo-1509586721451-a990371f8243",
+    "fia-gala-shanghai-antonelli-yas-test-dec12-2026.json": "https://images.unsplash.com/photo-1758742250570-fd039e3aafa6",
 }
 
 EXCLUSIVE_SET = set(EXCLUSIVE_DEC_STORIES.values()) | set(EXCLUSIVE_DEC_MATCHES.values())
-assert len(EXCLUSIVE_SET) == 26, "Exclusive Dec image pool must contain 26 distinct URLs!"
+assert len(EXCLUSIVE_SET) == 40, "Exclusive Dec image pool must contain 40 distinct URLs!"
 
 RECENT_NOV_STORY_OVERRIDES = {
     "premier-league-mw12-arsenal-man-city-2-2-everton-liverpool-1-1-2026.md": "https://images.unsplash.com/photo-1522778119026-d647f0596c20",
     "nfl-week12-historic-thanksgiving-thrillers-sunday-49ers-browns-2026.md": "https://images.pexels.com/photos/1618201/pexels-photo-1618201.jpeg",
     "nba-cup-group-play-climax-hawks-stun-celtics-quarterfinals-set-2026.md": "https://images.unsplash.com/photo-1504450758481-7338eba7524a",
+    "spain-vs-argentina-md9-story.md": "https://images.unsplash.com/photo-1518091043644-c1d4457512c6",
 }
 
 RECENT_NOV_MATCH_OVERRIDES = {
     "nba-nuggets-at-pistons-nov30-2026.json": "https://images.unsplash.com/photo-1570587031956-6b6d5694ea11",
     "panthers-at-buccaneers-mnf-week12-2026.json": "https://images.pexels.com/photos/186076/pexels-photo-186076.jpeg",
     "espanyol-vs-getafe-laliga-nov30-2026.json": "https://images.unsplash.com/photo-1434648957308-5e6a859697e8",
+    "spain-vs-argentina-md9.json": "https://images.unsplash.com/photo-1518091043644-c1d4457512c6",
+    "france-vs-spain-md7.json": "https://images.unsplash.com/photo-1522778119026-d647f0596c20",
 }
 
 # Visually verified clean pools for archival/historical fixes (NONE overlap EXCLUSIVE_SET)
@@ -267,6 +286,8 @@ def next_clean_url(sport):
 
 def needs_replacement(base_url, sport):
     if not base_url:
+        return True
+    if "picsum.photos" in base_url:
         return True
     if base_url in EXCLUSIVE_SET:
         return True

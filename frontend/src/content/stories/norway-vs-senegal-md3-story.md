@@ -3,7 +3,7 @@ title: "Norway vs Senegal 3-2 Match Report"
 subtitle: "Tactical discipline and clinical finishes defined this Matchday 3 encounter. Here is how Norway and Senegal fought out their clash."
 category: "Match Report"
 excerpt: "A crucial group stage result in Group I that leaves standing tables dramatically altered."
-image: "https://picsum.photos/id/29/1600/900"
+image: "https://images.pexels.com/photos/47730/the-ball-stadion-football-the-pitch-47730.jpeg"
 readingTime: 4
 pubDate: 2026-06-25
 ---

@@ -3,7 +3,7 @@ title: "Germany vs Paraguay 1-1 (3-4 pens) Match Report"
 subtitle: "A thrilling match in Miami concludes with Germany and Paraguay leaving everything on the pitch. Read the full post-match analysis."
 category: "Match Report"
 excerpt: "A decisive Round of 32 knockout match with one team advancing and one sent home from the 2026 World Cup."
-image: "https://picsum.photos/id/7/1600/900"
+image: "https://images.unsplash.com/photo-1527871369852-eb58cb2b54e2"
 readingTime: 4
 pubDate: 2026-06-29
 ---

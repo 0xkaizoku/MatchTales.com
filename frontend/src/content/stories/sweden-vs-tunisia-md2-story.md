@@ -3,7 +3,7 @@ title: "Sweden vs Tunisia 5-1 Match Report"
 subtitle: "The final whistle blew at NRG Stadium with a 5-1 scoreline. Sweden and Tunisia played out an absorbing contest in this Final fixture."
 category: "Match Report"
 excerpt: "A decisive Final knockout match with one team advancing and one sent home from the 2026 World Cup."
-image: "https://picsum.photos/id/45/1600/900"
+image: "https://images.unsplash.com/photo-1434648957308-5e6a859697e8"
 readingTime: 4
 pubDate: 2026-06-20
 ---

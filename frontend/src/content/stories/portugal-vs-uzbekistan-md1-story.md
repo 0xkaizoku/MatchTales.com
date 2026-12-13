@@ -3,7 +3,7 @@ title: "Portugal vs Uzbekistan 5-0 Match Report"
 subtitle: "The final whistle blew at Mercedes-Benz Stadium with a 5-0 scoreline. Portugal and Uzbekistan played out an absorbing contest in this Group K fixture."
 category: "Match Report"
 excerpt: "A crucial group stage result in Group K that leaves standing tables dramatically altered."
-image: "https://picsum.photos/id/33/1600/900"
+image: "https://images.pexels.com/photos/3621104/pexels-photo-3621104.jpeg"
 readingTime: 4
 pubDate: 2026-06-17
 ---

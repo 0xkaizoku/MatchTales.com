@@ -3,7 +3,7 @@ title: "Portugal vs Croatia 2-1 Match Report"
 subtitle: "A thrilling match in Toronto concludes with Portugal and Croatia leaving everything on the pitch. Read the full post-match analysis."
 category: "Match Report"
 excerpt: "A decisive Round of 32 knockout match with one team advancing and one sent home from the 2026 World Cup."
-image: "https://picsum.photos/id/31/1600/900"
+image: "https://images.pexels.com/photos/274506/pexels-photo-274506.jpeg"
 readingTime: 4
 pubDate: 2026-07-02
 ---

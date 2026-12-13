@@ -3,7 +3,7 @@ title: "Switzerland vs Algeria 2-0 Match Report"
 subtitle: "Tactical discipline and clinical finishes defined this knockout encounter. Here is how Switzerland and Algeria fought out their clash."
 category: "Match Report"
 excerpt: "A decisive Round of 32 knockout match with one team advancing and one sent home from the 2026 World Cup."
-image: "https://picsum.photos/id/46/1600/900"
+image: "https://images.unsplash.com/photo-1577223625816-7546f13df25d"
 readingTime: 4
 pubDate: 2026-07-02
 ---

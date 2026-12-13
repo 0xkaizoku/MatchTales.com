@@ -3,7 +3,7 @@ title: "Germany vs Cura\u00e7ao 7-1 Match Report"
 subtitle: "Tactical discipline and clinical finishes defined this Matchday 2 encounter. Here is how Germany and Cura\u00e7ao fought out their clash."
 category: "Match Report"
 excerpt: "A crucial group stage result in Group E that leaves standing tables dramatically altered."
-image: "https://picsum.photos/id/4/1600/900"
+image: "https://images.pexels.com/photos/262524/pexels-photo-262524.jpeg"
 readingTime: 4
 pubDate: 2026-06-20
 ---

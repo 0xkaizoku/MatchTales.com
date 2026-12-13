@@ -3,7 +3,7 @@ title: "South Korea vs South Africa 0-1 Match Report"
 subtitle: "A thrilling match in Guadalajara concludes with South Korea and South Africa leaving everything on the pitch. Read the full post-match analysis."
 category: "Match Report"
 excerpt: "A crucial group stage result in Group A that leaves standing tables dramatically altered."
-image: "https://picsum.photos/id/37/1600/900"
+image: "https://images.unsplash.com/photo-1536122985607-4fe00b283652"
 readingTime: 4
 pubDate: 2026-06-22
 ---

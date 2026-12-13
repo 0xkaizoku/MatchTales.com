@@ -3,7 +3,7 @@ title: "Spain vs Uruguay 1-0 Match Report"
 subtitle: "Tactical discipline and clinical finishes defined this Matchday 3 encounter. Here is how Spain and Uruguay fought out their clash."
 category: "Match Report"
 excerpt: "A crucial group stage result in Group H that leaves standing tables dramatically altered."
-image: "https://picsum.photos/id/44/1600/900"
+image: "https://images.unsplash.com/photo-1599158150601-1417ebbaafdd"
 readingTime: 4
 pubDate: 2026-06-25
 ---
