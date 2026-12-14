@@ -173,6 +173,13 @@ const TEAMS: Record<string, Partial<Record<Locale, string>>> = {
   "Kimi Antonelli": {"zh": "基米·安东内利", "ja": "キミ・アントネッリ", "ko": "키미 안토넬리", "ar": "كيمي انتونيللي"},
   "Isack Hadjar": {"zh": "伊萨克·哈贾尔", "ja": "イサック・ハジャー", "ko": "이삭 아자르", "ar": "إسحاق حجار"},
   "Lottie Woad & Alex Fitzpatrick": {"zh": "沃德与菲茨帕特里克", "ja": "ウォード＆フィッツパトリック", "ko": "워드·피츠패트릭", "ar": "وود وفيتزباتريك"},
+  "Jacksonville Jaguars": {"fr": "Jacksonville Jaguars", "es": "Jacksonville Jaguars", "de": "Jacksonville Jaguars", "it": "Jacksonville Jaguars", "pl": "Jacksonville Jaguars", "zh": "杰克逊维尔美洲虎", "ja": "ジャクソンビル・ジャガーズ", "ko": "잭슨빌 재규어스", "ar": "جاكسونفيل جاغوارز"},
+  "LA Clippers": {"fr": "LA Clippers", "es": "LA Clippers", "de": "LA Clippers", "it": "LA Clippers", "pl": "LA Clippers", "zh": "洛杉矶快船", "ja": "LAクリッパーズ", "ko": "LA 클리퍼스", "ar": "لوس أنجلوس كليبرز"},
+  "Elena Rybakina": {"fr": "Elena Rybakina", "es": "Elena Rybakina", "de": "Jelena Rybakina", "it": "Elena Rybakina", "pl": "Jelena Rybakina", "zh": "叶莲娜·莱巴金娜", "ja": "エレーナ・リバキナ", "ko": "엘레나 리바키나", "ar": "إيلينا ريباكينا"},
+  "Siniakova & Townsend": {"fr": "Siniakova & Townsend", "es": "Siniakova y Townsend", "de": "Siniakova & Townsend", "it": "Siniakova & Townsend", "pl": "Siniakova i Townsend", "zh": "西尼亚科娃与汤森德", "ja": "シニアコワ＆タウンゼンド", "ko": "시니아코바·타운센드", "ar": "سينياكوفا وتاونسند"},
+  "Scuderia Ferrari": {"fr": "Scuderia Ferrari", "es": "Scuderia Ferrari", "de": "Scuderia Ferrari", "it": "Scuderia Ferrari", "pl": "Scuderia Ferrari", "zh": "法拉利车队", "ja": "スクーデリア・フェラーリ", "ko": "스쿠데리아 페라리", "ar": "سكوديريا فيراري"},
+  "Benedetto Vigna": {"fr": "Benedetto Vigna", "es": "Benedetto Vigna", "de": "Benedetto Vigna", "it": "Benedetto Vigna", "pl": "Benedetto Vigna", "zh": "贝内代托·维尼亚", "ja": "ベネデット・ヴィーニャ", "ko": "베네데토 비냐", "ar": "بينيديتو فيغنا"},
+  "Esther Henseleit & Jacob Bridgeman": {"fr": "Henseleit & Bridgeman", "es": "Henseleit y Bridgeman", "de": "Henseleit & Bridgeman", "it": "Henseleit & Bridgeman", "pl": "Henseleit i Bridgeman", "zh": "亨泽莱特与布里奇曼", "ja": "ヘンゼライト＆ブリッジマン", "ko": "헨젤라이트·브리지먼", "ar": "هينسيليت وبريدجمان"},
   "Kiara Romero & Jackson Koivun": {"zh": "罗梅罗与科伊文", "ja": "ロメロ＆コイヴン", "ko": "로메로·코이분", "ar": "روميرو وكويفون"},
 
 };
@@ -266,6 +273,14 @@ const PLACES: Record<string, Partial<Record<Locale, string>>> = {
   "Inalpi Arena": {"zh": "伊纳尔皮体育馆", "ja": "インアルピ・アリーナ", "ko": "이날피 아레나", "ar": "إنالبي أرينا"},
   "Toyota Center": {"zh": "丰田中心", "ja": "トヨタ・センター", "ko": "도요타 센터", "ar": "مركز تويوتا"},
 
+  "Jacksonville": {"fr": "Jacksonville", "es": "Jacksonville", "de": "Jacksonville", "it": "Jacksonville", "pl": "Jacksonville", "zh": "杰克逊维尔", "ja": "ジャクソンビル", "ko": "잭슨빌", "ar": "جاكسونفيل"},
+  "EverBank Stadium": {"zh": "埃弗班克球场", "ja": "エバーバンク・スタジアム", "ko": "에버뱅크 스타디움", "ar": "ملعب إيفر بانك"},
+  "MKM Stadium": {"zh": "MKM球场", "ja": "MKMスタジアム", "ko": "MKM 스타디움", "ar": "ملعب إم كيه إم"},
+  "Hull": {"fr": "Hull", "es": "Hull", "de": "Hull", "it": "Hull", "pl": "Hull", "zh": "赫尔", "ja": "ハル", "ko": "헐", "ar": "هال"},
+  "Selhurst Park": {"zh": "塞尔赫斯特公园球场", "ja": "セルハースト・パーク", "ko": "셀허스트 파크", "ar": "سيلهرست بارك"},
+  "Maranello": {"fr": "Maranello", "es": "Maranello", "de": "Maranello", "it": "Maranello", "pl": "Maranello", "zh": "马拉内罗", "ja": "マラネロ", "ko": "마라넬로", "ar": "مارانيلو"},
+  "San Antonio": {"fr": "San Antonio", "es": "San Antonio", "de": "San Antonio", "it": "San Antonio", "pl": "San Antonio", "zh": "圣安东尼奥", "ja": "サンアントニオ", "ko": "샌안토니오", "ar": "سان أنطونيو"},
+  "WTA Headquarters": {"fr": "Siège WTA", "es": "Sede WTA", "de": "WTA-Zentrale", "it": "Sede WTA", "pl": "Siedziba WTA", "zh": "WTA总部", "ja": "WTA本部", "ko": "WTA 본부", "ar": "مقر رابطة التنس WTA"},
   "Frost Bank Center": {"zh": "霜冻银行中心", "ja": "フロスト・バンク・センター", "ko": "프로스트 뱅크 센터", "ar": "فروست بانك سنتر"},
   "Metropolitano": {"fr": "Metropolitano", "es": "Metropolitano", "de": "Metropolitano", "it": "Metropolitano", "pl": "Metropolitano", "zh": "大都会球场", "ja": "メトロポリターノ", "ko": "메트로폴리타노", "ar": "المتروبوليتانو"},
   "Kungliga Tennishallen": {"zh": "皇家网球馆", "ja": "クングリガ・テニスハレン", "ko": "쿵리가 테니스할렌", "ar": "كونغليغا تنيسهالن"},
@@ -535,6 +550,7 @@ export function competitionName(competition: string | null | undefined, locale: 
     if (competition === 'atp-250-stockholm-2026') return 'Stockholm Open';
     if (competition === 'atp-finals-2026') return 'Nitto ATP Finals';
     if (competition === 'atp-next-gen-2026') return 'Next Gen ATP Finals';
+    if (competition === 'wta-2026') return 'WTA Tour';
     if (competition === 'uefa-champions-league-2026-27') return 'Champions League';
     if (competition === 'dp-world-tour-2026') return 'DP World Tour';
     if (competition === 'nations-league-2026-27' || competition === 'UEFA Nations League') return 'UEFA Nations League';

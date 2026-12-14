@@ -16,8 +16,15 @@ CONTENT_DIR = os.path.join(ROOT, "frontend", "src", "content")
 MATCHES_DIR = os.path.join(CONTENT_DIR, "matches")
 STORIES_DIR = os.path.join(CONTENT_DIR, "stories")
 
-# Exclusive 1-of-1 Dec 1-13 URLs (ZERO overlap allowed anywhere in the entire repo!)
+# Exclusive 1-of-1 Dec 1-14 URLs (ZERO overlap allowed anywhere in the entire repo!)
 EXCLUSIVE_DEC_STORIES = {
+    # Dec 14
+    "nfl-week14-sunday-chaos-bills-packers-49ers-clinch-steelers-jaguars-mnf-2026.md": "https://images.pexels.com/photos/1618208/pexels-photo-1618208.jpeg",
+    "premier-league-mw15-palace-2-1-man-utd-hull-tottenham-mnf-real-madrid-5-0-2026.md": "https://images.pexels.com/photos/32205615/pexels-photo-32205615.jpeg",
+    "nba-spurs-wembanyama-46-ot-celtics-bulls-snap-rockets-mon-slate-2026.md": "https://images.pexels.com/photos/37080042/pexels-photo-37080042.jpeg",
+    "tennis-wta-awards-2026-elena-rybakina-siniakova-townsend-atp-review-2026.md": "https://images.pexels.com/photos/171568/pexels-photo-171568.jpeg",
+    "golf-woad-fitzpatrick-28-under-win-grant-thornton-mauritius-open-final-2026.md": "https://images.unsplash.com/photo-1632946269126-0f8edbe8b068",
+    "f1-fred-vasseur-resigns-ferrari-vigna-antonelli-bobbi-shanghai-2026.md": "https://images.pexels.com/photos/28680795/pexels-photo-28680795.jpeg",
     # Dec 13
     "nfl-week14-sunday-slate-bills-packers-chiefs-bengals-49ers-rams-2026.md": "https://images.pexels.com/photos/1618204/pexels-photo-1618204.jpeg",
     "premier-league-mw15-arsenal-4-1-bournemouth-city-chelsea-3-3-villa-2026.md": "https://images.unsplash.com/photo-1544366981-43d8d59eeba9",
@@ -65,10 +72,18 @@ EXCLUSIVE_DEC_MATCHES = {
     "rams-at-49ers-week14-dec13-2026.json": "https://images.unsplash.com/photo-1464983308776-3c7215084895",
     "mauritius-open-julien-sale-final-dec13-2026.json": "https://images.unsplash.com/photo-1509586721451-a990371f8243",
     "fia-gala-shanghai-antonelli-yas-test-dec12-2026.json": "https://images.unsplash.com/photo-1758742250570-fd039e3aafa6",
+    # Dec 13-14 new matches
+    "steelers-at-jaguars-mnf-week14-2026.json": "https://images.pexels.com/photos/1618267/pexels-photo-1618267.jpeg",
+    "hull-city-vs-tottenham-mw15-dec14-2026.json": "https://images.pexels.com/photos/33210166/pexels-photo-33210166.jpeg",
+    "crystal-palace-vs-man-utd-mw15-dec13-2026.json": "https://images.pexels.com/photos/38116744/pexels-photo-38116744.jpeg",
+    "spurs-vs-clippers-ot-nba-dec13-2026.json": "https://images.pexels.com/photos/34688570/pexels-photo-34688570.jpeg",
+    "knicks-at-rockets-nba-dec14-2026.json": "https://images.pexels.com/photos/15754795/pexels-photo-15754795.jpeg",
+    "wta-awards-rybakina-player-of-year-dec14-2026.json": "https://images.pexels.com/photos/11322551/pexels-photo-11322551.jpeg",
+    "ferrari-vasseur-resignation-vigna-dec14-2026.json": "https://images.pexels.com/photos/13857975/pexels-photo-13857975.jpeg",
 }
 
 EXCLUSIVE_SET = set(EXCLUSIVE_DEC_STORIES.values()) | set(EXCLUSIVE_DEC_MATCHES.values())
-assert len(EXCLUSIVE_SET) == 40, "Exclusive Dec image pool must contain 40 distinct URLs!"
+assert len(EXCLUSIVE_SET) == 53, f"Exclusive Dec image pool must contain 53 distinct URLs, got {len(EXCLUSIVE_SET)}!"
 
 RECENT_NOV_STORY_OVERRIDES = {
     "premier-league-mw12-arsenal-man-city-2-2-everton-liverpool-1-1-2026.md": "https://images.unsplash.com/photo-1522778119026-d647f0596c20",

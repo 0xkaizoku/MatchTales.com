@@ -1,0 +1,71 @@
+{
+  "slug": "crystal-palace-vs-man-utd-mw15-dec13-2026",
+  "headline": "Crystal Palace beat Man Utd 2-1 on Mateta double to hand Thomas Frank first Eagles victory",
+  "whyCareScore": 8.6,
+  "whyCareReason": "Jean-Philippe Mateta struck in both halves Sunday evening at Selhurst Park as bottom club Crystal Palace drew level on 11 points with reeling 19th-place Manchester United.",
+  "teaser": "Jean-Philippe Mateta scored in the 35th and 59th minutes Sunday night as Crystal Palace beat Manchester United 2-1 despite Bryan Mbeumo 80th-minute strike.",
+  "story": "Thomas Frank earned his first Premier League win in charge of Crystal Palace on Sunday evening, 13 December, as Jean-Philippe Mateta brace secured a gripping 2-1 upset over Manchester United at Selhurst Park.\n\nMateta fired Palace ahead in the 35th minute before adding a crisp second on 59 minutes, punishing Manchester United hesitant buildup throughout the first hour.\n\nBryan Mbeumo pulled one back for the visitors in the 80th minute, yet Palace defended the closing surge to rise to 11 points alongside 19th-placed United after 15 matches.",
+  "stakes": "Landmark first victory for Thomas Frank tightens the Premier League survival battle with Palace (11 pts) level alongside United (11 pts).",
+  "rivalryAngle": "Jean-Philippe Mateta brace sparks Selhurst Park breakthrough against struggling Manchester United.",
+  "funFacts": [
+    "Goal scorers: Jean-Philippe Mateta (35, 59) for Palace; Bryan Mbeumo (80) for Man Utd.",
+    "First Premier League win under Crystal Palace manager Thomas Frank.",
+    "Sunday evening win came hours after Real Madrid routed Osasuna 5-0 and Leverkusen beat Werder Bremen 3-0."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Jean-Philippe Mateta",
+      "team": "Crystal Palace",
+      "hook": "Scored both Palace goals (35, 59) in 2-1 win over Man Utd."
+    },
+    {
+      "name": "Bryan Mbeumo",
+      "team": "Manchester United",
+      "hook": "Netted 80th-minute consolation strike at Selhurst Park."
+    }
+  ],
+  "headToHead": "13 December 2026. Selhurst Park, London. Final: Crystal Palace 2, Manchester United 1.",
+  "tags": [
+    "soccer",
+    "premier-league",
+    "crystal-palace",
+    "man-utd",
+    "mateta",
+    "mw15"
+  ],
+  "home": "Crystal Palace",
+  "away": "Manchester United",
+  "homeCode": "ENG",
+  "awayCode": "ENG",
+  "homeFlag": "gb-eng",
+  "awayFlag": "gb-eng",
+  "group": "Premier League MW15",
+  "matchday": 15,
+  "date": "2026-12-13",
+  "time": "Final",
+  "venue": "Selhurst Park",
+  "city": "London",
+  "status": "FINISHED",
+  "homeScore": 2,
+  "awayScore": 1,
+  "marquee": false,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/38116744/pexels-photo-38116744.jpeg",
+  "decidedBy": "regular",
+  "homePen": null,
+  "awayPen": null,
+  "sport": "soccer",
+  "competition": "premier-league-2026-27",
+  "format": "team-match",
+  "season": "2026-27",
+  "roundLabel": "Premier League · MW15 Final",
+  "resultSummary": "FINAL (13 Dec): Crystal Palace 2-1 Manchester United (Mateta 35, 59; Mbeumo 80).",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "BBC / Guardian / Sky Sports: Crystal Palace 2-1 Man Utd Report",
+      "url": "https://www.premierleague.com/"
+    }
+  ]
+}

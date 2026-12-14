@@ -1,0 +1,96 @@
+{
+  "slug": "ferrari-vasseur-resignation-vigna-dec14-2026",
+  "headline": "SHOCK AT MARANELLO: Fred Vasseur resigns from Ferrari; CEO Benedetto Vigna takes interim charge",
+  "whyCareScore": 9.4,
+  "whyCareReason": "Just two days after F1 officially crowned rival champion Kimi Antonelli in Shanghai, Scuderia Ferrari accepted Team Principal Fred Vasseur immediate Monday resignation citing personal reasons.",
+  "teaser": "Scuderia Ferrari confirmed Fred Vasseur immediate departure Monday 14 December after four seasons, handing interim Team Principal duties to CEO Benedetto Vigna ahead of 2027.",
+  "story": "Formula 1 suffered a seismic winter bombshell on Monday, 14 December, as Scuderia Ferrari announced Team Principal and General Manager Fred Vasseur has resigned with immediate effect for personal reasons.\n\nVasseur departs Maranello after four seasons culminating in 2026 Constructors P2 (545 points behind 736-point champions Mercedes), with Ferrari CEO Benedetto Vigna assuming interim leadership during the hunt for a permanent 2027 boss.\n\nMonday shake-up arrives beside confirmation Matteo Bobbi will join 20-year-old world champion Kimi Antonelli and George Russell inside Mercedes for 2027, following Red Bull appeal dismissal upholding P3 over McLaren (485-484).",
+  "stakes": "Leaves Lewis Hamilton (283 pts) and Charles Leclerc (262 pts) awaiting permanent Maranello leadership days before 2027 winter factory ramp-up.",
+  "rivalryAngle": "Ferrari leadership overhaul collides directly with champion Mercedes signing Matteo Bobbi for 2027.",
+  "funFacts": [
+    "Fred Vasseur led Scuderia Ferrari for four seasons before Monday immediate resignation.",
+    "Ferrari CEO Benedetto Vigna steps in as interim Team Principal ahead of the 2027 campaign.",
+    "FIA rejected post-season appeals confirming Red Bull (485 pts) ahead of McLaren (484 pts) in P3."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Scuderia Ferrari",
+      "team": "Maranello",
+      "hook": "Finished 2026 P2 Constructors (545 pts) before sudden leadership transition Dec 14."
+    },
+    {
+      "name": "Benedetto Vigna",
+      "team": "Ferrari CEO",
+      "hook": "Takes interim control of Formula 1 operations while seeking permanent 2027 principal."
+    }
+  ],
+  "headToHead": "14 December 2026. Maranello, Italy. Ferrari Leadership Announcement.",
+  "tags": [
+    "f1",
+    "formula-1",
+    "ferrari",
+    "fred-vasseur",
+    "benedetto-vigna",
+    "mercedes"
+  ],
+  "home": "Scuderia Ferrari",
+  "away": "Benedetto Vigna",
+  "homeCode": "ITA",
+  "awayCode": "ITA",
+  "homeFlag": "it",
+  "awayFlag": "it",
+  "group": "F1 Winter Brief",
+  "matchday": 24,
+  "date": "2026-12-14",
+  "time": "Official Announcement",
+  "venue": "Maranello",
+  "city": "Maranello",
+  "status": "FINISHED",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/13857975/pexels-photo-13857975.jpeg",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "f1",
+  "competition": "f1-2026",
+  "format": "race",
+  "season": "2026",
+  "roundLabel": "Formula 1 · Maranello Leadership Change",
+  "resultSummary": "MON 14 DEC: Fred Vasseur resigns from Ferrari; CEO Benedetto Vigna takes interim control (Ferrari P2, 545 pts).",
+  "leaderboard": [
+    {
+      "pos": "Exit",
+      "name": "Fred Vasseur (Ferrari TP)",
+      "score": "Resigned Dec 14",
+      "note": "Stepped down immediately (4 seasons)"
+    },
+    {
+      "pos": "Interim",
+      "name": "Benedetto Vigna (CEO)",
+      "score": "Interim TP",
+      "note": "Leads search for 2027 boss"
+    },
+    {
+      "pos": "2026 P2",
+      "name": "Scuderia Ferrari",
+      "score": "545 pts",
+      "note": "Hamilton 283 / Leclerc 262"
+    },
+    {
+      "pos": "2026 P1",
+      "name": "Mercedes Constructors",
+      "score": "736 pts",
+      "note": "Antonelli 442 + adds Bobbi for 2027"
+    }
+  ],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "Formula 1 Official / Autosport / The Race: Fred Vasseur Resigns from Ferrari",
+      "url": "https://www.formula1.com/"
+    }
+  ]
+}

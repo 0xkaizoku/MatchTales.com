@@ -1,0 +1,71 @@
+{
+  "slug": "hull-city-vs-tottenham-mw15-dec14-2026",
+  "headline": "Premier League MNF: Hull City (21 pts) welcome Tottenham (20 pts) as Oli McBurnie returns",
+  "whyCareScore": 8.7,
+  "whyCareReason": "Monday night caps Matchweek 15 at MKM Stadium with 11th-place Hull hosting Roberto De Zerbi Tottenham side in a direct top-eight ladder battle.",
+  "teaser": "Striker Oli McBurnie returns from suspension for 21-point Hull City against Roberto De Zerbi 20-point Tottenham Hotspur tonight at 20:00 GMT.",
+  "story": "Premier League Matchweek 15 wraps under floodlights at MKM Stadium tonight, Monday 14 December (20:00 GMT), as 11th-place Hull City (21 points, 14P) host 12th-place Tottenham Hotspur (20 points, 14P).\n\nHull City receive a major boost with top forward Oli McBurnie cleared after serving a one-match suspension against a Tottenham squad featuring Mohammed Kudus and coach Roberto De Zerbi.\n\nWith eighth-placed Aston Villa and Bournemouth sitting on 22 points after Sunday, a win lifts either club up to five spots into the Premier League upper half.",
+  "stakes": "Victory sends Hull City (24) level with sixth-place Leeds or lifts Tottenham (23) alongside Chelsea.",
+  "rivalryAngle": "Top-six chasing clash separating two clubs on 21 and 20 points with a game in hand.",
+  "funFacts": [
+    "Kickoff is 20:00 GMT Monday night at MKM Stadium in Hull.",
+    "Aston Villa 3-0 win at Coventry pushed Villa (22) into eighth, meaning Hull (21) or Spurs (20) can leap right back toward sixth.",
+    "Oli McBurnie returns for Hull after one-game suspension."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Oli McBurnie",
+      "team": "Hull City",
+      "hook": "Back from suspension to spearhead Hull attack at MKM Stadium."
+    },
+    {
+      "name": "Mohammed Kudus",
+      "team": "Tottenham Hotspur",
+      "hook": "Drives Roberto De Zerbi midfield attack seeking away victory."
+    }
+  ],
+  "headToHead": "14 December 2026. 20:00 GMT. MKM Stadium, Hull. Hull 21 pts, Tottenham 20 pts.",
+  "tags": [
+    "soccer",
+    "premier-league",
+    "hull-city",
+    "tottenham",
+    "mnf",
+    "mw15"
+  ],
+  "home": "Hull City",
+  "away": "Tottenham Hotspur",
+  "homeCode": "ENG",
+  "awayCode": "ENG",
+  "homeFlag": "gb-eng",
+  "awayFlag": "gb-eng",
+  "group": "Premier League MW15",
+  "matchday": 15,
+  "date": "2026-12-14",
+  "time": "20:00 GMT",
+  "venue": "MKM Stadium",
+  "city": "Hull",
+  "status": "UPCOMING",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/33210166/pexels-photo-33210166.jpeg",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "soccer",
+  "competition": "premier-league-2026-27",
+  "format": "team-match",
+  "season": "2026-27",
+  "roundLabel": "Premier League · MW15 Monday Night",
+  "resultSummary": "TONIGHT MON 14 DEC (20:00 GMT): Hull City (21 pts) vs Tottenham (20 pts).",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "Premier League / Sports Mole: Hull City vs Tottenham MW15 Preview",
+      "url": "https://www.premierleague.com/"
+    }
+  ]
+}

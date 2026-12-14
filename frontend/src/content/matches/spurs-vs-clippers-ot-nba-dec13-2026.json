@@ -1,0 +1,71 @@
+{
+  "slug": "spurs-vs-clippers-ot-nba-dec13-2026",
+  "headline": "Wembanyama explodes for 46-15-8 as Spurs erase 24-point hole to stun Clippers 111-106 in OT",
+  "whyCareScore": 9.2,
+  "whyCareReason": "Forty-eight hours after dropping the NBA Cup final, Victor Wembanyama powered San Antonio (21-5) back from a 36-15 opening quarter deficit with 46 points, 15 rebounds, and 8 assists.",
+  "teaser": "Victor Wembanyama stuffed the sheet with 46 points, 15 rebounds, and 8 assists as San Antonio rallied from 24 points down to beat LA Clippers 111-106 in overtime.",
+  "story": "San Antonio shook off Friday NBA Cup final fatigue in unforgettable fashion Sunday night, 13 December, rallying from a 24-point deficit to outlast the LA Clippers 111-106 in overtime at Frost Bank Center.\n\nDown 36-15 after one quarter, Victor Wembanyama took complete command with 46 points, 15 rebounds, and 8 assists, supported by 17 points apiece from Stephon Castle and Ja'Kobi Gillespie.\n\nDarius Garland led the 5-19 Clippers with 28 points and 7 assists beside Brandon Ingram 22 points and 6 rebounds, but San Antonio closed overtime cleanly to improve to 21-5 atop the West.",
+  "stakes": "San Antonio improves to an NBA-best 21-5 entering Monday while Chicago stunned 19-6 Houston 115-107 on the same night.",
+  "rivalryAngle": "Comeback of the season candidate anchored by Wembanyama monster 46-15-8 overtime performance.",
+  "funFacts": [
+    "Victor Wembanyama line: 46 points, 15 rebounds, 8 assists after trailing 36-15 in Q1.",
+    "Spurs erased a 24-point gap; Stephon Castle and Ja'Kobi Gillespie scored 17 each.",
+    "On the same Sunday slate: Bulls 115-107 snapped Rockets 7-game streak; SGA dropped 32 for Thunder."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Victor Wembanyama",
+      "team": "San Antonio Spurs",
+      "hook": "Recorded 46 points, 15 rebounds, and 8 assists in 24-point OT comeback."
+    },
+    {
+      "name": "Darius Garland",
+      "team": "LA Clippers",
+      "hook": "Scored 28 points with 7 assists before LA fell to 5-19 in overtime."
+    }
+  ],
+  "headToHead": "13 December 2026. Frost Bank Center, San Antonio. Final OT: Spurs 111, Clippers 106.",
+  "tags": [
+    "basketball",
+    "nba",
+    "spurs",
+    "clippers",
+    "wembanyama",
+    "ot"
+  ],
+  "home": "San Antonio Spurs",
+  "away": "LA Clippers",
+  "homeCode": "USA",
+  "awayCode": "USA",
+  "homeFlag": "us",
+  "awayFlag": "us",
+  "group": "NBA Regular Season",
+  "matchday": 0,
+  "date": "2026-12-13",
+  "time": "Final (OT)",
+  "venue": "Frost Bank Center",
+  "city": "San Antonio",
+  "status": "FINISHED",
+  "homeScore": 111,
+  "awayScore": 106,
+  "marquee": false,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/34688570/pexels-photo-34688570.jpeg",
+  "decidedBy": "ot",
+  "homePen": null,
+  "awayPen": null,
+  "sport": "basketball",
+  "competition": "nba-2026-27",
+  "format": "team-match",
+  "season": "2026-27",
+  "roundLabel": "NBA Regular Season · Overtime Final",
+  "resultSummary": "FINAL OT (13 Dec): Spurs 111, Clippers 106 (Wembanyama 46/15/8, -24 comeback; SA 21-5).",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "NBA / ESPN: Spurs 111-106 Clippers OT Box Score",
+      "url": "https://www.nba.com/"
+    }
+  ]
+}

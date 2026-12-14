@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-14",
   "premierLeagueTable": [
     {
       "pos": 1,
@@ -87,6 +87,18 @@
     },
     {
       "pos": 8,
+      "team": "Aston Villa",
+      "p": 15,
+      "w": 5,
+      "d": 7,
+      "l": 3,
+      "gf": 27,
+      "ga": 23,
+      "gd": 4,
+      "pts": 22
+    },
+    {
+      "pos": 9,
       "team": "Newcastle",
       "p": 15,
       "w": 6,
@@ -98,7 +110,7 @@
       "pts": 22
     },
     {
-      "pos": 9,
+      "pos": 10,
       "team": "Bournemouth",
       "p": 15,
       "w": 6,
@@ -108,18 +120,6 @@
       "ga": 21,
       "gd": 0,
       "pts": 22
-    },
-    {
-      "pos": 10,
-      "team": "Hull City",
-      "p": 14,
-      "w": 5,
-      "d": 6,
-      "l": 3,
-      "gf": 19,
-      "ga": 14,
-      "gd": 5,
-      "pts": 21
     }
   ],
   "f1Drivers": [
@@ -719,28 +719,28 @@
       "time": "1:00 p.m. ET",
       "home": "Cincinnati Bengals",
       "away": "Kansas City Chiefs",
-      "note": "TODAY 1:00 PM ET (FOX): Chiefs (9-3) at Bengals (8-4); Burrow & Tee Higgins cleared. Also 1 PM: Texans at Commanders, Titans at Lions (9-3), Broncos (9-3) at Jets."
+      "note": "FINAL: Bengals 30, Chiefs 20 (CIN 9-4, KC 9-4; Bryan Cook late end-zone INT). Also: Lions 31-24 Titans, Broncos 24-22 Jets (DEN 10-3), Colts 27-0 Eagles, Bears 29-23 Dolphins (CHI 11-2), Commanders 22-19 Texans, Buccaneers 33-32 Ravens, Browns 27-13 Falcons, Panthers 52-35 Saints."
     },
     {
       "date": "2026-12-13",
       "time": "4:25 p.m. ET",
       "home": "San Francisco 49ers",
       "away": "Los Angeles Rams",
-      "note": "TODAY 4:25 PM ET (FOX): 11-1 NFC-leading 49ers (Samuel & Evans expected) host 7-5 Rams (Myles Garrett expected to play). Giants at 7-5 Seahawks."
+      "note": "FINAL: 49ers 27, Rams 12 (SF 12-1 first to clinch playoff spot & NFC West; LAR 7-6). Also: Chargers 41-18 Raiders, Seahawks 38-10 Giants."
     },
     {
       "date": "2026-12-13",
       "time": "8:20 p.m. ET",
       "home": "Green Bay Packers",
       "away": "Buffalo Bills",
-      "note": "TONIGHT SNF (NBC): 10-2 AFC-leading Bills visit 7-5 Packers at Lambeau Field (Josh Jacobs expected to play despite ankle tag)."
+      "note": "FINAL (SNF): Bills 40, Packers 37 (BUF 11-2, GB 7-6). Bills erased 30-13 Q3 hole; Josh Allen 1-yd GW sneak at 0:21; James Cook 34-yd TD."
     },
     {
       "date": "2026-12-14",
       "time": "8:15 p.m. ET",
       "home": "Jacksonville Jaguars",
       "away": "Pittsburgh Steelers",
-      "note": "MNF PREVIEW (14 Dec): 8-4 AFC North-leading Steelers visit Jacksonville."
+      "note": "TONIGHT MNF (14 Dec 8:15 PM ET, ESPN): 8-4 Steelers at 8-4 AFC South-leading Jaguars in Jacksonville."
     }
   ],
   "usOpenQF": [
@@ -935,6 +935,18 @@
       "p1": "Martin Landaluce",
       "p2": "Darwin Blanch",
       "status": "CHAMPION SUN 13 DEC: No. 1 Landaluce d. Blanch 4-0, 4-2, 3-4(4), 4-2 (89 min, 5-0 undefeated, $540,000)"
+    },
+    {
+      "draw": "WTA Player of Year",
+      "p1": "Elena Rybakina",
+      "p2": "Year-End No. 1",
+      "status": "WTA AWARDS MON 14 DEC: Maiden Player of Year (Aus & US Open 2026 titles, 54-14)"
+    },
+    {
+      "draw": "WTA Doubles Team",
+      "p1": "Katerina Siniakova",
+      "p2": "Taylor Townsend",
+      "status": "WTA AWARDS MON 14 DEC: Team of Year (6 titles incl. French, US Open & WTA Finals)"
     }
   ]
 }

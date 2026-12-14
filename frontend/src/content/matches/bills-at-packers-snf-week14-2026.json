@@ -1,30 +1,30 @@
 {
   "slug": "bills-at-packers-snf-week14-2026",
-  "headline": "SNF Tonight: 10-2 Buffalo Bills visit 7-5 Green Bay Packers at Lambeau Field capping NFL Week 14 Sunday",
+  "headline": "Bills storm back from 30-13 hole to edge Packers 40-37 on Josh Allen 0:21 sneak at Lambeau",
   "whyCareScore": 8.9,
-  "whyCareReason": "After New England tripped up Buffalo 26-24 in Week 13, Josh Allen 10-2 Bills face frozen Lambeau Field against 7-5 Green Bay following Vikings 10-9 TNF victory.",
-  "teaser": "Buffalo (10-2) visit Green Bay (7-5, Josh Jacobs expected to play) tonight at 8:20 PM ET on NBC following Chiefs-Bengals (1 PM ET) and Rams-49ers (4:25 PM ET).",
-  "story": "Sunday Night Football tonight, 13 December (8:20 PM ET, NBC), caps a decisive Week 14 Sunday slate at Lambeau Field as AFC No. 1 seed Buffalo Bills (10-2) face the 7-5 Green Bay Packers.\n\nGreen Bay running back Josh Jacobs (ankle, finger) carries a questionable tag but is expected to play against Buffalo front seven, while the early 1:00 PM ET slate sends 9-3 Chiefs to 8-4 Bengals (Joe Burrow and Tee Higgins cleared) and 9-3 Lions against Tennessee.\n\nIn the 4:25 PM ET late window, 11-1 NFC-leading San Francisco welcome Deebo Samuel and Mike Evans back against the 7-5 Rams (Myles Garrett expected to play despite questionable listing) ahead of Monday Steelers at Jaguars.",
-  "stakes": "Bills battle Broncos (9-3) and Chiefs (9-3) for AFC No. 1 seed; Packers chase NFC Wild Card margin alongside 10-3 Vikings.",
+  "whyCareReason": "Buffalo erased a 17-point third-quarter deficit in snowy Green Bay as James Cook tied an NFL record with a touchdown run in 12 straight games and Trey Smack missed a 59-yard field goal.",
+  "teaser": "Josh Allen plunged one yard with 21 seconds left as 11-2 Buffalo stunned 7-6 Green Bay 40-37 after trailing 30-13 in the third quarter.",
+  "story": "The Buffalo Bills refused to blink down 30-13 in the third quarter Sunday night at Lambeau Field, roaring back for a 40-37 thriller over the Green Bay Packers behind Josh Allen game-winning 1-yard quarterback sneak with 21 seconds remaining.\n\nRunning back James Cook ripped off a 34-yard touchdown run, tying the NFL single-season record by scoring a rushing touchdown in 12 consecutive games, while Khalil Shakir and DJ Moore added receiving scores.\n\nJordan Love threw touchdowns to Christian Watson (9 yards) and Matthew Golden (30 yards) as Green Bay built its 17-point cushion, but kicker Trey Smack misfired from 59 yards as Buffalo improved to 11-2 atop the AFC.",
+  "stakes": "Buffalo climbs to 11-2 holding the AFC No. 1 seed ahead of 10-3 Denver; Green Bay drops to 7-6 in the NFC playoff hunt.",
   "rivalryAngle": "Frozen-tundra Sunday night kickoff capping an NFC-AFC heavyweight December slate.",
   "funFacts": [
-    "Bills enter at 10-2 atop AFC; Packers sit 7-5 in NFC North chase behind 10-2 Bears, 10-3 Vikings, and 9-3 Lions.",
-    "Packers RB Josh Jacobs (ankle, finger) is expected to suit up tonight at Lambeau.",
-    "Week 14 started Thursday with Vikings 10-9 Patriots and finishes Monday Dec 14 with Steelers (8-4) at Jaguars."
+    "Bills overcame a 30-13 third-quarter deficit with 27 second-half points.",
+    "James Cook 34-yard rush TD extended his rushing-TD streak to 12 straight games (tying NFL single-season mark).",
+    "Josh Allen delivered the decisive 1-yard QB sneak with 0:21 left; Trey Smack missed a 59-yard kick."
   ],
   "keyPlayers": [
     {
       "name": "Josh Allen",
       "team": "Buffalo Bills",
-      "hook": "Guides 10-2 Buffalo back onto national TV Sunday at Lambeau after 26-24 slip vs New England."
+      "hook": "Directed 27-point rally from 30-13 down capped by 1-yard GW sneak at 0:21."
     },
     {
-      "name": "San Francisco 49ers Defense",
-      "team": "San Francisco 49ers",
-      "hook": "Powers NFC-leading 11-1 San Francisco hosting the Rams at 4:25 PM ET Sunday."
+      "name": "James Cook",
+      "team": "Buffalo Bills",
+      "hook": "34-yard TD run tied NFL single-season record with rushing score in 12 straight games."
     }
   ],
-  "headToHead": "13 December 2026. 8:20 PM ET (NBC). Lambeau Field, Green Bay. Bills 10-2, Packers 7-5.",
+  "headToHead": "13 December 2026. SNF Final at Lambeau Field: Buffalo Bills 40, Green Bay Packers 37.",
   "tags": [
     "football",
     "nfl",
@@ -46,26 +46,26 @@
   "time": "8:20 PM ET",
   "venue": "Lambeau Field",
   "city": "Green Bay",
-  "status": "UPCOMING",
-  "homeScore": null,
-  "awayScore": null,
-  "marquee": true,
+  "status": "FINISHED",
+  "homeScore": 37,
+  "awayScore": 40,
+  "marquee": false,
   "liveMinute": null,
   "image": "https://images.unsplash.com/photo-1566349872260-a1d88307b698",
-  "decidedBy": null,
+  "decidedBy": "regular",
   "homePen": null,
   "awayPen": null,
   "sport": "football",
   "competition": "nfl-2026",
   "format": "team-match",
   "season": "2026",
-  "roundLabel": "NFL Week 14 · Sunday Night Football",
-  "resultSummary": "UPCOMING Sun 13 Dec (8:20 PM ET NBC): Bills (10-2) at Packers (7-5). W14 TNF Final: Vikings 10-9 Patriots.",
+  "roundLabel": "NFL Week 14 · SNF Final",
+  "resultSummary": "FINAL (SNF): Bills 40, Packers 37 (BUF 11-2, GB 7-6; Allen 0:21 GW sneak, Cook 12-gm streak).",
   "leaderboard": [],
   "tennisSets": [],
   "sources": [
     {
-      "name": "NBC Sports / NFL Week 14 Schedule: Bills 10-2 at Packers 7-5 SNF",
+      "name": "NFL / FOX Sports / NBC Sports: Bills 40-37 Packers SNF Recap",
       "url": "https://www.nfl.com/"
     }
   ]

@@ -1,16 +1,16 @@
 {
   "slug": "chiefs-at-bengals-week14-dec13-2026",
-  "headline": "Week 14 AFC Clash: 9-3 Kansas City Chiefs visit 8-4 Bengals as Burrow & Tee Higgins get green light",
+  "headline": "Bengals stun Chiefs 30-20 in Cincinnati rain as Bryan Cook picks off Mahomes in end zone",
   "whyCareScore": 9.1,
-  "whyCareReason": "Both Patrick Mahomes Chiefs (9-3, tied atop AFC West with Broncos) and Joe Burrow Bengals (8-4) enter Sunday 1:00 PM ET Paycor showdown with key stars active.",
-  "teaser": "Zac Taylor cleared Joe Burrow (ankle/rib) and Tee Higgins (hamstring) to face Patrick Mahomes, Travis Kelce, and 9-3 Kansas City Sunday at 1:00 PM ET on FOX.",
-  "story": "AFC heavyweight fireworks highlight the 1:00 PM ET Week 14 opening window today, Sunday 13 December (FOX), when the 9-3 Kansas City Chiefs visit Paycor Stadium to meet the 8-4 Cincinnati Bengals.\n\nCincinnati received major Friday injury news when coach Zac Taylor confirmed quarterback Joe Burrow and returning receiver Tee Higgins (missed two games) are good to go. Kansas City counters with Patrick Mahomes, Travis Kelce, and Rashee Rice all cleared in full while lineman Trey Smith is out.\n\nKansas City sits locked in an intense 9-3 AFC West duel with Denver (at Jets today), while both clubs chase conference seeding behind the 10-2 Buffalo Bills.",
-  "stakes": "Chiefs battle 9-3 Broncos for AFC West lead and top-seed tiebreakers; 8-4 Bengals press AFC playoff climb.",
+  "whyCareReason": "Joe Burrow returned cleared for 217 passing yards plus a rushing score and Chase Brown rushed for 80 yards with a touchdown as 9-4 Cincinnati pulled level atop the AFC playoff chase.",
+  "teaser": "Cincinnati moved to 9-4 by beating 9-4 Kansas City 30-20 Sunday afternoon, sealed by safety Bryan Cook fourth-quarter end-zone interception of Patrick Mahomes.",
+  "story": "Cleared just two days earlier, Joe Burrow and the Cincinnati Bengals outmuscled Kansas City 30-20 in steady Sunday afternoon rain at Paycor Stadium, improving to 9-4 while pulling even with the Chiefs.\n\nBurrow completed 20 of 31 passes for 217 yards and added a rushing touchdown, while running back Chase Brown piled up 80 yards and a score on the ground.\n\nKansas City threatened a late comeback inside the final four minutes before safety Bryan Cook intercepted Patrick Mahomes in the end zone to preserve Cincinnati seventh win in nine games.",
+  "stakes": "Both teams sit 9-4; Cincinnati heads into Monday night tied atop the AFC North with Pittsburgh visiting Jacksonville.",
   "rivalryAngle": "Mahomes vs Burrow in December Cincinnati with both passing attacks cleared for takeoff.",
   "funFacts": [
-    "Kickoff is 1:00 PM ET (FOX) at Paycor Stadium in Cincinnati.",
-    "Bengals QB Joe Burrow and WR Tee Higgins are both cleared to play; Chiefs OL Trey Smith ruled out.",
-    "Earlier Week 14: Vikings 10-9 Patriots on TNF (MIN 10-3, NE 7-6)."
+    "Joe Burrow finished 20-of-31 for 217 pass yards plus 1 rushing TD; Chase Brown added 80 rush yards and 1 TD.",
+    "Safety Bryan Cook intercepted Patrick Mahomes in the end zone with under four minutes remaining.",
+    "Elsewhere at 1 PM ET: Broncos 24-22 Jets (10-3), Lions 31-24 Titans (10-3), Colts 27-0 Eagles, Bears 29-23 Dolphins (11-2)."
   ],
   "keyPlayers": [
     {
@@ -24,7 +24,7 @@
       "hook": "Cleared despite ankle/rib tags alongside returning WR Tee Higgins for 8-4 Cincinnati."
     }
   ],
-  "headToHead": "13 December 2026. 1:00 PM ET (FOX). Paycor Stadium, Cincinnati. Chiefs 9-3, Bengals 8-4.",
+  "headToHead": "13 December 2026. Paycor Stadium, Cincinnati. Final: Bengals 30, Chiefs 20.",
   "tags": [
     "football",
     "nfl",
@@ -46,26 +46,26 @@
   "time": "1:00 PM ET",
   "venue": "Paycor Stadium",
   "city": "Cincinnati",
-  "status": "UPCOMING",
-  "homeScore": null,
-  "awayScore": null,
-  "marquee": true,
+  "status": "FINISHED",
+  "homeScore": 30,
+  "awayScore": 20,
+  "marquee": false,
   "liveMinute": null,
   "image": "https://images.unsplash.com/photo-1623196152574-340255cb1c89",
-  "decidedBy": null,
+  "decidedBy": "regular",
   "homePen": null,
   "awayPen": null,
   "sport": "football",
   "competition": "nfl-2026",
   "format": "team-match",
   "season": "2026",
-  "roundLabel": "NFL Week 14 · 1:00 PM ET FOX",
-  "resultSummary": "TODAY SUN 13 DEC (1:00 PM ET FOX): Chiefs (9-3) at Bengals (8-4). Burrow & Higgins cleared.",
+  "roundLabel": "NFL Week 14 · Final",
+  "resultSummary": "FINAL: Bengals 30, Chiefs 20 (CIN 9-4, KC 9-4; Burrow 217 yds + rush TD, Cook end-zone INT).",
   "leaderboard": [],
   "tennisSets": [],
   "sources": [
     {
-      "name": "NFL Official / Bengals.com / Pickwatch: Week 14 Chiefs at Bengals Injury Report",
+      "name": "NFL / FOX Sports: Bengals 30-20 Chiefs Week 14 Recap",
       "url": "https://www.nfl.com/"
     }
   ]

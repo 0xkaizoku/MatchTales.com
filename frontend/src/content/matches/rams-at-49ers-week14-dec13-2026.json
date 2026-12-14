@@ -1,16 +1,16 @@
 {
   "slug": "rams-at-49ers-week14-dec13-2026",
-  "headline": "NFC West Clash: 11-1 49ers expect Deebo Samuel & Mike Evans back against Rams and Myles Garrett",
+  "headline": "12-1 49ers first NFL team to clinch playoffs & NFC West after 27-12 victory over Rams",
   "whyCareScore": 8.9,
-  "whyCareReason": "San Francisco guards the NFL best 11-1 record and lone NFC bye at 4:25 PM ET today against 7-5 Los Angeles in a star-studded Levi Stadium rematch.",
-  "teaser": "NFC No. 1 San Francisco (11-1) welcome Samuel and Evans back from questionable tags while LA expects Myles Garrett in uniform for Sunday 4:25 PM ET FOX showcase.",
-  "story": "The league best 11-1 San Francisco 49ers put their stranglehold on the NFC West and the conference No. 1 seed on the line today, Sunday 13 December (4:25 PM ET, FOX), hosting the 7-5 Los Angeles Rams at Levi Stadium.\n\nSan Francisco offense expects a huge lift with receivers Deebo Samuel (shoulder) and Mike Evans (Achilles) poised to suit up pending pregame workouts after carrying questionable tags.\n\nAcross the line of scrimmage, Los Angeles pass-rush star Myles Garrett (hamstring, knee) is also expected to play despite being listed questionable, while center Coleman Shelton was ruled out.",
-  "stakes": "49ers (11-1) chase NFC No. 1 seed cushion ahead of 10-2 Bears, 10-3 Vikings, and 9-3 Lions; Rams (7-5) battle Seahawks in NFC West.",
+  "whyCareReason": "Brock Purdy tossed two touchdown passes Sunday as league-leading 12-1 San Francisco locked down the NFC West crown and conference No. 1 seed pace ahead of 11-2 Chicago.",
+  "teaser": "San Francisco (12-1) became the first NFL team to clinch both a playoff berth and its division Sunday afternoon, defeating the 7-6 Rams 27-12.",
+  "story": "League-leading San Francisco made Sunday formality official at Levi Stadium, clamping down on the Los Angeles Rams 27-12 to become the first NFL team to clinch both a 2026 playoff berth and the NFC West division title.\n\nQuarterback Brock Purdy threw two touchdown passes while San Francisco defense stifled Los Angeles throughout the 4:25 PM ET window.\n\nAt 12-1, the 49ers retain control of the lone NFC bye ahead of 11-2 Chicago and 10-3 Detroit, while the Rams fall to 7-6 behind Seattle (8-5 after routing Giants 38-10).",
+  "stakes": "49ers (12-1) lock up the NFC West title and defend NFC No. 1 seed with four weeks left; Rams drop to 7-6.",
   "rivalryAngle": "Heavyweight NFC West division rivals collide with Samuel, Evans, and Garrett cleared near kickoff.",
   "funFacts": [
-    "Kickoff is 4:25 PM ET on FOX at Levi Stadium in Santa Clara.",
-    "49ers lead the NFC at 11-1; Rams stand 7-5 tied with Seattle (who host Giants at 4:25 PM ET).",
-    "Deebo Samuel, Mike Evans, and Rams defender Myles Garrett are all expected to play."
+    "First team in the 2026 NFL season to clinch a playoff spot and division crown.",
+    "Brock Purdy threw two touchdown passes in the 27-12 win.",
+    "Same 4:25 PM ET window saw Seattle rout New York Giants 38-10 and Chargers beat Raiders 41-18."
   ],
   "keyPlayers": [
     {
@@ -24,7 +24,7 @@
       "hook": "Questionable with hamstring/knee tags yet expected to pressure 49ers pocket."
     }
   ],
-  "headToHead": "13 December 2026. 4:25 PM ET (FOX). Levi Stadium, Santa Clara. 49ers 11-1, Rams 7-5.",
+  "headToHead": "13 December 2026. Levi Stadium, Santa Clara. Final: 49ers 27, Rams 12.",
   "tags": [
     "football",
     "nfl",
@@ -45,26 +45,26 @@
   "time": "4:25 PM ET",
   "venue": "Levi's Stadium",
   "city": "Santa Clara",
-  "status": "UPCOMING",
-  "homeScore": null,
-  "awayScore": null,
+  "status": "FINISHED",
+  "homeScore": 27,
+  "awayScore": 12,
   "marquee": false,
   "liveMinute": null,
   "image": "https://images.unsplash.com/photo-1464983308776-3c7215084895",
-  "decidedBy": null,
+  "decidedBy": "regular",
   "homePen": null,
   "awayPen": null,
   "sport": "football",
   "competition": "nfl-2026",
   "format": "team-match",
   "season": "2026",
-  "roundLabel": "NFL Week 14 · 4:25 PM ET FOX",
-  "resultSummary": "TODAY SUN 13 DEC (4:25 PM ET FOX): Rams (7-5) at 49ers (11-1). Samuel, Evans & Garrett expected to play.",
+  "roundLabel": "NFL Week 14 · Final",
+  "resultSummary": "FINAL: 49ers 27, Rams 12 (SF 12-1 clinches NFC West & playoff berth, Purdy 2 TD; LAR 7-6).",
   "leaderboard": [],
   "tennisSets": [],
   "sources": [
     {
-      "name": "NFL Official / 49ersWebzone: Rams at 49ers Week 14 Final Injury Update",
+      "name": "NFL / FOX Sports / NBC Sports: 49ers 27-12 Rams Clinch Recap",
       "url": "https://www.nfl.com/"
     }
   ]

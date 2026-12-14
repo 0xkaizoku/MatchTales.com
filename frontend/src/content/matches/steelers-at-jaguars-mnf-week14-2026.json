@@ -1,0 +1,71 @@
+{
+  "slug": "steelers-at-jaguars-mnf-week14-2026",
+  "headline": "MNF Tonight: 8-4 Steelers meet 8-4 Jaguars in Jacksonville with AFC North & South lead at stake",
+  "whyCareScore": 9.3,
+  "whyCareReason": "Both teams enter at 8-4 after Cincinnati moved to 9-4 Sunday, forcing Mason Rudolph Steelers defense (18.0 PPG allowed) into a wet-weather Jacksonville duel with Trevor Lawrence Jaguars.",
+  "teaser": "Pittsburgh (8-4) visits AFC South leader Jacksonville (8-4) tonight at 8:15 PM ET (ESPN) in an NFL Week 14 finale pitting two 18-PPG defenses against one another.",
+  "story": "Monday Night Football tonight, 14 December (8:15 PM ET, ESPN), carries massive AFC seeding ramifications at EverBank Stadium as the 8-4 Pittsburgh Steelers face the 8-4 Jacksonville Jaguars.\n\nWith Cincinnati jumping to 9-4 by beating Kansas City Sunday, Pittsburgh needs a road victory behind quarterback Mason Rudolph and an elite defense allowing 18.0 points and 80 rushing yards per game.\n\nAFC South No. 4 seed Jacksonville counters with Trevor Lawrence and an equally stingy 17.8 PPG defense under wet December Jacksonville conditions.",
+  "stakes": "Winner hits 9-4 in tight AFC division/wildcard race alongside Bengals (9-4), Chiefs (9-4), Browns (8-5), and Broncos (10-3).",
+  "rivalryAngle": "Mirror-image 8-4 AFC contenders with sub-18.0 scoring defenses clash in Monday primetime.",
+  "funFacts": [
+    "Kickoff is 8:15 PM ET (ESPN) at EverBank Stadium in Jacksonville.",
+    "Pittsburgh defense allows 18.0 PPG and roughly 80 rush yards/game; Jacksonville yields 17.8 PPG.",
+    "Bengals 30-20 upset of Chiefs Sunday raised the pressure on 8-4 Pittsburgh for AFC North control."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Trevor Lawrence",
+      "team": "Jacksonville Jaguars",
+      "hook": "Guides 8-4 AFC South-leading Jacksonville at home Monday night."
+    },
+    {
+      "name": "Mason Rudolph",
+      "team": "Pittsburgh Steelers",
+      "hook": "Leads 8-4 Pittsburgh attack paired with an 18.0 PPG defensive unit."
+    }
+  ],
+  "headToHead": "14 December 2026. 8:15 PM ET (ESPN). EverBank Stadium, Jacksonville. Steelers 8-4 at Jaguars 8-4.",
+  "tags": [
+    "football",
+    "nfl",
+    "mnf",
+    "week-14",
+    "steelers",
+    "jaguars"
+  ],
+  "home": "Jacksonville Jaguars",
+  "away": "Pittsburgh Steelers",
+  "homeCode": "USA",
+  "awayCode": "USA",
+  "homeFlag": "us",
+  "awayFlag": "us",
+  "group": "NFL Week 14 MNF",
+  "matchday": 14,
+  "date": "2026-12-14",
+  "time": "8:15 PM ET",
+  "venue": "EverBank Stadium",
+  "city": "Jacksonville",
+  "status": "UPCOMING",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/1618267/pexels-photo-1618267.jpeg",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "football",
+  "competition": "nfl-2026",
+  "format": "team-match",
+  "season": "2026",
+  "roundLabel": "NFL Week 14 · Monday Night Football",
+  "resultSummary": "TONIGHT MON 14 DEC (8:15 PM ET ESPN): Steelers (8-4) at Jaguars (8-4).",
+  "leaderboard": [],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "NFL / NBC Sports / ESPN: Week 14 MNF Steelers at Jaguars Preview",
+      "url": "https://www.nfl.com/"
+    }
+  ]
+}

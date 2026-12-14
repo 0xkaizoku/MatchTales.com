@@ -240,6 +240,12 @@ const flagCodeMap: Record<string, string> = {
   CRO: 'hr',
   GHA: 'gh',
   PAN: 'pa',
+  KAZ: 'kz',
+  CHN: 'cn',
+  POL: 'pl',
+  UKR: 'ua',
+  MON: 'mc',
+  GBR: 'gb',
 };
 
 /** FlagCDN URL. Use w20 for lists, w40 for cards, w80 for headers. */

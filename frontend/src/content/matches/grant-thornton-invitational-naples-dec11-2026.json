@@ -1,30 +1,30 @@
 {
   "slug": "grant-thornton-invitational-naples-dec11-2026",
-  "headline": "Grant Thornton R3 Live: Woad & Fitzpatrick hold -21 lead after 59-64 surge entering Sunday modified four-ball",
+  "headline": "Grant Thornton Final: Woad & Fitzpatrick capture title at -28 with five closing birdies",
   "whyCareScore": 8.6,
-  "whyCareReason": "All-English duo Lottie Woad and Alex Fitzpatrick tied the tournament alternate-shot record with an 8-under 64 Saturday to build a three-shot margin over Romero & Koivun (-18) before Sunday final pairing.",
-  "teaser": "Lottie Woad and Alex Fitzpatrick sit at 21 under (123) in Naples ahead of Romero/Koivun (-18) and Henseleit/Bridgeman (-17) with Round 3 Modified Four-Ball underway.",
-  "story": "English duo Lottie Woad and Alex Fitzpatrick carried a commanding three-shot cushion into Sunday Round 3 Modified Four-Ball at Tiburon Golf Club in Naples after burning through Scramble (59, -13) and tying the tournament Foursomes record Saturday (64, -8) to sit at 123 (-21).\n\nBehind them on the packed $4.1 million leaderboard entering Sunday 10:35 AM ET final pairing: Kiara Romero and Jackson Koivun hold second at -18, Esther Henseleit and Jacob Bridgeman stand third (-17), while Brooke Henderson / Corey Conners and Ruoning Yin / Akshay Bhatia share fourth at -16.\n\nNelly Korda and Michael Brennan sit sixth at -15 after shooting 70 in alternate shot, Lydia Ko and Blades Brown rest 10th (-12), and defending champions Lauren Coughlin and Andrew Novak opened Sunday at -9.",
-  "stakes": "Eighteen holes of Modified Four-Ball on Sunday decide equal PGA Tour / LPGA shares out of the $4.1 million Tiburon purse.",
+  "whyCareReason": "All-English pair Lottie Woad and Alex Fitzpatrick shot 59-64-65 (188, -28) in Naples, making five birdies across their final six holes to beat Henseleit and Bridgeman (-26) by two.",
+  "teaser": "Lottie Woad and Alex Fitzpatrick closed with a 7-under 65 in Modified Four-Ball to reach 28 under (188) and defeat Henseleit/Bridgeman (-26) and Yin/Bhatia (-25).",
+  "story": "English duo Lottie Woad and Alex Fitzpatrick sealed the 2026 Grant Thornton Invitational trophy at Tiburon Golf Club on Sunday, 13 December, posting a 7-under 65 in Modified Four-Ball for a 188 (-28) tournament total.\n\nStarting Sunday three clear at -21 after 59-64, Woad and Fitzpatrick buried five birdies in their last six holes, punctuated by Fitzpatrick draining a long birdie putt on the 18th to finish two clear of Esther Henseleit and Jacob Bridgeman (-26, 190: 58-69-63).\n\nRuoning Yin and Akshay Bhatia placed solo third at -25 (191), while Alison Lee/Kurt Kitayama (Sunday 59), Nelly Korda/Michael Brennan, and Kiara Romero/Jackson Koivun shared fourth at -24 ahead of Brooke Henderson/Corey Conners in seventh (-23).",
+  "stakes": "First all-English pairing to win the $4.1 million mixed PGA Tour / LPGA season finale in Naples.",
   "rivalryAngle": "All-English duo leads top American, Canadian, and international pairs through alternating scoring formats.",
   "funFacts": [
-    "Lottie Woad & Alex Fitzpatrick followed a 59 (-13) Scramble with a record-tying 64 (-8) in Saturday Foursomes to reach 123 (-21).",
-    "Sunday Modified Four-Ball pairs teed off 8:50 AM to 10:35 AM ET at Tiburon Golf Club.",
-    "Defending champions Andrew Novak & Lauren Coughlin sit T13 (-9) entering the final round."
+    "Round splits for winners Woad & Fitzpatrick: 59 (-13 Scramble), 64 (-8 Foursomes), 65 (-7 Modified Four-Ball) = 188 (-28).",
+    "Esther Henseleit & Jacob Bridgeman surged with Sunday 63 to claim runner-up (-26, 190).",
+    "Alison Lee & Kurt Kitayama carded Sunday best 59 (-13) to tie for fourth at -24 beside Korda/Brennan and Romero/Koivun."
   ],
   "keyPlayers": [
     {
       "name": "Lottie Woad & Alex Fitzpatrick",
       "team": "England",
-      "hook": "Posted 59-64 (123, -21) through 36 holes to lead Sunday final round by three strokes."
+      "hook": "Closed with five birdies over their last six holes to win by two at -28."
     },
     {
-      "name": "Kiara Romero & Jackson Koivun",
-      "team": "USA",
-      "hook": "Sit second at -18 alongside leaders in Sunday 10:35 AM ET final pairing."
+      "name": "Esther Henseleit & Jacob Bridgeman",
+      "team": "Germany / USA",
+      "hook": "Posted Sunday 63 (190 total, -26) for solo second place."
     }
   ],
-  "headToHead": "11-13 December 2026. Tiburon Golf Club, Naples, Florida. R3 tee times 8:50-10:35 AM ET Sunday.",
+  "headToHead": "11-13 December 2026. Tiburon Golf Club, Naples, Florida. Final Champion: Woad & Fitzpatrick (-28).",
   "tags": [
     "golf",
     "pga-tour",
@@ -35,22 +35,22 @@
     "scheffler"
   ],
   "home": "Lottie Woad & Alex Fitzpatrick",
-  "away": "Kiara Romero & Jackson Koivun",
+  "away": "Esther Henseleit & Jacob Bridgeman",
   "homeCode": "ENG",
-  "awayCode": "USA",
+  "awayCode": "GER",
   "homeFlag": "gb-eng",
-  "awayFlag": "us",
+  "awayFlag": "de",
   "group": "Grant Thornton Invitational",
   "matchday": 3,
   "date": "2026-12-13",
-  "time": "10:35 AM ET",
+  "time": "Final",
   "venue": "Tiburon Golf Club",
   "city": "Naples",
-  "status": "LIVE",
+  "status": "FINISHED",
   "homeScore": null,
   "awayScore": null,
-  "marquee": true,
-  "liveMinute": "R3 Live",
+  "marquee": false,
+  "liveMinute": null,
   "image": "https://images.unsplash.com/photo-1730372683766-809f2a1cd99f",
   "decidedBy": null,
   "homePen": null,
@@ -59,51 +59,57 @@
   "competition": "pga-tour-2026",
   "format": "leaderboard",
   "season": "2026-27",
-  "roundLabel": "Grant Thornton Invitational · Round 3 Live",
-  "resultSummary": "LIVE R3 SUN 13 DEC (thru R2 36 holes): 1. Woad/Fitzpatrick -21, 2. Romero/Koivun -18, 3. Henseleit/Bridgeman -17, T4. Henderson/Conners & Yin/Bhatia -16.",
+  "roundLabel": "Grant Thornton Invitational · Final Leaderboard",
+  "resultSummary": "FINAL: 1. Woad/Fitzpatrick -28 (59-64-65), 2. Henseleit/Bridgeman -26, 3. Yin/Bhatia -25, T4. Lee/Kitayama, Korda/Brennan & Romero/Koivun -24.",
   "leaderboard": [
     {
       "pos": "1",
       "name": "Lottie Woad & Alex Fitzpatrick",
-      "score": "-21 (thru R2)",
-      "note": "59-64 (123), 3-shot lead"
+      "score": "-28 (188)",
+      "note": "59-64-65, Won by 2"
     },
     {
       "pos": "2",
-      "name": "Kiara Romero & Jackson Koivun",
-      "score": "-18 (thru R2)",
-      "note": "R1 -14, R2 -4 (126)"
+      "name": "Esther Henseleit & Jacob Bridgeman",
+      "score": "-26 (190)",
+      "note": "58-69-63, Runner-up"
     },
     {
       "pos": "3",
-      "name": "Esther Henseleit & Jacob Bridgeman",
-      "score": "-17 (thru R2)",
-      "note": "R1 -14, R2 -3 (127)"
-    },
-    {
-      "pos": "T4",
-      "name": "Brooke Henderson & Corey Conners",
-      "score": "-16 (thru R2)",
-      "note": "R1 -12, R2 -4 (128)"
-    },
-    {
-      "pos": "T4",
       "name": "Ruoning Yin & Akshay Bhatia",
-      "score": "-16 (thru R2)",
-      "note": "R1 -13, R2 -3 (128)"
+      "score": "-25 (191)",
+      "note": "59-69-63, Solo 3rd"
     },
     {
-      "pos": "6",
+      "pos": "T4",
+      "name": "Alison Lee & Kurt Kitayama",
+      "score": "-24 (192)",
+      "note": "64-69-59, Sunday 59"
+    },
+    {
+      "pos": "T4",
       "name": "Nelly Korda & Michael Brennan",
-      "score": "-15 (thru R2)",
-      "note": "R1 -13, R2 -2 (129)"
+      "score": "-24 (192)",
+      "note": "59-70-63"
+    },
+    {
+      "pos": "T4",
+      "name": "Kiara Romero & Jackson Koivun",
+      "score": "-24 (192)",
+      "note": "58-68-66"
+    },
+    {
+      "pos": "7",
+      "name": "Brooke Henderson & Corey Conners",
+      "score": "-23 (193)",
+      "note": "Solo 7th"
     }
   ],
   "tennisSets": [],
   "sources": [
     {
-      "name": "LPGA / PGA Tour / Grant Thornton Official: R1-R2 Leaderboard & R3 Tee Times",
-      "url": "https://grantthorntoninvitational.com/"
+      "name": "LPGA / PGA Tour: Woad & Fitzpatrick Win 2026 Grant Thornton Invitational (-28)",
+      "url": "https://www.pgatour.com/"
     }
   ]
 }

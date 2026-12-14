@@ -1,0 +1,103 @@
+{
+  "slug": "wta-awards-rybakina-player-of-year-dec14-2026",
+  "headline": "2026 WTA Awards: Elena Rybakina crowned Player of the Year alongside Siniakova & Townsend",
+  "whyCareScore": 8.9,
+  "whyCareReason": "After sweeping the Australian and US Opens plus Year-End World No. 1, Elena Rybakina collected maiden WTA Player of the Year honors Monday alongside six-title doubles pair Siniakova and Townsend.",
+  "teaser": "Elena Rybakina claimed 2026 WTA Player of the Year today Monday 14 December as Katerina Siniakova & Taylor Townsend repeated Doubles Team of the Year and Marta Kostyuk won Most Improved.",
+  "story": "The WTA officially unveiled its 2026 Player Award winners on Monday, 14 December, crowning Kazakhstan World No. 1 Elena Rybakina as Player of the Year for the first time.\n\nRybakina delivered four titles topped by Grand Slam triumphs at the Australian Open and US Open (54-14 season), adding ITF World Tennis Champion honors to her milestone campaign.\n\nDoubles Team of the Year went to Katerina Siniakova and Taylor Townsend for a second straight year after six crowns (Indian Wells, Miami, Madrid, Roland Garros, US Open, and WTA Finals), while Marta Kostyuk (Most Improved), Zheng Qinwen (Comeback), and Maja Chwalinska (Newcomer) rounded out the roll of honor.",
+  "stakes": "Seals the official 2026 WTA Roll of Honor heading into January Australian summer build-up.",
+  "rivalryAngle": "Two-Slam champion Rybakina and career-Slam doubles star Townsend headline historic year-end awards.",
+  "funFacts": [
+    "Player of the Year: Elena Rybakina (KAZ) - 2026 Australian Open & US Open champion, Year-End No. 1.",
+    "Doubles Team of the Year: Katerina Siniakova & Taylor Townsend (6 titles; Townsend completed career Grand Slam).",
+    "Most Improved: Marta Kostyuk (UKR); Comeback: Zheng Qinwen (CHN); Newcomer: Maja Chwalinska (POL)."
+  ],
+  "keyPlayers": [
+    {
+      "name": "Elena Rybakina",
+      "team": "Kazakhstan",
+      "hook": "Won Australian Open, US Open, and Year-End No. 1 to secure maiden WTA Player of the Year."
+    },
+    {
+      "name": "Siniakova & Townsend",
+      "team": "CZE / USA",
+      "hook": "Claimed 6 titles including Roland Garros, US Open, and WTA Finals to repeat Doubles Team of Year."
+    }
+  ],
+  "headToHead": "14 December 2026. Official 2026 WTA Player Awards Roll of Honor.",
+  "tags": [
+    "tennis",
+    "wta",
+    "wta-awards",
+    "rybakina",
+    "siniakova",
+    "townsend",
+    "kostyuk"
+  ],
+  "home": "Elena Rybakina",
+  "away": "Siniakova & Townsend",
+  "homeCode": "KAZ",
+  "awayCode": "CZE",
+  "homeFlag": "kz",
+  "awayFlag": "cz",
+  "group": "2026 WTA Awards",
+  "matchday": 0,
+  "date": "2026-12-14",
+  "time": "Official Announcement",
+  "venue": "WTA Headquarters",
+  "city": "Tampa",
+  "status": "FINISHED",
+  "homeScore": null,
+  "awayScore": null,
+  "marquee": true,
+  "liveMinute": null,
+  "image": "https://images.pexels.com/photos/11322551/pexels-photo-11322551.jpeg",
+  "decidedBy": null,
+  "homePen": null,
+  "awayPen": null,
+  "sport": "tennis",
+  "competition": "wta-2026",
+  "format": "leaderboard",
+  "season": "2026",
+  "roundLabel": "WTA Tour · 2026 Awards Roll",
+  "resultSummary": "MON 14 DEC: Elena Rybakina (Player of Year); Siniakova/Townsend (Doubles); Kostyuk, Zheng, Chwalinska.",
+  "leaderboard": [
+    {
+      "pos": "Player",
+      "name": "Elena Rybakina (KAZ)",
+      "score": "Player of the Year",
+      "note": "Aus & US Open champ, No. 1"
+    },
+    {
+      "pos": "Doubles",
+      "name": "Katerina Siniakova & Taylor Townsend",
+      "score": "Team of the Year",
+      "note": "6 titles incl. RG, USO, Finals"
+    },
+    {
+      "pos": "Improved",
+      "name": "Marta Kostyuk (UKR)",
+      "score": "Most Improved",
+      "note": "Top-10 debut & 17-match streak"
+    },
+    {
+      "pos": "Comeback",
+      "name": "Zheng Qinwen (CHN)",
+      "score": "Comeback Player",
+      "note": "Returned strong from surgery"
+    },
+    {
+      "pos": "Newcomer",
+      "name": "Maja Chwalinska (POL)",
+      "score": "Newcomer of Year",
+      "note": "Major breakthrough run"
+    }
+  ],
+  "tennisSets": [],
+  "sources": [
+    {
+      "name": "WTA Official / Astana Times / Tennis Temple: 2026 WTA Award Winners",
+      "url": "https://www.wtatennis.com/"
+    }
+  ]
+}
